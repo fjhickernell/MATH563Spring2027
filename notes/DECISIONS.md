@@ -8,7 +8,7 @@
 
 - Carry forward all five Spring 2026 MATH 563 slide sources for later instructor revision, retaining instructional bodies and marking inherited semester details as historical.
 
-- Assume Tuesday/Thursday meetings for both Spring courses, times and rooms TBD. Use the Illinois Tech Registrar academic calendar checked September 18, 2026. MATH 563 mock schedule preserves the 2026 pacing; every course deadline and test date remains tentative.
+- Assume Tuesday/Thursday meetings for MATH 563, with time and room TBD. Use the Illinois Tech Registrar academic calendar checked September 18, 2026 and retain the Spring 2026 pacing as a planning reference. Keep the public MATH 563 Schedule as a placeholder until Spring 2027 dates are confirmed.
 
 - Use the newer MATH 565 monthly schedule-table convention: right-aligned week numbers, a Slides / Materials column, and nonwrapping dates. Count semester calendar weeks including Spring Break; leave the MATH 574 topic/material cells blank until planned.
 

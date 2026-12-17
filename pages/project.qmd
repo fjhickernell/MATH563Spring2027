@@ -23,13 +23,13 @@ Choose **one** of the following project types:
 
 ## Submission
 
-- Submit your **project topic** using the Spring 2027 topic submission form when it is available. The deadline is listed in the [course schedule](schedule.qmd); dates not yet listed remain TBD. Revised topics use the same course form.
+- Submit your **project topic** using the Spring 2027 topic submission form when it is available. The deadline will appear on the [Schedule](schedule.qmd). Revised topics use the same course form.
 - After the topic deadline, check the course topic list to confirm approval and double-check presentation arrangements. The Spring 2027 form and topic-list links will be added after setup.
 - Prepare a **15-minute oral presentation** (+5 minutes for questions) and a **handout** for the audience.
 
 ## Presentations and observations
 
-- Consult the [course schedule](schedule.qmd) for presentation dates and the presentation-slot selection deadline. Dates and arrangements not yet listed remain TBD.
+- Presentation dates and the presentation-slot selection deadline will appear on the [Schedule](schedule.qmd).
 - Assign yourself to a presentation slot using the Spring 2027 course scheduling spreadsheet when it is available. Its link will be added after setup.
 - **Each student must observe and assess TWO other presentations** (using the [Project Assessment Form](project-assessment.qmd)).
 - Your project grade is likely to **suffer** if:

@@ -5,7 +5,7 @@
 
 Quarto course website and teaching-material skeleton for Illinois Tech, taught by Fred J. Hickernell.
 
-This repository is under construction. MATH 563 retains the Tuesday/Thursday meeting assumption, with time and room TBD. MATH 574 meets Tuesday and Thursday, 11:25 AM–12:40 PM; its room will be announced. MATH 563 has a mock dated schedule based on Spring 2026; assessment policies, Canvas links, and staffing remain unconfirmed.
+This repository is under construction. MATH 563 retains the Tuesday/Thursday planning assumption, with time and room TBD. The public Schedule is a placeholder. The Canvas course has a Welcome page and is unpublished. Assessment policies and staffing are pending.
 
 ## Local Setup
 
@@ -20,7 +20,7 @@ See `AUTHOR_WORKFLOW.md` for the complete website and slide build.
 ## Repository Organization
 
 - `index.qmd`, `_quarto.yml`, and `pages/`: student-facing website
-- `slides/`: independent RevealJS project with five carried-forward Spring 2026 decks awaiting revision
+- `slides/`: independent RevealJS project with a Spring 2027 draft introduction and four decks carried forward for later revision
 - `notebooks/`, `assignments/`, and `assets/`: future released materials
 - `classlib/`: definite, pinned HickernellAcademicLib submodule
 - `qmcpy/`: definite, pinned QMCSoftware/QMCPy submodule

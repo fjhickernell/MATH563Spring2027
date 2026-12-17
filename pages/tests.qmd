@@ -4,7 +4,7 @@ execute:
   echo: false
 ---
 
-The [draft schedule](schedule.qmd) uses the Spring 2026 pacing to propose Test 1 on February 25 and Test 2 on April 6. Both dates are tentative. The final-examination slot, grading weights, allowed materials, and coverage remain pending instructor review.
+Spring 2027 test dates and the final-examination slot will appear on the [Schedule](schedule.qmd) once confirmed. Grading weights, allowed materials, and coverage are pending instructor review.
 
 ## Carried-Forward Test Instructions
 

@@ -43,7 +43,7 @@ Consult the Obsidian vault notes `GitTracked/Workflows/Triannual Maintenance Che
 
 ## Carried-Forward Slides
 
-Five MATH 563 Spring 2026 deck sources retain their instructional bodies and consume the newer pinned library. They are marked as historical material awaiting revision; inherited dates, survey results, and presentation comments are not Spring 2027 requirements. Review those details, mathematics, and companion links before adopting the decks for teaching.
+The introductory deck is a Spring 2027 draft. Four later decks retain Spring 2026 instructional material and consume the pinned library. Review inherited dates, survey results, presentation comments, mathematics, and companion links before adopting those decks for Spring 2027.
 
 ## Definite Pinned Dependencies
 
