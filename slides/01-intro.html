@@ -10,7 +10,6 @@
   <meta name="generator" content="quarto-1.11.9">
 
   <meta name="author" content="Fred J. Hickernell">
-  <meta name="dcterms.date" content="2026-12-16">
   <title>MATH 563 — Mathematical Statistics · Spring 2027</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -626,6 +625,9 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#004b80">
+  <style>
+    .reveal #title-slide { max-width: 58%; }
+  </style>
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -633,7 +635,7 @@
 
 <section id="title-slide" data-background-color="#f5f7fb" data-background-image="../classlib/classlib/quarto/assets/images/normal-scatter.png" data-background-position="top left" data-background-size="55%" class="quarto-title-block center">
   <h1 class="title">MATH 563 — Mathematical Statistics · Spring 2027</h1>
-  <p class="subtitle"><span class="deck-meta">Spring 2026 material · revision for Spring 2027 pending</span><br> <span class="deck-title">Introduction and Probability Review</span><br> <span class="deck-meta">Casella &amp; Berger Ch. 1–4 (parts) <br> Diagnostic Quiz due 1/16 <br> Assignment 2 due 1/30</span></p>
+  <p class="subtitle"><span class="deck-title">Introduction and Probability Review</span><br> <span class="deck-meta">Draft · <a class="course-website" href="../">Course website</a></span></p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -643,16 +645,41 @@ Fred J. Hickernell
 </div>
 </div>
 
-  <p class="date">December 16, 2026</p>
 </section>
-<section id="slide-decks-for-this-course" class="title-slide slide level1 center">
-<h1>Slide Decks for This Course</h1>
+<section id="course-map" class="title-slide slide level1 center">
+<h1>Course Map</h1>
+<div class="columns">
+<div class="column" style="width:47%;">
+<h3>
+Course decks
+</h3>
 <ul>
-<li><a href="01-intro.html">Introduction and Probability Review</a></li>
-<li><a href="02-estimator.html">Estimators and Confidence Intervals</a></li>
+<li><a href="01-intro.html" class="current-deck" aria-current="page">Intro &amp; Prob Review</a></li>
+<li><a href="02-estimator.html">Estimators &amp; CIs</a></li>
 <li><a href="03-hypothesis.html">Hypothesis Testing</a></li>
 <li><a href="04-linear_models.html">Linear Models</a></li>
+<li><a href="05-conclusion.html">Concluding Remarks</a></li>
 </ul>
+</div><div class="column" style="width:6%;">
+
+</div><div class="column" style="width:47%;">
+<h3>
+In this deck
+</h3>
+<div class="key-point">
+<p>Use probability to quantify uncertainty in conclusions from data</p>
+</div>
+<ul>
+<li><a href="#/how-to-read-these-slides">How to read these slides</a></li>
+<li><a href="#/statistics">Statistics</a></li>
+<li><a href="#/examples">Examples</a></li>
+<li><a href="#/probability-review">Probability Review</a></li>
+</ul>
+</div></div>
+<div class="vspace">
+<p><a href="../pages/schedule.html">Schedule</a> · <a href="../pages/homework.html">Assignments</a> · <a href="../pages/tests.html">Tests</a></p>
+<p>Lecture pacing, assignment deadlines, and test dates will be posted on the Schedule</p>
+</div>
 </section>
 
 <section>
@@ -917,112 +944,6 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 </ul>
 </section></section>
 <section>
-<section id="class-complexion" class="title-slide slide level1 center">
-<h1>Class Complexion</h1>
-<table class="caption-top" style="width:100%;">
-<colgroup>
-<col style="width: 11%">
-<col style="width: 10%">
-<col style="width: 11%">
-<col style="width: 13%">
-<col style="width: 19%">
-<col style="width: 26%">
-<col style="width: 6%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Familiarity</th>
-<th>Statistics</th>
-<th>Probability</th>
-<th>Matrix algebra</th>
-<th>Multivariate calculus</th>
-<th>Computer programming / coding</th>
-<th>Proofs</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Not at all</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr class="even">
-<td>A bit</td>
-<td>2</td>
-<td>1</td>
-<td>0</td>
-<td>2</td>
-<td>2</td>
-<td>2</td>
-</tr>
-<tr class="odd">
-<td>Somewhat</td>
-<td>5</td>
-<td>4</td>
-<td>4</td>
-<td>2</td>
-<td>5</td>
-<td>7</td>
-</tr>
-<tr class="even">
-<td>Rather</td>
-<td>6</td>
-<td>8</td>
-<td>5</td>
-<td>6</td>
-<td>4</td>
-<td>2</td>
-</tr>
-<tr class="odd">
-<td>Very</td>
-<td>0</td>
-<td>1</td>
-<td>5</td>
-<td>4</td>
-<td>3</td>
-<td>2</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section class="slide level2">
-
-<table class="caption-top">
-<thead>
-<tr class="header">
-<th></th>
-<th>Programming environments</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Python</td>
-<td>14</td>
-</tr>
-<tr class="even">
-<td>R</td>
-<td>6</td>
-</tr>
-<tr class="odd">
-<td>MATLAB</td>
-<td>4</td>
-</tr>
-<tr class="even">
-<td>C/C++</td>
-<td>5</td>
-</tr>
-<tr class="odd">
-<td>Java</td>
-<td>1</td>
-</tr>
-</tbody>
-</table>
-</section></section>
-<section>
 <section id="probability-review" class="title-slide slide level1 center">
 <h1>Probability Review</h1>
 <ul>
@@ -1153,18 +1074,32 @@ F(x) : = \begin{cases} 0, &amp; -\infty &lt; x &lt; a, \\
 <section id="exp-families" class="slide level2">
 <h2>Exponential families of distributions</h2>
 <p><span class="small">(CB §3.4)</span></p>
-<p>If a PMF or PDF can be expressed as <span class="math display">\[
-\varrho(\vx\mid \vtheta) = h(\vx) \, c(\vtheta) \, \exp \biggl(\sum_k w_k(\vtheta) t_k(\vx) \biggr) \quad \vx \in \reals^d,
-\]</span> then this is called an <span class="alert">exponential family</span>. E.g.,</p>
+<p>A PMF or PDF in an <span class="alert">exponential family</span> has the form <span class="math display">\[
+\varrho(\vx\mid \vtheta) = h(\vx) \, c(\vtheta) \, \exp \biggl(\sum_k w_k(\vtheta) t_k(\vx) \biggr) \quad \vx \in \reals^d
+\]</span></p>
 <ul>
-<li><p><span class="alert">Binomial</span> for <em>fixed</em> <span class="math inline">\(n\)</span> and <span class="math inline">\(0 &lt; p &lt; 1\)</span>: <span class="math inline">\(\quad \displaystyle \varrho(x) = \binom{n}{x} p^x (1-p)^{n-x} = \indic(x \in \{0, \ldots, n\}) \binom{n}{x} \, (1-p)^n \, \exp\biggl(\log\biggl(\frac{p}{1-p} \biggr ) x \biggr)\)</span></p></li>
-<li><p><span class="alert">Exponential</span>: <span class="math inline">\(\quad \varrho(x) = \indic(x \ge 0) \, \exp(-\lambda x)\)</span></p></li>
-<li><p><span class="alert">Normal (Gaussian)</span>: <span class="math inline">\(\quad \displaystyle \varrho(x) = \frac{\exp\bigl(-(x-\mu)^2/(2\sigma^2)\bigr)}{\sqrt{2 \pi} \sigma} = \frac{\exp\bigl(-\mu^2/(2\sigma^2)\bigr)}{\sqrt{2 \pi} \sigma} \, \exp\biggl(-\frac{x^2}{2 \sigma^2} + \frac{ \mu x }{\sigma^2}\biggr)\)</span></p></li>
-<li><p><span class="alert">Multivariate Normal (Gaussian)</span>: <span class="math display">\[
-\varrho(\vx): = \frac{\exp\bigl(-(\vx-\vmu)^\top \mSigma^{-1} (\vx-\vmu) /2\bigr)}{\sqrt{(2 \pi)^{d} \det(\mSigma)}}=
-\frac{\exp(-\vmu^ \top\mSigma^{-1} \vmu/2 )}{\sqrt{(2 \pi)^{d} \det(\mSigma)}}
-\, \exp\biggl(-\frac{\vx^\top \mSigma^{-1} \vx}{2} + \vmu^\top \mSigma^{-1} \vx \biggr)
+<li><p><span class="alert">Binomial</span> with fixed <span class="math inline">\(n\)</span> and <span class="math inline">\(0 &lt; p &lt; 1\)</span> <span class="math display">\[
+\varrho(x) = \binom{n}{x} (1-p)^n \exp\biggl(x\log\biggl(\frac{p}{1-p}\biggr)\biggr), \qquad x \in \{0, \ldots, n\}
 \]</span></p></li>
+<li><p><span class="alert">Exponential</span> with rate <span class="math inline">\(\lambda &gt; 0\)</span> <span class="math display">\[
+\varrho(x) = \indic(x \ge 0) \, \lambda \exp(-\lambda x)
+\]</span></p></li>
+</ul>
+</section>
+<section id="normal-exp-families" class="slide level2">
+<h2>Normal examples of exponential families</h2>
+<ul>
+<li><p><span class="alert">Univariate normal</span> with <span class="math inline">\(\sigma &gt; 0\)</span> <span class="math display">\[
+\varrho(x) = \frac{\exp\bigl(-(x-\mu)^2/(2\sigma^2)\bigr)}{\sqrt{2\pi}\sigma}
+= \frac{\exp\bigl(-\mu^2/(2\sigma^2)\bigr)}{\sqrt{2\pi}\sigma}
+  \exp\biggl(-\frac{x^2}{2\sigma^2} + \frac{\mu x}{\sigma^2}\biggr)
+\]</span></p></li>
+<li><p><span class="alert">Multivariate normal</span> with positive definite covariance <span class="math inline">\(\mSigma\)</span></p>
+<p><span class="math display">\[\begin{align*}
+\varrho(\vx) &amp;= \frac{\exp\bigl(-(\vx-\vmu)^\top \mSigma^{-1}(\vx-\vmu)/2\bigr)}{\sqrt{(2\pi)^d\det(\mSigma)}} \\
+&amp;= \frac{\exp\bigl(-\vmu^\top\mSigma^{-1}\vmu/2\bigr)}{\sqrt{(2\pi)^d\det(\mSigma)}}
+   \exp\biggl(-\frac{\vx^\top\mSigma^{-1}\vx}{2} + \vmu^\top\mSigma^{-1}\vx\biggr)
+\end{align*}\]</span></p></li>
 </ul>
 </section>
 <section id="a-mixed-partially-discrete-partially-continuous-random-variable" class="slide level2">
@@ -1677,7 +1612,7 @@ X_n Y_n &amp;\convd cX \\
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>© 2027 Fred J. Hickernell · MATH 563 · Prior-semester material awaiting revision</p>
+<p>© 2027 Fred J. Hickernell · MATH 563 · Intro &amp; Prob Review</p>
 </div>
 </div></div>
 

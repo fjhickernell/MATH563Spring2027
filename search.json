@@ -4,7 +4,7 @@
     "href": "pages/tests.html",
     "title": "Tests and Examinations",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\nThe draft schedule uses the Spring 2026 pacing to propose Test 1 on February 25 and Test 2 on April 6. Both dates are tentative. The final-examination slot, grading weights, allowed materials, and coverage remain pending instructor review."
+    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\nSpring 2027 test dates and the final-examination slot will appear on the Schedule once confirmed. Grading weights, allowed materials, and coverage are pending instructor review."
   },
   {
     "objectID": "pages/tests.html#carried-forward-test-instructions",
@@ -30,37 +30,9 @@
   {
     "objectID": "pages/schedule.html",
     "href": "pages/schedule.html",
-    "title": "Draft Schedule",
+    "title": "Schedule",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional."
-  },
-  {
-    "objectID": "pages/schedule.html#calendar-basis",
-    "href": "pages/schedule.html#calendar-basis",
-    "title": "Draft Schedule",
-    "section": "Calendar Basis",
-    "text": "Calendar Basis\nThe Illinois Tech academic calendar, checked September 18, 2026, lists Spring courses beginning January 11, Spring Break March 15–20, the last day of courses May 1, and final examinations May 3–8. Under the Tuesday/Thursday assumption, this gives 30 regular meetings from January 12 through April 29, with no meetings on March 16 or March 18.\nThe MLK holiday is Monday, January 18, so it does not remove a Tuesday/Thursday meeting. The final-exam schedule is due to be published March 10; the MATH 563 examination date, time, and room remain TBD."
-  },
-  {
-    "objectID": "pages/schedule.html#teaching-schedule",
-    "href": "pages/schedule.html#teaching-schedule",
-    "title": "Draft Schedule",
-    "section": "Teaching Schedule",
-    "text": "Teaching Schedule\nThe pacing follows 2026. Week numbers count semester calendar weeks, including Spring Break. Linked slides are carried-forward material awaiting revision; their old deadlines do not override this draft.\n\nJanuary\n\n\n\nWeek\nDate\nTopic or event\nSlides / Materials\n\n\n\n\n1\nTue Jan 12\nIntroductory Examples, Course Overview\nIntroduction and Probability Review\n\n\n1\nThu Jan 14\nIntroductory Examples, Key Probability Concepts\n\n\n\n2\nTue Jan 19\nKey Probability Concepts, Important Distributions, Conditional Probability\n\n\n\n2\nThu Jan 21\nConditional Probability, Convergence, Central Limit Theorem\n\n\n\n3\nTue Jan 26\nCentral Limit Theorem, Chebyshev’s Inequality, Summary Statistics\nEstimation and Confidence Intervals\n\n\n3\nThu Jan 28\nSummary Statistics, Maximum Likelihood Estimation, Bias, Mean Squared Error\n\n\n\n\n\n\nFebruary\n\n\n\nWeek\nDate\nTopic or event\nSlides / Materials\n\n\n\n\n4\nTue Feb 2\nDistributions of estimators\n\n\n\n4\nThu Feb 4\nConfidence intervals\n\n\n\n5\nTue Feb 9\nConfidence intervals for means\n\n\n\n5\nThu Feb 11\nConfidence intervals for variances, Bootstrap confidence intervals\n\n\n\n6\nTue Feb 16\nSufficient statistics and related topics\n\n\n\n6\nThu Feb 18\nCompleteness, Rao-Blackwell, Cramér-Rao lower bound, exponential families\n\n\n\n7\nTue Feb 23\nPrediction and tolerance intervals, hypothesis testing\nHypothesis Testing\n\n\n7\nThu Feb 25\nTest 1\n\n\n\n\n\n\nMarch\n\n\n\nWeek\nDate\nTopic or event\nSlides / Materials\n\n\n\n\n8\nTue Mar 2\nHypothesis testing examples, likelihood ratio tests\n\n\n\n8\nThu Mar 4\nLikelihood ratio tests\n\n\n\n9\nTue Mar 9\nReview of concepts, look at Test 1, linear models\nLinear Models\n\n\n9\nThu Mar 11\nOrdinary least squares\n\n\n\n10\nTue Mar 16\nNo Class, Spring Break\n\n\n\n10\nThu Mar 18\nNo Class, Spring Break\n\n\n\n11\nTue Mar 23\nOrdinary least squares and inference\n\n\n\n11\nThu Mar 25\nOrdinary least squares inference and diagnostics\n\n\n\n12\nTue Mar 30\nOrdinary least squares diagnostics and model selection\n\n\n\n\n\n\nApril\n\n\n\n\n\n\n\n\n\nWeek\nDate\nTopic or event\nSlides / Materials\n\n\n\n\n12\nThu Apr 1\nOrdinary least squares model selection, one-way ANOVA\n\n\n\n13\nTue Apr 6\nTest 2 on Optimality of Estimators, Hypothesis Testing, and Ordinary Least Squares Through Inference\n\n\n\n13\nThu Apr 8\nOne-way ANOVA, logistic regression\n\n\n\n14\nTue Apr 13\nLogistic regression, generalized linear models (GLMs), Gaussian process models\n\n\n\n14\nThu Apr 15\nGaussian process models\n\n\n\n15\nMon Apr 19\nProject Presentation (tentative; arrangements TBD)\n\n\n\n15\nTue Apr 20\nProject Presentation (tentative; arrangements TBD)\n\n\n\n15\nWed Apr 21\nProject Presentation (tentative; arrangements TBD)\n\n\n\n15\nThu Apr 22\nGaussian process models\n\n\n\n16\nTue Apr 27\nGaussian process models\n\n\n\n16\nThu Apr 29\nAssignment 6 Due Review"
-  },
-  {
-    "objectID": "pages/schedule.html#tentative-submission-dates",
-    "href": "pages/schedule.html#tentative-submission-dates",
-    "title": "Draft Schedule",
-    "section": "Tentative Submission Dates",
-    "text": "Tentative Submission Dates\nThese proposed dates preserve the 2026 spacing and weekdays. They are planning placeholders, not released assignments.\n\n\n\nDate\nProposed milestone\n\n\n\n\nFri Jan 15\nDiagnostic survey due\n\n\nFri Jan 29\nAssignment 2 due\n\n\nFri Feb 12\nAssignment 3 due\n\n\nFri Mar 5\nProject topic submission due\n\n\nFri Mar 12\nAssignment 4 due\n\n\nFri Mar 26\nPresentation-slot selection deadline\n\n\nFri Apr 9\nAssignment 5 due\n\n\nThu Apr 29\nAssignment 6 due (included in the last meeting above)"
-  },
-  {
-    "objectID": "pages/schedule.html#final-examination",
-    "href": "pages/schedule.html#final-examination",
-    "title": "Draft Schedule",
-    "section": "Final Examination",
-    "text": "Final Examination\nUniversity examination period: May 3–8, 2027. MATH 563 slot and room: TBD. No prior-semester examination time or location has been carried forward.\nProject presentation sessions on April 19–21 are tentative. Monday and Wednesday sessions would be additional appointments, with times and locations TBD."
+    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nThe Spring 2027 MATH 563 schedule will be posted here when available."
   },
   {
     "objectID": "pages/project.html",
@@ -81,14 +53,14 @@
     "href": "pages/project.html#submission",
     "title": "Project",
     "section": "Submission",
-    "text": "Submission\n\nSubmit your project topic using the Spring 2027 topic submission form when it is available. The deadline is listed in the course schedule; dates not yet listed remain TBD. Revised topics use the same course form.\nAfter the topic deadline, check the course topic list to confirm approval and double-check presentation arrangements. The Spring 2027 form and topic-list links will be added after setup.\nPrepare a 15-minute oral presentation (+5 minutes for questions) and a handout for the audience."
+    "text": "Submission\n\nSubmit your project topic using the Spring 2027 topic submission form when it is available. The deadline will appear on the Schedule. Revised topics use the same course form.\nAfter the topic deadline, check the course topic list to confirm approval and double-check presentation arrangements. The Spring 2027 form and topic-list links will be added after setup.\nPrepare a 15-minute oral presentation (+5 minutes for questions) and a handout for the audience."
   },
   {
     "objectID": "pages/project.html#presentations-and-observations",
     "href": "pages/project.html#presentations-and-observations",
     "title": "Project",
     "section": "Presentations and observations",
-    "text": "Presentations and observations\n\nConsult the course schedule for presentation dates and the presentation-slot selection deadline. Dates and arrangements not yet listed remain TBD.\nAssign yourself to a presentation slot using the Spring 2027 course scheduling spreadsheet when it is available. Its link will be added after setup.\nEach student must observe and assess TWO other presentations (using the Project Assessment Form).\nYour project grade is likely to suffer if:\n\nyou are not on time for your presentation or observations,\nyou are not prepared,\nyou do not observe at least two presentations, and/or\nyour observer feedback is not significant."
+    "text": "Presentations and observations\n\nPresentation dates and the presentation-slot selection deadline will appear on the Schedule.\nAssign yourself to a presentation slot using the Spring 2027 course scheduling spreadsheet when it is available. Its link will be added after setup.\nEach student must observe and assess TWO other presentations (using the Project Assessment Form).\nYour project grade is likely to suffer if:\n\nyou are not on time for your presentation or observations,\nyou are not prepared,\nyou do not observe at least two presentations, and/or\nyour observer feedback is not significant."
   },
   {
     "objectID": "pages/project.html#important-to-keep-in-mind",
@@ -116,7 +88,7 @@
     "href": "pages/homework.html",
     "title": "Assignments",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nNo Spring 2027 assignments have been released. The draft schedule proposes submission dates based on Spring 2026; instructions, content, grading policies, and Canvas submission links remain pending."
+    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nSpring 2027 assignments are pending. Submission deadlines will appear on the Schedule when assignments are released."
   },
   {
     "objectID": "index.html",
@@ -158,7 +130,7 @@
     "href": "index.html#course-information",
     "title": "MATH 563: Mathematical Statistics",
     "section": "Course Information",
-    "text": "Course Information\n\n\n\nResource\nContents\n\n\n\n\nSchedule\nDraft meeting pattern and topic sequence\n\n\nSlides\nOutline decks under construction\n\n\nNotebooks\nComputational materials as they become available\n\n\nAssignments\nReleased assignments and submission instructions\n\n\nTests\nAssessment information when confirmed\n\n\nProject\nProject requirements and peer assessment\n\n\nResources\nSoftware, statistical questions, and access instructions\n\n\nCanvas\nCourse link pending"
+    "text": "Course Information\n\n\n\nResource\nContents\n\n\n\n\nSchedule\nCourse schedule pending\n\n\nSlides\nOutline decks under construction\n\n\nNotebooks\nComputational materials as they become available\n\n\nAssignments\nReleased assignments and submission instructions\n\n\nTests\nAssessment information when confirmed\n\n\nProject\nProject requirements and peer assessment\n\n\nResources\nSoftware, statistical questions, and access instructions\n\n\nCanvas\nGrades and submissions when the course opens"
   },
   {
     "objectID": "classlib/classlib/quarto/pages/git-clone-update-with-submodules.html",
@@ -235,7 +207,7 @@
     "href": "pages/canvas.html",
     "title": "Canvas",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nThe Illinois Tech Canvas course link for Spring 2027 has not yet been confirmed. Grades and submissions will be managed in Canvas once the course is available."
+    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nThe Spring 2027 MATH 563 course will be available to enrolled students in Illinois Tech Canvas when it opens. Use Canvas for grades and assignment submissions."
   },
   {
     "objectID": "pages/notebooks.html",
@@ -305,6 +277,6 @@
     "href": "pages/slides.html",
     "title": "Lecture Slides",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nThese decks were carried forward from Spring 2026 for later revision. Prior-semester deadlines, class survey summaries, and presentation comments are historical material and do not establish Spring 2027 course requirements. Mathematical content has not yet been reviewed for the new semester.\n\n\n\nDeck\nStatus\n\n\n\n\nIntroduction and Probability Review\nCarried forward; revision pending\n\n\nEstimators and Confidence Intervals\nCarried forward; revision pending\n\n\nHypothesis Testing\nCarried forward; revision pending\n\n\nLinear Models\nCarried forward; revision pending\n\n\nConcluding Remarks\nCarried forward; revision pending"
+    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nThe opening deck has been adapted for Spring 2027. Lecture topics and dates will appear on the Schedule when available. The later decks still contain historical Spring 2026 material, including old deadlines and presentation comments.\n\n\n\nDeck\nStatus\n\n\n\n\nIntroduction and Probability Review\nSpring 2027 draft\n\n\nEstimators and Confidence Intervals\nCarried forward; revision pending\n\n\nHypothesis Testing\nCarried forward; revision pending\n\n\nLinear Models\nCarried forward; revision pending\n\n\nConcluding Remarks\nCarried forward; revision pending"
   }
 ]
