@@ -4,6 +4,9 @@ deck_id: d03
 deck_title: "{{< meta decks.d03.title >}}"
 deck_short_title: "{{< meta decks.d03.short_title >}}"
 
+filters:
+  - _filters/repair-shared-links.lua
+
 include-in-header:
   - text: |
       <meta name="apple-mobile-web-app-title" content="563 Hypothesis">
