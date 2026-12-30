@@ -627,6 +627,7 @@
   <meta name="theme-color" content="#004b80">
   <style>
     .reveal #title-slide { max-width: 58%; }
+    .reveal #title-slide .deck-meta { font-size: 0.72em !important; }
   </style>
 </head>
 <body class="quarto-light">
@@ -635,7 +636,7 @@
 
 <section id="title-slide" data-background-color="#f5f7fb" data-background-image="../classlib/classlib/quarto/assets/images/normal-scatter.png" data-background-position="top left" data-background-size="55%" class="quarto-title-block center">
   <h1 class="title">MATH 563 — Mathematical Statistics · Spring 2027</h1>
-  <p class="subtitle"><span class="deck-title">Introduction and Probability Review</span><br> <span class="deck-meta">Draft · <a class="course-website" href="../">Course website</a></span></p>
+  <p class="subtitle"><span class="deck-title">Introduction and Probability Review</span><br> <span class="deck-meta">Casella &amp; Berger, Chs. 1–4 (parts), §§5.5 and 7.2.3</span><br> <span class="deck-meta"><a href="https://iit.instructure.com/courses/27885/assignments/113258">Homework 1 — Diagnostic Quiz</a><br> Due Friday, January 15 at 11:59 PM Central</span><br> <span class="deck-meta">Draft · <a class="course-website" href="../">Course website</a></span></p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -678,7 +679,8 @@ In this deck
 </div></div>
 <div class="vspace">
 <p><a href="../pages/schedule.html">Schedule</a> · <a href="../pages/homework.html">Assignments</a> · <a href="../pages/tests.html">Tests</a></p>
-<p>Complete <a href="https://iit.instructure.com/courses/27885/assignments/113258">Homework 1 — Diagnostic Quiz</a> by <span class="alert">Friday, January 15</span></p>
+<p>Complete <a href="https://iit.instructure.com/courses/27885/assignments/113258">Homework 1 — Diagnostic Quiz</a> by <span class="alert">Friday, January 15 at 11:59 PM Central</span></p>
+<p>After the anonymous quiz, submit the separate completion statement in Canvas for <span class="alert">10 points</span></p>
 </div>
 </section>
 
@@ -780,13 +782,14 @@ From Data
 \end{cases}
 \]</span></p>
 <div class="columns">
-<div class="column" style="width:70%;">
+<div class="column" style="width:60%;">
 <p>If <span class="math inline">\(Y_1, \ldots, Y_n \IIDsim \Bern(\mu)\)</span>, then <span class="math display">\[\begin{align*}
-T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \; \Prob(T = t) = \binom{n}{t} \mu^t (1-\mu)^{n-t}\\
-\barY &amp;:= \frac 1n (Y_1 + \cdots + Y_n) \\
-&amp; \appxsim  \Norm\bigl(\mu,\mu(1-\mu)/n\bigr) \quad \text{by the }\class{alert}{\text{Central Limit Theorem}}
+T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu) \\
+\Prob(T = t) &amp; = \binom{n}{t} \mu^t (1-\mu)^{n-t}\\
+\barY &amp;:= \frac 1n (Y_1 + \cdots + Y_n) \appxsim  \Norm\bigl(\mu,\mu(1-\mu)/n\bigr) \\
+&amp; \hspace{8.5em}  \text{by the }\class{alert}{\text{Central Limit Theorem}}
 \end{align*}\]</span></p>
-</div><div class="column" style="width:27%;">
+</div><div class="column" style="width:40%;">
 <div class="quarto-figure quarto-figure-center">
 <figure>
 <p><img data-src="../classlib/classlib/quarto/assets/figures/approval_rating/ybar_histogram_approval.png" class="quarto-figure quarto-figure-center" style="width:100.0%"></p>
@@ -823,17 +826,20 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 <section class="slide level2">
 
 <ul>
-<li><span class="alert">Population</span> is US adults</li>
-<li><span class="alert">Model</span>
+<li><span class="alert">Population</span> — US adults</li>
+<li><span class="alert">Model</span> — independent Bernoulli responses <span class="math inline">\(Y_i\)</span> with approval probability <span class="math inline">\(\mu\)</span>
 <ul>
-<li>Bernoulli distribution</li>
-<li>Ignores demographic factors that might explain approvals</li>
+<li>The model ignores demographic factors that may explain approval</li>
 </ul></li>
-<li><span class="alert">Uncertainty</span> of the estimate of the proportion, <span class="math inline">\(\mu\)</span>
+<li><span class="alert">Estimation</span> — the sample mean <span class="math inline">\(\barY\)</span> estimates the population mean <span class="math inline">\(\mu\)</span>
 <ul>
-<li>Provided by a <span class="alert">confidence interval (CI)</span></li>
-<li>Facilitated by the <span class="alert">Central Limit Theorem</span></li>
-<li>This is the CI capturing <span class="math inline">\(\mu\)</span>, <em>not</em> probability of <span class="math inline">\(\mu\)</span> in the CI</li>
+<li><span class="math inline">\(\barY\)</span> is the proportion of respondents who approve</li>
+</ul></li>
+<li><span class="alert">Uncertainty</span> — an approximate 95% confidence interval from the Central Limit Theorem
+<ul>
+<li>In repeated samples, about 95% of the intervals capture the fixed value <span class="math inline">\(\mu\)</span></li>
+<li>This is the <span class="alert">frequentist</span> perspective</li>
+<li><span class="bayesian-interval">A <span class="alert">Bayesian</span> 95% credible interval contains <span class="math inline">\(\mu\)</span> with posterior probability 0.95</span> (see <a href="https://fjhickernell.github.io/MATH574Spring2027/">MATH 574</a>)</li>
 </ul></li>
 </ul>
 </section>
@@ -886,20 +892,21 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 <section class="slide level2">
 
 <ul>
-<li><span class="alert">Population</span> is all hypothetical countries</li>
-<li><span class="alert">Model</span>
+<li><span class="alert">Population</span> — countries with different levels of GDP per capita</li>
+<li><span class="alert">Model</span> — mean life expectancy <span class="math inline">\(\alpha + \beta\log(x)\)</span> at GDP per capita <span class="math inline">\(x\)</span></li>
+<li><span class="alert">Estimation</span> — fit the intercept <span class="math inline">\(\alpha\)</span> and slope <span class="math inline">\(\beta\)</span> by least squares
 <ul>
-<li>Linear regression</li>
-<li>Incorporates transformation of the explanatory variable</li>
+<li>The fitted line estimates mean life expectancy at each <span class="math inline">\(x\)</span></li>
 </ul></li>
-<li><span class="alert">Uncertainty</span>
+<li><span class="alert">Uncertainty</span> — a confidence interval for the mean at a given <span class="math inline">\(x\)</span>
 <ul>
-<li><span class="math inline">\(R^2\)</span> measures the proportion of variance in <span class="math inline">\(Y\)</span> captured by the model</li>
+<li>Account for the greater variability among countries with low GDP</li>
 </ul></li>
 <li><span class="alert">Interpretation</span>
 <ul>
-<li>This describes relationship, not cause and effect</li>
-<li>The variation in the residuals point to other explanatory factors that have been left out of the model</li>
+<li><span class="math inline">\(R^2\)</span> measures the fraction of variation in life expectancy explained by the fit</li>
+<li>The association alone cannot establish a causal effect of GDP</li>
+<li>The residuals suggest other factors that may help explain life expectancy</li>
 </ul></li>
 </ul>
 </section>
@@ -926,20 +933,19 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 <section class="slide level2">
 
 <ul>
-<li><span class="alert">Population</span> all (continuous) functions</li>
-<li><span class="alert">Model</span>
+<li><span class="alert">Population</span> — continuous functions <span class="math inline">\(f\)</span> on <span class="math inline">\([0,1]\)</span></li>
+<li><span class="alert">Model</span> — a Gaussian process with mean zero and covariance kernel <span class="math inline">\(K\)</span></li>
+<li><span class="alert">Estimation</span> — use the posterior mean of the integral given the observed values <span class="math inline">\(\vy\)</span>
 <ul>
-<li>Stochastic processes</li>
-<li>Bayesian inference</li>
-<li>Often one would estimate the parameters in <span class="math inline">\(K\)</span> from data</li>
+<li>We can also estimate parameters of <span class="math inline">\(K\)</span> from the data</li>
 </ul></li>
-<li><span class="alert">Uncertainty</span>
+<li><span class="alert">Uncertainty</span> — a Bayesian credible interval for the integral
 <ul>
-<li>You may construct Bayesian credible intervals, but they depend on your confidence in choosing a reasonable <span class="math inline">\(K\)</span></li>
+<li>The interval depends on the choice of kernel <span class="math inline">\(K\)</span></li>
 </ul></li>
-<li><span class="alert">Interpretation</span>
+<li><span class="alert">Interpretation</span> — the kernel can lead to a familiar quadrature rule
 <ul>
-<li>Provides a statistical interpretation of computational mathematics</li>
+<li>For <span class="math inline">\(K(t,x) = 2 - |t-x|\)</span>, the posterior mean gives the trapezoidal rule</li>
 </ul></li>
 </ul>
 </section></section>
