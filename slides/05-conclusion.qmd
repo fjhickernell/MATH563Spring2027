@@ -16,9 +16,6 @@ include-after-body:
       </script>
 
 subtitle: <span class="deck-meta">Spring 2026 material · revision for Spring 2027 pending</span><br><span class="deck-title">{{< meta deck_title >}}</span>
-format:
-  revealjs:
-    footer: "© 2027 Fred J. Hickernell · MATH 563 · Prior-semester material awaiting revision"
 ---
 
 {{< include ../classlib/classlib/quarto/slides/shared/statistics/general/data-modeling.qmd >}}

@@ -4,4 +4,4 @@ title: "Canvas"
 
 Use [MATH 563-02 in Canvas]({{< meta canvas.course >}}) for announcements, assignments, submissions, and grades. Enrolled students will have access when the course opens.
 
-The [Canvas syllabus]({{< meta canvas.course >}}/assignments/syllabus) lists assignment due dates. Look in Panopto Video for Week 1 recordings and check Announcements for Week 2 study instructions.
+The [Canvas syllabus]({{< meta canvas.course >}}/assignments/syllabus) lists assignment due dates. Look in Panopto Video for Week 1 recordings and check Announcements for details about the Week 2 online lectures.

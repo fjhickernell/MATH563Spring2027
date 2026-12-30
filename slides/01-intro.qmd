@@ -31,10 +31,9 @@ subtitle: |
   <span class="deck-meta">{{< meta texts.cb.short >}}, Chs. 1–4 (parts), §§5.5 and 7.2.3</span><br>
   <span class="deck-meta"><a href="{{< meta canvas.assignment_1 >}}">Homework 1 — Diagnostic Quiz</a><br>
   Due Friday, January 15 at 11:59 PM Central</span><br>
-  <span class="deck-meta">Draft · <a class="course-website" href="{{< meta course_website >}}">Course website</a></span>
+  <span class="deck-meta">Draft · <a class="course-website" href="{{< meta course_homepage >}}">Course website</a></span>
 format:
   revealjs:
-    footer: "© 2027 Fred J. Hickernell · MATH 563 · {{< meta deck_short_title >}}"
     html-math-method:
       method: mathjax
       url: ../classlib/classlib/quarto/assets/mathjax/tex-svg-full.js

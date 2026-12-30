@@ -5,7 +5,9 @@ title-block-banner: false
 ---
 
 ::: {.key-point}
-Week 1 lectures will be recorded. In Week 2, work through the materials online. Check [Canvas](pages/canvas.qmd) for class announcements.
+Week 1 lectures will be recorded. I may also join you online briefly to say hello and answer questions. Check [Canvas Announcements](pages/canvas.qmd) for updates.
+
+We’ll meet online for lectures on January 19 and 21.
 :::
 
 - **Classes:** {{< meta meeting_days >}}, {{< meta meeting_time >}} Central.

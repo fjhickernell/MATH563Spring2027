@@ -2,7 +2,7 @@
 
 ## Current State
 
-The introduction now gives the Casella & Berger references and the Homework 1 deadline on the title slide. The Course Map explains the separate Canvas completion statement. The three worked examples use Population, Model, Estimation, and Uncertainty, with a link to MATH 574 for the Bayesian perspective.
+The 45-slide introduction is ready for rehearsal. Its title gives the Casella & Berger references and the Homework 1 deadline. The Course Map explains the separate Canvas completion statement. The three examples use Population, Model, Estimation, and Uncertainty. The approval-rating example introduces the primarily frequentist approach and links to MATH 574. The GDP example compares confidence and prediction intervals. The three linked notebooks ran in the qmcpy environment.
 
 MATH 563 Spring 2027 has a Quarto site and a [draft introduction](../slides/01-intro.qmd) with a course map, probability review, and course-site links. Four later decks, notebook links, and test guidance carry forward Spring 2026 material for review. The [Schedule](../pages/schedule.qmd) lists the confirmed meeting dates, deadlines and project dates. Banner confirms Tuesdays and Thursdays, 10:00–11:15 AM Central, with room to be announced. [Assessment](../index.qmd#assessment) gives the four grade weights. The canonical checkout is in SoftwareRepositories with pinned dependencies, a configured GitHub Pages workflow, and an UNDER CONSTRUCTION notice.
 
@@ -12,7 +12,7 @@ The Canvas Welcome page and the local course site link to the same 30-minute off
 
 ## Immediate Next Task
 
-Rehearse and record the [introduction](../slides/01-intro.qmd). Review the carried-forward slides and course outline with the instructor. Confirm textbooks, assignment policies, room, and final examination slot. Add lecture topics and material links as coverage becomes clear. After recording, add a highlighted “Start here for the first lecture (recorded)” link in Canvas, Welcome, and Schedule. Check playback and student access. Prepare Week 2 online study materials.
+The [Schedule](../pages/schedule.qmd) links the four introductory lectures to slides 1, 16, 28, and 35. Rehearse and record the January 12 and 14 lectures. Prepare the January 19 and 21 online lectures. After recording, add a highlighted “Start here for the first lecture (recorded)” link in Canvas, Welcome, and Schedule. Check playback and student access. Review the carried-forward slides and course outline with the instructor. Confirm textbooks, assignment policies, room, and final examination slot. Update lecture topics and material links as coverage becomes clear.
 
 ## Questions to Resolve
 

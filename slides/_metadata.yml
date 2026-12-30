@@ -1,7 +1,7 @@
 metadata-files:
-  - ../course-metadata.yml
   - ../classlib/classlib/quarto/slides/hickernell-slides.yml
   - ../classlib/classlib/quarto/metadata/hickernell-texts.yml
+  - ../course-metadata.yml
 
 course_title: "MATH 563 — Mathematical Statistics · Spring 2027"
 author: "Fred J. Hickernell"

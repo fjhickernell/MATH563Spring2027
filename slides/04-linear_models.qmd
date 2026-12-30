@@ -19,9 +19,6 @@ subtitle: |
   <span class="deck-meta">Spring 2026 material · revision for Spring 2027 pending</span><br>
   <span class="deck-title">{{< meta deck_title >}}</span><br>
   <span class="deck-meta">{{< meta texts.cb.short >}} Ch. 11</span>
-format:
-  revealjs:
-    footer: "© 2027 Fred J. Hickernell · MATH 563 · Prior-semester material awaiting revision"
 ---
 
 # Linear Models
