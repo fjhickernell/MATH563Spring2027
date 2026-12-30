@@ -2,6 +2,8 @@
 
 ## Current State
 
+The introduction now gives the Casella & Berger references and the Homework 1 deadline on the title slide. The Course Map explains the separate Canvas completion statement. The three worked examples use Population, Model, Estimation, and Uncertainty, with a link to MATH 574 for the Bayesian perspective.
+
 MATH 563 Spring 2027 has a Quarto site and a [draft introduction](../slides/01-intro.qmd) with a course map, probability review, and course-site links. Four later decks, notebook links, and test guidance carry forward Spring 2026 material for review. The [Schedule](../pages/schedule.qmd) lists the confirmed meeting dates, deadlines and project dates. Banner confirms Tuesdays and Thursdays, 10:00–11:15 AM Central, with room to be announced. [Assessment](../index.qmd#assessment) gives the four grade weights. The canonical checkout is in SoftwareRepositories with pinned dependencies, a configured GitHub Pages workflow, and an UNDER CONSTRUCTION notice.
 
 [MATH 563-02 in Canvas](https://iit.instructure.com/courses/27885) and [Homework 1](https://iit.instructure.com/courses/27885/assignments/113258) are unpublished. The grade weights and January 15 diagnostic deadline are set. Wait until after recording for the instructor’s publication decision. Verify student access to Homework 1 after publication.

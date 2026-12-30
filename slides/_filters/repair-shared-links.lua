@@ -13,3 +13,11 @@ function Link(link)
     return link
   end
 end
+
+-- Add the companion course to the approval-rating summary in MATH 563.
+function Span(span)
+  if span.classes:includes("bayesian-interval") then
+    return {span, pandoc.Space(), pandoc.Str("(see"), pandoc.Space(),
+      pandoc.Link("MATH 574", "https://fjhickernell.github.io/MATH574Spring2027/"), pandoc.Str(")")}
+  end
+end
