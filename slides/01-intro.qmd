@@ -5,6 +5,9 @@ deck_title: "{{< meta decks.d01.title >}}"
 deck_short_title: "{{< meta decks.d01.short_title >}}"
 date: ""
 
+filters:
+  - _filters/repair-shared-links.lua
+
 include-in-header:
   - text: |
       <style>
@@ -66,7 +69,7 @@ Use probability to quantify uncertainty in conclusions from data
 ::: {.vspace}
 [Schedule]({{< meta course_website >}}pages/schedule.html) · [Assignments]({{< meta course_website >}}pages/homework.html) · [Tests]({{< meta course_website >}}pages/tests.html)
 
-Lecture pacing, assignment deadlines, and test dates will be posted on the Schedule
+Complete [Homework 1 — Diagnostic Quiz]({{< meta canvas.assignment_1 >}}) by [Friday, January 15]{.alert}
 :::
 
 {{< include ../classlib/classlib/quarto/slides/shared/statistics/intro/how-to-read-slides.qmd >}}

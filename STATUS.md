@@ -4,7 +4,7 @@
 
 - [x] Initialize repository on `main`.
 - [x] Adopt the pinned HickernellAcademicLib consumer contract.
-- [x] Create course pages and leave the public Schedule as a placeholder pending confirmed dates.
+- [x] Create course pages and list the confirmed meeting and project dates on Schedule.
 - [x] Create independent slide project and carry forward all five Spring 2026 deck sources for later revision.
 - [x] Prepare GitHub Pages build workflow.
 - [x] Render both projects, execute carried-forward MATH 563 code cells, review layouts, and check assembled local links and library adoption.
@@ -17,9 +17,9 @@
 
 ## Course Preparation
 
-- [x] Verify the official Spring 2027 academic calendar and record the MATH 563 Tuesday/Thursday assumption.
-- [ ] Confirm official course times, rooms, and final examination slots.
-- [x] Confirm the Spring 2027 Canvas course and prepare its Welcome page.
+- [x] Verify the official Spring 2027 academic calendar and confirm the MATH 563-02 meeting pattern in Banner.
+- [ ] Confirm the room and final examination slot.
+- [x] Confirm the Spring 2027 Canvas course, prepare its Welcome page, and set up the grade weights and first homework draft.
 - [ ] Confirm staffing, textbooks, and assessment policies.
 - [x] Carry forward the Spring 2026 MATH 563 project requirements and peer assessment form for both Spring courses.
 - [x] Adapt the introductory slide deck for Spring 2027.

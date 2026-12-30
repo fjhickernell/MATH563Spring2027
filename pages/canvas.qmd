@@ -2,4 +2,6 @@
 title: "Canvas"
 ---
 
-The Spring 2027 MATH 563 course will be available to enrolled students in Illinois Tech Canvas when it opens. Use Canvas for grades and assignment submissions.
+Use [MATH 563-02 in Canvas]({{< meta canvas.course >}}) for announcements, assignments, submissions, and grades. Enrolled students will have access when the course opens.
+
+The [Canvas syllabus]({{< meta canvas.course >}}/assignments/syllabus) lists assignment due dates. Look in Panopto Video for Week 1 recordings and check Announcements for Week 2 study instructions.

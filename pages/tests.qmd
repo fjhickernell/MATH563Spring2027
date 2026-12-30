@@ -4,7 +4,7 @@ execute:
   echo: false
 ---
 
-Spring 2027 test dates and the final-examination slot will appear on the [Schedule](schedule.qmd) once confirmed. Grading weights, allowed materials, and coverage are pending instructor review.
+Spring 2027 test dates and the final-examination slot will appear on the [Schedule](schedule.qmd) once confirmed. See [Assessment](../index.qmd#assessment) for grading weights. Allowed materials and coverage are pending instructor review.
 
 ## Carried-Forward Test Instructions
 

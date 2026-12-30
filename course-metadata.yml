@@ -1,7 +1,16 @@
+canvas:
+  course: https://iit.instructure.com/courses/27885
+  assignment_1: https://iit.instructure.com/courses/27885/assignments/113258
+
+office_hours:
+  january_teams: "https://bookings.cloud.microsoft/bookwithme/user/037b70c376b1407ea8aa7e57c242da0e@illinoistech.edu/meetingtype/al-lFaIMh0ubbPke5lcyfA2?anonymous&ismsaljsauthenabled"
+  monday_teams: "https://bookings.cloud.microsoft/bookwithme/user/037b70c376b1407ea8aa7e57c242da0e@illinoistech.edu/meetingtype/q4nBN7B4t0Wfb6SxqRQS-w2?anonymous&ismsaljsauthenabled"
+  thursday_in_person: "https://bookings.cloud.microsoft/bookwithme/user/037b70c376b1407ea8aa7e57c242da0e@illinoistech.edu/meetingtype/JdiVLo3QX0qH38r83lT6Ug2?anonymous&ismsaljsauthenabled"
+
 course_number: "MATH 563"
 course_name: "Mathematical Statistics"
 semester: "Spring 2027"
 preparation_status: "Skeleton — details pending instructor confirmation"
-meeting_days: "Tuesday and Thursday (assumed)"
-meeting_time: "TBD"
-meeting_room: "TBD"
+meeting_days: "Tuesdays and Thursdays"
+meeting_time: "10:00–11:15 AM"
+meeting_room: "To be announced"

@@ -2,7 +2,7 @@
 title: "Lecture Slides"
 ---
 
-The opening deck has been adapted for Spring 2027. Lecture topics and dates will appear on the [Schedule](schedule.qmd) when available. The later decks still contain historical Spring 2026 material, including old deadlines and presentation comments.
+The opening deck has been adapted for Spring 2027. See the [Schedule](schedule.qmd) for meeting dates and deadlines. The later decks still contain historical Spring 2026 material, including presentation comments.
 
 | Deck | Status |
 |:---|:---|

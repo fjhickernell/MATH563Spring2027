@@ -5,7 +5,7 @@
 
 Quarto course website and teaching-material skeleton for Illinois Tech, taught by Fred J. Hickernell.
 
-This repository is under construction. MATH 563 retains the Tuesday/Thursday planning assumption, with time and room TBD. The public Schedule is a placeholder. The Canvas course has a Welcome page and is unpublished. Assessment policies and staffing are pending.
+MATH 563 meets Tuesdays and Thursdays, 10:00–11:15 AM Central. The Schedule lists class meetings, the diagnostic and project dates. Welcome gives the course grade weights. Confirm the room, remaining policies, and staffing before launch.
 
 ## Local Setup
 

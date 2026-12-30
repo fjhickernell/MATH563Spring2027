@@ -22,13 +22,13 @@ Private assessments use the shared fh-exam workflow in a separate private worksp
 
 `~/SoftwareRepositories/MATH563Spring2027` is the canonical public-source repository. The corresponding OneDrive Spring 2027 folder is private and is not a Git repository.
 
-## Schedule Assumptions
+## Schedule
 
-MATH 563 retains the Tuesday/Thursday planning assumption, with time and room TBD. MATH 574 meets Tuesday and Thursday, 11:25 AM–12:40 PM; its room will be announced. The official Illinois Tech calendar, checked September 18, 2026, gives Spring Break March 15–20 and the examination period May 3–8. Spring 2026 pacing is a planning reference. Keep the public Schedule as a placeholder until Spring 2027 dates are confirmed.
+Banner confirms Tuesday and Thursday meetings for MATH 563-02, 10:00–11:15 AM Central, and MATH 574-01, 11:25 AM–12:40 PM Central. Both rooms are to be announced. The official Illinois Tech calendar gives Spring Break March 15–20 and the examination period May 3–8. Add topic and material links as coverage becomes clear.
 
 ## Course Projects
 
-Both courses retain the Spring 2026 MATH 563 project structure and assessment form. Keep new course-specific submission forms, approval lists, and presentation schedules separate. Confirm dates and links before release.
+Both courses retain the Spring 2026 MATH 563 project structure and assessment form. Topics are due February 12 and sign-ups March 26. Separate presentation sessions run April 19–21 outside regular meetings. Verify the course-specific submission forms, approval lists, and presentation schedules before release.
 
 ## End-of-Fall Transition
 

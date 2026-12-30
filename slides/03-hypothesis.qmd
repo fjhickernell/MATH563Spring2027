@@ -25,9 +25,7 @@ include-after-body:
 subtitle: |
   <span class="deck-meta">Spring 2026 material · revision for Spring 2027 pending</span><br>
   <span class="deck-title">{{< meta deck_title >}}</span><br>
-  <span class="deck-meta">{{< meta texts.cb.short >}} Ch. 8<br>
-  Assignment 4 due 3/13 <br>
-  Assignment 5 due 4/10 </span>
+  <span class="deck-meta">{{< meta texts.cb.short >}} Ch. 8</span>
 format:
   revealjs:
     footer: "© 2027 Fred J. Hickernell · MATH 563 · Prior-semester material awaiting revision"

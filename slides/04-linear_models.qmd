@@ -18,13 +18,7 @@ include-after-body:
 subtitle: |
   <span class="deck-meta">Spring 2026 material · revision for Spring 2027 pending</span><br>
   <span class="deck-title">{{< meta deck_title >}}</span><br>
-  <span class="deck-meta">{{< meta texts.cb.short >}} Ch. 11<br>
-  Test 2 on 4/7 on <br>
-  <span class="indent"> Optimality of Estimators, </span> <br>
-  <span class="indent">Hypothesis Testing, & </span> <br>
-  <span class="indent">Ordinary Least Squares Through Inference</span>
-  </span>
-  </span>
+  <span class="deck-meta">{{< meta texts.cb.short >}} Ch. 11</span>
 format:
   revealjs:
     footer: "© 2027 Fred J. Hickernell · MATH 563 · Prior-semester material awaiting revision"

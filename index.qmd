@@ -5,8 +5,11 @@ title-block-banner: false
 ---
 
 ::: {.key-point}
-This course website is being prepared. Meeting details, course policies, and requirements will be announced as they are confirmed.
+Week 1 lectures will be recorded. In Week 2, work through the materials online. Check [Canvas](pages/canvas.qmd) for class announcements.
 :::
+
+- **Classes:** {{< meta meeting_days >}}, {{< meta meeting_time >}} Central.
+- **Room:** {{< meta meeting_room >}}.
 
 ## Course Overview
 
@@ -19,7 +22,13 @@ Theory of sampling distributions; principles of data reduction; point and interv
 Fred J. Hickernell · Illinois Institute of Technology\
 Email: <hickernell@illinoistech.edu>
 
-Office hours and teaching-assistant details will be announced.
+**Office hours** — Book a 30-minute appointment. All times are Central.
+
+- [Thursday, January 14 or 21 on Teams]({{< meta office_hours.january_teams >}}), 2:30–5:30 PM
+- [Mondays on Teams]({{< meta office_hours.monday_teams >}}), January 25–April 26, 9 AM–noon
+- [Thursdays in Galvin Tower 18C3-1]({{< meta office_hours.thursday_in_person >}}), January 28–April 29, 2:30–5:30 PM
+
+Teaching-assistant details will be announced.
 
 ## Planned Topics
 
@@ -48,7 +57,7 @@ Planned objectives carried forward for review are to:
 
 | Resource | Contents |
 |:---|:---|
-| [Schedule](pages/schedule.qmd) | Course schedule pending |
+| [Schedule](pages/schedule.qmd) | Deadlines, project presentations, and class meetings |
 | [Slides](pages/slides.qmd) | Outline decks under construction |
 | [Notebooks](pages/notebooks.qmd) | Computational materials as they become available |
 | [Assignments](pages/homework.qmd) | Released assignments and submission instructions |
@@ -56,3 +65,14 @@ Planned objectives carried forward for review are to:
 | [Project](pages/project.qmd) | Project requirements and peer assessment |
 | [Resources](pages/resources.qmd) | Software, statistical questions, and access instructions |
 | [Canvas](pages/canvas.qmd) | Grades and submissions when the course opens |
+
+## Assessment {#assessment}
+
+| Component | Course grade |
+|:---|---:|
+| [Homework](pages/homework.qmd) | 15% |
+| [Midterm tests](pages/tests.qmd) | 25% |
+| [Project](pages/project.qmd) | 20% |
+| [Final exam](pages/tests.qmd) | 40% |
+
+See [Course Policies](pages/policies.qmd) for grading details.
