@@ -39,7 +39,7 @@
     "href": "pages/schedule.html#january",
     "title": "Schedule",
     "section": "January",
-    "text": "January\n\n\n\n\nWeek\nDate\nTopic\nSlides / Materials\n\n\n\n\n1\nTue Jan 12\nRecorded lecture\nIntroduction and Probability Review\n\n\n1\nThu Jan 14\nRecorded lecture\n\n\n\n1\nFri Jan 15\nHomework 1 due\nDiagnostic quiz\n\n\n2\nTue Jan 19\nOnline study\n\n\n\n2\nThu Jan 21\nOnline study\n\n\n\n3\nTue Jan 26\n\n\n\n\n3\nThu Jan 28"
+    "text": "January\nI may join you online briefly during Week 1 to say hello and answer questions. If I can, I’ll post the details in Canvas Announcements.\n\n\n\n\nWeek\nDate\nTopic\nSlides / Materials\n\n\n\n\n1\nTue Jan 12\nRecorded lectureApproval ratings, life expectancy and GDP, numerical integration\nIntroduction and Probability Review, slide 1\n\n\n1\nThu Jan 14\nRecorded lectureProbability basics, distributions, exponential families, mixed random variables, Lebesgue–Stieltjes integration\nProbability Review, slide 16\n\n\n1\nFri Jan 15\nHomework 1 due\nDiagnostic quiz\n\n\n2\nTue Jan 19\nOnline lectureConditional probability, Bayes’ rule, Bayesian inference, conditional expectation, total variance\nConditional probability, slide 28\n\n\n2\nThu Jan 21\nOnline lectureConvergence, Central Limit Theorem and proof, Chebyshev’s inequality, weak law of large numbers, Slutsky’s theorem\nTypes of convergence, slide 35\n\n\n3\nTue Jan 26\n\n\n\n\n3\nThu Jan 28"
   },
   {
     "objectID": "pages/schedule.html#february",
@@ -256,14 +256,28 @@
     "href": "pages/canvas.html",
     "title": "Canvas",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nUse MATH 563-02 in Canvas for announcements, assignments, submissions, and grades. Enrolled students will have access when the course opens.\nThe Canvas syllabus lists assignment due dates. Look in Panopto Video for Week 1 recordings and check Announcements for Week 2 study instructions."
+    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nUse MATH 563-02 in Canvas for announcements, assignments, submissions, and grades. Enrolled students will have access when the course opens.\nThe Canvas syllabus lists assignment due dates. Look in Panopto Video for Week 1 recordings and check Announcements for details about the Week 2 online lectures."
   },
   {
     "objectID": "pages/notebooks.html",
     "href": "pages/notebooks.html",
     "title": "Jupyter Notebooks",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nThese Spring 2026 notebooks remain available in the pinned shared library as candidates for Spring 2027. They will be designated as course materials only after local execution validation and instructor review.\n\nApproval Ratings: Bernoulli, Binomial, CLT, and Confidence Intervals\nBayesian Quadrature\nHealth, Wealth, and Life Expectancy (Gapminder)\nExact vs CLT vs Bootstrap Confidence Interval Coverage\nMatched Pairs Sleep Study"
+    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional."
+  },
+  {
+    "objectID": "pages/notebooks.html#introduction-and-probability-review",
+    "href": "pages/notebooks.html#introduction-and-probability-review",
+    "title": "Jupyter Notebooks",
+    "section": "Introduction and Probability Review",
+    "text": "Introduction and Probability Review\nThese notebooks accompany the three examples in the introductory slides.\n\nApproval Ratings: Bernoulli, Binomial, CLT, and Confidence Intervals\nHealth, Wealth, and Life Expectancy (Gapminder)\nBayesian Quadrature"
+  },
+  {
+    "objectID": "pages/notebooks.html#further-examples-under-review",
+    "href": "pages/notebooks.html#further-examples-under-review",
+    "title": "Jupyter Notebooks",
+    "section": "Further examples under review",
+    "text": "Further examples under review\n\nExact vs CLT vs Bootstrap Confidence Interval Coverage\nMatched Pairs Sleep Study"
   },
   {
     "objectID": "pages/project-assessment.html",

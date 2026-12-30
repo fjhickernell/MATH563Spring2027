@@ -522,8 +522,8 @@
   </script>
   <script id="course-website-meta" type="application/json">
   {
-    "course_website": "../",
-    "deck_title": ""
+    "course_homepage": "https://fjhickernell.github.io/MATH563Spring2027/",
+    "course_website": "../"
   }
   </script>
 
@@ -547,27 +547,7 @@
       return v.trim();
     }
 
-    function setFooterCourseWebsite() {
-      const meta = readMeta();
-
-      const url = clean(meta.course_website);
-      const deckTitle = clean(meta.deck_title);
-
-      const a = document.getElementById("fh-course-website");
-      if (!a) return;
-
-      if (url) a.setAttribute("href", url);
-
-      if (deckTitle) {
-        a.textContent = deckTitle + " · Course Website";
-      }
-    }
-
-    function insertCourseWebsiteOnTitleSlide() {
-      const meta = readMeta();
-      const url = clean(meta.course_website);
-      if (!url) return;
-
+    function insertCourseWebsiteOnTitleSlide(url) {
       const titleSlide = document.querySelector(".reveal #title-slide");
       if (!titleSlide) return;
 
@@ -594,8 +574,13 @@
     }
 
     function applyAll() {
-      setFooterCourseWebsite();
-      insertCourseWebsiteOnTitleSlide();
+      const meta = readMeta();
+      const url = clean(meta.course_homepage) || clean(meta.course_website);
+      if (!url) return;
+
+      const footerLink = document.getElementById("fh-course-website");
+      if (footerLink && !footerLink.getAttribute("href")) footerLink.setAttribute("href", url);
+      insertCourseWebsiteOnTitleSlide(url);
     }
 
     function hookReveal() {
@@ -636,7 +621,7 @@
 
 <section id="title-slide" data-background-color="#f5f7fb" data-background-image="../classlib/classlib/quarto/assets/images/normal-scatter.png" data-background-position="top left" data-background-size="55%" class="quarto-title-block center">
   <h1 class="title">MATH 563 — Mathematical Statistics · Spring 2027</h1>
-  <p class="subtitle"><span class="deck-title">Introduction and Probability Review</span><br> <span class="deck-meta">Casella &amp; Berger, Chs. 1–4 (parts), §§5.5 and 7.2.3</span><br> <span class="deck-meta"><a href="https://iit.instructure.com/courses/27885/assignments/113258">Homework 1 — Diagnostic Quiz</a><br> Due Friday, January 15 at 11:59 PM Central</span><br> <span class="deck-meta">Draft · <a class="course-website" href="../">Course website</a></span></p>
+  <p class="subtitle"><span class="deck-title">Introduction and Probability Review</span><br> <span class="deck-meta">Casella &amp; Berger, Chs. 1–4 (parts), §§5.5 and 7.2.3</span><br> <span class="deck-meta"><a href="https://iit.instructure.com/courses/27885/assignments/113258">Homework 1 — Diagnostic Quiz</a><br> Due Friday, January 15 at 11:59 PM Central</span><br> <span class="deck-meta">Draft · <a class="course-website" href="https://fjhickernell.github.io/MATH563Spring2027/">Course website</a></span></p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -687,15 +672,17 @@ In this deck
 <section>
 <section id="how-to-read-these-slides" class="title-slide slide level1 center">
 <h1>How to read these slides</h1>
-<p>These slides are written in <a href="https://quarto.org/">Quarto</a> and the source code is available in the course repository, <a href="https://github.com/fjhickernell/MATH563Spring2027">MATH563Spring2027 on GitHub</a></p>
+<p>Use the <a href="#/course-map">Course Map</a> to jump to a section. Press Esc to see the slide overview</p>
 <p>&nbsp;</p>
-<div class="h3">
-This is a third level header
-</div>
+<ul>
+<li>Left and right arrows move between sections</li>
+<li>Up and down arrows move within a section</li>
+<li>The double arrows at the bottom move between decks</li>
+</ul>
 <p>&nbsp;</p>
-<p><a href="#/title-slide">This is a link to somewhere else, in this case the title slide</a></p>
+<p>The course website link in the footer opens the course homepage</p>
 <p>&nbsp;</p>
-<p><span class="alert">This color means emphasis</span></p>
+<p>The gold star <span class="math inline">\(\exstar\)</span> marks an <span class="alert">exercise</span></p>
 </section>
 <section class="slide level2">
 
@@ -726,9 +713,7 @@ This is a third level header
 </tbody>
 </table>
 <p>&nbsp;</p>
-<p>Mathematical formulas are written in <a href="https://www.latex-project.org/">LaTeX</a> syntax, e.g., <span class="math inline">\(\me^{\pi i} + 1 = 0\)</span> or <span class="math display">\[
-\int_a^b f(x) \, \dif x \approx \sum_{i=1}^n w_i f(x_i)
-\]</span></p>
+<p>The slides use <a href="https://quarto.org/">Quarto</a> and <a href="https://www.latex-project.org/">LaTeX</a>. Find the source in <a href="https://github.com/fjhickernell/MATH563Spring2027">MATH563Spring2027 on GitHub</a></p>
 </section></section>
 <section id="statistics" class="title-slide slide level1 center" data-state="goldborder">
 <h1>Statistics</h1>
@@ -762,62 +747,61 @@ From Data
 <section>
 <section id="examples" class="title-slide slide level1 center">
 <h1>Examples</h1>
-<p>Let’s look at</p>
 <ul>
 <li><a href="#/approval-ratings">Approval ratings</a></li>
-<li><a href="#/life-gdp">Life expectancy explained by gross domestic (GDP) product per capita</a></li>
+<li><a href="#/life-gdp">Life expectancy and gross domestic product (GDP) per capita</a></li>
 <li><a href="#/trapezoidal">Numerical integration (quadrature)</a></li>
 </ul>
 </section>
 <section id="approval-ratings" class="slide level2">
 <h2>Approval ratings</h2>
-<p>The Gallup Poll tracks the <a href="https://news.gallup.com/poll/203198/presidential-approval-ratings-donald-trump.aspx">approval ratings of US presidents</a> according to a <a href="https://www.gallup.com/224855/gallup-poll-work.aspx">careful polling methodology</a></p>
-<ul>
-<li>Each week they telephone <span class="math inline">\(n=1500\)</span> adults</li>
-<li>Their sampling error for the approval ratings is about <span class="math inline">\(4\%\)</span></li>
-</ul>
-<p>Let <span class="math inline">\(Y \sim \Bern(\mu)\)</span>, a <span class="alert">Bernoulli</span> (free throw shooting) distribution with probability of success <span class="math inline">\(\mu\)</span>, <span class="math display">\[
-\Prob(Y =y) = \begin{cases} \mu, &amp; y=1, \text{ (yes, approve)}\\
-1-\mu, &amp; y = 0, \text{ (no, do not approve)}
+<p>In 2017, <a href="https://www.gallup.com/224855/gallup-poll-work.aspx">Gallup</a> interviewed about 1,500 US adults per week to track <a href="https://news.gallup.com/poll/203198/presidential-approval-ratings-donald-trump.aspx">presidential approval</a></p>
+<p>Model one adult’s response <span class="math inline">\(Y\)</span> as <span class="alert">Bernoulli</span> with approval probability <span class="math inline">\(\mu\)</span> <span class="math display">\[
+Y \sim \Bern(\mu),\qquad \Prob(Y =y) = \begin{cases} \mu, &amp; y=1 \text{ (approve)}\\
+1-\mu, &amp; y = 0 \text{ (do not approve)}
 \end{cases}
 \]</span></p>
 <div class="columns">
 <div class="column" style="width:60%;">
-<p>If <span class="math inline">\(Y_1, \ldots, Y_n \IIDsim \Bern(\mu)\)</span>, then <span class="math display">\[\begin{align*}
+<p>For <span class="math inline">\(n=1500\)</span> <span class="alert">independent</span> responses <span class="math inline">\(Y_i\)</span>, the histogram shows 5,000 simulated sample proportions</p>
+<p><span class="math display">\[\begin{align*}
 T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu) \\
 \Prob(T = t) &amp; = \binom{n}{t} \mu^t (1-\mu)^{n-t}\\
-\barY &amp;:= \frac 1n (Y_1 + \cdots + Y_n) \appxsim  \Norm\bigl(\mu,\mu(1-\mu)/n\bigr) \\
-&amp; \hspace{8.5em}  \text{by the }\class{alert}{\text{Central Limit Theorem}}
+\barY &amp;:= T/n \appxsim \Norm\bigl(\mu,\mu(1-\mu)/n\bigr) \\
+&amp; \text{by the }\class{alert}{\text{Central Limit Theorem}}
 \end{align*}\]</span></p>
 </div><div class="column" style="width:40%;">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="../classlib/classlib/quarto/assets/figures/approval_rating/ybar_histogram_approval.png" class="quarto-figure quarto-figure-center" style="width:100.0%"></p>
+<p><img data-src="../classlib/classlib/quarto/assets/figures/approval_rating/ybar_histogram_approval.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Histogram of 5,000 simulated sample proportions with true approval probability 0.36"></p>
 </figure>
 </div>
 </div></div>
 </section>
 <section class="slide level2">
 
-<p>If <span class="math inline">\(Y_1, \ldots, Y_n \IIDsim \Bern(\mu)\)</span>, then we can construct a <span class="alert">confidence interval</span> that <span class="alert">captures</span> the true approval rating with high probability: <span class="math display">\[\begin{align*}
-T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t} \mu^t (1-\mu)^{n-t}\\
-\barY &amp;:= \frac 1n (Y_1 + \cdots + Y_n) \appxsim  \Norm\bigl(\mu,\mu(1-\mu)/n\bigr) \quad \text{by the }\class{alert}{\text{Central Limit Theorem}}
-\end{align*}\]</span></p>
+<p>How precisely does the sample proportion <span class="math inline">\(\barY\)</span> estimate the approval probability <span class="math inline">\(\mu\)</span>?</p>
+<p>By the <span class="alert">Central Limit Theorem</span>, for large <span class="math inline">\(n\)</span> and <span class="math inline">\(0&lt;\mu&lt;1\)</span> <span class="math display">\[
+\frac{\barY-\mu}{\sqrt{\mu(1-\mu)/n}} \appxsim \Norm(0,1)
+\]</span></p>
 <div class="columns">
 <div class="column" style="width:75%;">
 <div class="fragment" data-fragment-index="1" style="width:100%; margin:0;" data-markdown="1">
 <p><span class="math display">\[\begin{align*}
-95\% &amp; \approx \Prob\Bigl[\mu - 1.96\sqrt{\mu(1-\mu)/n} \le \class{alert}{\barY} \le \mu + 1.96\sqrt{\mu(1-\mu)/n}\Bigr] \\
-&amp; = \Prob\Bigl[\barY - 1.96\sqrt{\mu(1-\mu)/n} \le \class{alert}{\mu} \le \barY + 1.96\sqrt{\mu(1-\mu)/n}\Bigr] \\
-&amp; \approx \Prob\Bigl[\barY - 1.96\sqrt{\barY(1-\barY)/n} \le \class{alert}{\mu} \le \barY + 1.96\sqrt{\barY(1-\barY)/n}\Bigr] \\
-&amp; \le \Prob\Bigl[\barY - 1/\sqrt{n} \le \class{alert}{\mu} \le \barY + 1/\sqrt{n} \Bigr] \quad \text{since } \sqrt{\barY(1-\barY)} \le 1/2
-\end{align*}\]</span> For <span class="math inline">\(n = 1000\)</span> we get <span class="math inline">\(1/\sqrt{n} \approx 3\%\)</span>. <a class="button" style="margin-left:2em;" href="../classlib/classlib/notebooks/approval_rating_bernoulli_binomial_clt_ci.ipynb" download=""> ⬇ Approval Rating Jupyter 📓 </a></p>
+0.95 &amp; \approx \Prob\Bigl[\lvert\barY-\mu\rvert \le 1.96\sqrt{\mu(1-\mu)/n}\Bigr] \\
+&amp; \approx \Prob\Bigl[\lvert\barY-\mu\rvert \le 1.96\sqrt{\barY(1-\barY)/n}\Bigr]
+\end{align*}\]</span></p>
+<p>The <span class="alert">approximate 95% confidence interval</span> is <span class="math display">\[
+\barY \pm 1.96\sqrt{\barY(1-\barY)/n}
+\]</span></p>
+<p>Since <span class="math inline">\(\barY(1-\barY)\le 1/4\)</span>, the margin of error is at most <span class="math inline">\(0.98/\sqrt{1500}\)</span>, about <span class="alert">2.5 percentage points</span></p>
+<p><a class="button" style="margin-left:2em;" href="../classlib/classlib/notebooks/approval_rating_bernoulli_binomial_clt_ci.ipynb" download=""> ⬇ Approval ratings notebook </a></p>
 </div>
 </div><div class="column" style="width:23%;">
 <div class="fragment" data-fragment-index="1">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="../classlib/classlib/quarto/assets/figures/approval_rating/ci_failure_approval.png" class="quarto-figure quarto-figure-center" style="width:100.0%"></p>
+<p><img data-src="../classlib/classlib/quarto/assets/figures/approval_rating/ci_failure_approval.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Dashed intervals miss the true approval probability in a simulation of 250 confidence intervals"></p>
 </figure>
 </div>
 </div>
@@ -829,7 +813,7 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 <li><span class="alert">Population</span> — US adults</li>
 <li><span class="alert">Model</span> — independent Bernoulli responses <span class="math inline">\(Y_i\)</span> with approval probability <span class="math inline">\(\mu\)</span>
 <ul>
-<li>The model ignores demographic factors that may explain approval</li>
+<li>This model gives each response equal weight. Gallup weights its survey data</li>
 </ul></li>
 <li><span class="alert">Estimation</span> — the sample mean <span class="math inline">\(\barY\)</span> estimates the population mean <span class="math inline">\(\mu\)</span>
 <ul>
@@ -842,52 +826,76 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 <li><span class="bayesian-interval">A <span class="alert">Bayesian</span> 95% credible interval contains <span class="math inline">\(\mu\)</span> with posterior probability 0.95</span> (see <a href="https://fjhickernell.github.io/MATH574Spring2027/">MATH 574</a>)</li>
 </ul></li>
 </ul>
+<div class="key-point">
+<p>MATH 563 takes a primarily frequentist (classical) approach to inference, with an emphasis on confidence intervals and hypothesis tests</p>
+</div>
 </section>
 <section id="life-gdp" class="slide level2">
 <h2>Life expectancy vs gross domestic product (GDP) per capita</h2>
-<p>Countries differ dramatically in both <span class="alert">life expectancy</span> and <span class="alert">economic output</span>. A classic dataset (World Bank / Gapminder) records, for each country,</p>
-<ul>
-<li>Life <span class="math inline">\(=\)</span> Life expectancy at birth (years)</li>
-<li>GDP <span class="math inline">\(=\)</span> Gross domestic product per capita (USD, purchasing-power adjusted)</li>
-</ul>
-<p>Each point represents <strong>one country</strong>, not one individual. We are interested in the conditional behavior of life expectancy with given national income:</p>
 <div class="columns">
 <div class="column" style="width:50%;">
-<p><span class="math display">\[
-\Ex(\text{Life} | \text{GDP} = x)
+<p>Each point represents one of 142 countries in the 2007 <span class="alert">Gapminder</span> data</p>
+<ul>
+<li>Life expectancy at birth in years</li>
+<li>GDP per capita in purchasing-power-adjusted US dollars</li>
+</ul>
+<p>At GDP per capita <span class="math inline">\(x\)</span>, what is the <span class="alert">mean life expectancy</span> across countries? <span class="math display">\[
+\Ex(\text{Life} \mid \text{GDP} = x)
 \]</span></p>
 </div><div class="column" style="width:47%;">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="../classlib/classlib/quarto/assets/figures/health_wealth_gapminder/health_wealth_linear_scale.png" class="quarto-figure quarto-figure-center" style="width:100.0%"></p>
+<p><img data-src="../classlib/classlib/quarto/assets/figures/health_wealth_gapminder/health_wealth_linear_scale.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Life expectancy rises steeply at low GDP per capita and levels off at high GDP per capita"></p>
 </figure>
 </div>
 </div></div>
 </section>
 <section class="slide level2">
 
-<p>The scatterplot of life expectancy versus GDP per capita reveals two important statistical features.</p>
 <h3 id="nonlinearity">Nonlinearity</h3>
-<p>Increases in GDP have a <span class="alert">much larger effect</span> on life expectancy at low income levels than at high income levels</p>
+<p>The association between GDP per capita and life expectancy is <span class="alert">steeper</span> at low income levels</p>
 <h3 id="heteroscedasticity">Heteroscedasticity</h3>
 <p>Countries with low GDP exhibit <span class="alert">much greater variability</span> in life expectancy</p>
 <div class="columns">
 <div class="column" style="width:65%;">
-<p>Take logarithm to treat this <span class="math display">\[
+<p>Use log GDP per capita to model the nonlinear relationship <span class="math display">\[
 \Ex(\text{Life}  \mid \text{GDP} = x) \approx \alpha + \beta \log(x)
 \]</span></p>
 <ul>
-<li><span class="math inline">\(\beta\)</span> measures years of life gained per <span class="alert">multiplicative</span> increase in GDP</li>
+<li>Doubling GDP per capita corresponds to a change of <span class="math inline">\(\beta\log(2)\)</span> years in mean life expectancy</li>
 <li>The log scale naturally reflects <span class="alert">diminishing returns</span></li>
 </ul>
-<p><a class="button" style="margin-left:2em;" href="../classlib/classlib/notebooks/health_wealth_gapminder_regression.ipynb" download=""> ⬇ Health vs.&nbsp;Wealth 📓 </a></p>
+<p><a class="button" style="margin-left:2em;" href="../classlib/classlib/notebooks/health_wealth_gapminder_regression.ipynb" download=""> ⬇ Life expectancy and GDP notebook </a></p>
 </div><div class="column" style="width:35%;">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="../classlib/classlib/quarto/assets/figures/health_wealth_gapminder/health_wealth_semilogx_scale.png" class="quarto-figure quarto-figure-center" style="width:100.0%"></p>
+<p><img data-src="../classlib/classlib/quarto/assets/figures/health_wealth_gapminder/health_wealth_semilogx_scale.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Life expectancy versus GDP per capita on a logarithmic scale"></p>
 </figure>
 </div>
 </div></div>
+</section>
+<section id="life-gdp-intervals" class="slide level2">
+<h2>Life expectancy at a given GDP per capita in 2007</h2>
+<div class="columns">
+<div class="column" style="width:67%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="../classlib/classlib/quarto/assets/figures/health_wealth_gapminder/health_wealth_intervals.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Fitted line for 142 countries, with a narrow orange confidence band inside a wider blue prediction band"></p>
+</figure>
+</div>
+</div><div class="column" style="width:31%;">
+<h3>
+Pointwise 95% intervals
+</h3>
+<ul>
+<li><span class="alert">Confidence interval</span> for mean life expectancy across countries</li>
+<li><span class="alert">Prediction interval</span> for life expectancy in one more country</li>
+</ul>
+<p>The prediction interval is wider because countries at the same GDP per capita can differ in life expectancy</p>
+</div></div>
+<div class="key-point">
+<p>The model assumes constant error variance, yet the data show more scatter at low GDP</p>
+</div>
 </section>
 <section class="slide level2">
 
@@ -900,7 +908,7 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 </ul></li>
 <li><span class="alert">Uncertainty</span> — a confidence interval for the mean at a given <span class="math inline">\(x\)</span>
 <ul>
-<li>Account for the greater variability among countries with low GDP</li>
+<li>The constant-variance model may understate uncertainty at low GDP</li>
 </ul></li>
 <li><span class="alert">Interpretation</span>
 <ul>
@@ -912,22 +920,22 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 </section>
 <section id="trapezoidal" class="slide level2">
 <h2>Numerical integration</h2>
-<p>Computational mathematics seems distinct from statistics, but there is an overlap.</p>
-<p>Suppose that <span class="math inline">\(f\)</span> is a random function defined in <span class="math inline">\([0,1]\)</span>, in particular, a <span class="alert">Gaussian process</span>, i.e., <span class="math inline">\(f \sim \GP(0,K)\)</span>. This means that for any distinct <span class="math inline">\(x_1, \ldots, x_n \in [0,1]\)</span>, the random vector of function values, <span class="math inline">\(\vf := \bigl(f(x_1), \ldots, f(x_n) \bigr)^\top\)</span>, has a <span class="alert">multivariate Gaussian distribution</span> with</p>
-<ul>
-<li><span class="alert">Mean</span> <span class="math inline">\(\vmu = \Ex(\vf) = \vzero\)</span></li>
-<li><span class="alert">Covariance matrix</span> <span class="math inline">\(\mSigma := \Ex(\vf \vf^\top) = \bigl(\Ex[f(x_i)f(x_j)]\bigr)_{i,j=1}^n  = \bigl(K(x_i,x_j)\bigr)_{i,j=1}^n =: \mK\)</span></li>
-</ul>
-<div class="fragment" data-fragment-index="1" style="width:100%; margin:0;" data-markdown="1">
-<p>If this is the Bayesian prior belief about <span class="math inline">\(f\)</span>, then the <span class="alert">Bayesian posterior</span> mean of the function conditioned on the data <span class="math inline">\(\vf = \vy\)</span> is <span class="math display">\[
-\Ex\bigl[f(x) \mid \vf  = \vy\bigr] = \vy^\top \mK^{-1} \vk(x) , \quad
-\text{where } \vk(x) = \bigl( K(x,x_i) \bigr)_{i=1}^n
+<p>We observe a function <span class="math inline">\(f\)</span> at distinct nodes <span class="math inline">\(x_1,\ldots,x_n\)</span> in <span class="math inline">\([0,1]\)</span> and want to estimate its integral</p>
+<p>Model <span class="math inline">\(f\)</span> as a <span class="alert">Gaussian process</span> with mean zero and covariance kernel <span class="math inline">\(K\)</span> <span class="math display">\[
+\vf := (f(x_1),\ldots,f(x_n))^\top \sim \Norm(\vzero,\mK),
+\qquad \mK := \bigl(K(x_i,x_j)\bigr)_{i,j=1}^n
 \]</span></p>
-<p>The Bayesian posterior mean integral of <span class="math inline">\(f\)</span> conditioned on the data is</p>
-<p><span class="math display">\[
-\Ex\biggl[\int_0^1 f(x) \, \dif x \mid \vf  = \vy\biggr] = \vy^\top \mK^{-1} \int_0^1 \vk(x) \, \dif x
+<div class="fragment">
+<p>For invertible <span class="math inline">\(\mK\)</span> and observations <span class="math inline">\(\vf = \vy\)</span>, the <span class="alert">posterior mean</span> at <span class="math inline">\(x\)</span> is <span class="math display">\[
+\Ex[f(x) \mid \vf = \vy] = \vy^\top\mK^{-1}\vk(x),
+\qquad \vk(x) := \bigl(K(x,x_i)\bigr)_{i=1}^n
 \]</span></p>
-<p>For <span class="math inline">\(K(t,x) = 2 - \lvert t - x\rvert\)</span> this is the <span class="alert">trapezoidal rule</span>. <a class="button" style="margin-left:2em;" href="../classlib/classlib/notebooks/Bayesian_quadrature.ipynb" download=""> ⬇ Bayesian Quadrature 📓 </a></p>
+<p>Integrating gives the posterior mean of the integral <span class="math display">\[
+\Ex\biggl[\int_0^1 f(x)\,\dif x \mid \vf = \vy\biggr]
+= \vy^\top \mK^{-1} \int_0^1 \vk(x)\,\dif x
+\]</span></p>
+<p>With <span class="math inline">\(K(t,x)=2-|t-x|\)</span> and an equally spaced grid including <span class="math inline">\(0\)</span> and <span class="math inline">\(1\)</span>, we obtain the <span class="alert">trapezoidal rule</span></p>
+<p><a class="button" href="../classlib/classlib/notebooks/Bayesian_quadrature.ipynb" download="">⬇ Bayesian quadrature notebook</a></p>
 </div>
 </section>
 <section class="slide level2">
@@ -945,34 +953,46 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 </ul></li>
 <li><span class="alert">Interpretation</span> — the kernel can lead to a familiar quadrature rule
 <ul>
-<li>For <span class="math inline">\(K(t,x) = 2 - |t-x|\)</span>, the posterior mean gives the trapezoidal rule</li>
+<li>For <span class="math inline">\(K(t,x) = 2 - |t-x|\)</span> on an equally spaced grid including <span class="math inline">\(0\)</span> and <span class="math inline">\(1\)</span>, we recover the trapezoidal rule</li>
 </ul></li>
 </ul>
 </section></section>
 <section>
 <section id="probability-review" class="title-slide slide level1 center">
 <h1>Probability Review</h1>
+<div class="columns">
+<div class="column" style="width:49%;">
 <ul>
-<li><a href="#/prob-concepts">Key concepts</a></li>
+<li><a href="#/prob-concepts">Key probability concepts</a></li>
 <li><a href="#/prob-distrib">Important distributions</a></li>
+<li><a href="#/mixed-distribution">Mixed random variables</a></li>
 <li><a href="#/conditional-prob">Conditional probability</a></li>
+<li><a href="#/bayesian-inference">Bayesian inference</a></li>
+<li><a href="#/conditional-exp">Conditional expectation</a></li>
+</ul>
+</div><div class="column" style="width:49%;">
+<ul>
 <li><a href="#/type-conv">Types of convergence</a></li>
 <li><a href="#/clt">Central Limit Theorem</a></li>
+<li><a href="#/markov-chebyshev">Markov’s and Chebyshev’s inequalities</a></li>
+<li><a href="#/wlln">Weak Law of Large Numbers (via Chebyshev)</a></li>
+<li><a href="#/slutsky">Slutsky’s theorem</a></li>
 </ul>
+</div></div>
 </section>
 <section id="prob-concepts" class="slide level2">
 <h2>Key probability concepts</h2>
 <p><span class="small">(CB Ch. 1–2; WMS Ch. 1–2)</span></p>
 <ul>
-<li><p><span class="alert">Outcome</span> — a single possible result of a random process, e.g., <code>yes</code>, <span class="math inline">\(0.5\)</span>, <span class="math inline">\((1,-2)\)</span>.</p></li>
-<li><p><span class="alert">Sample space</span> — the set of all possible outcomes, e.g., <span class="math inline">\(\{\text{yes},\text{no}\}\)</span>, <span class="math inline">\(\reals\)</span>.</p></li>
-<li><p><span class="alert">Event</span> — a <em>subset of the sample space</em> to which we may assign a probability, e.g., intervals like <span class="math inline">\([0,\infty)\)</span> or regions such as <span class="math inline">\(\{(x,y) : x^2 + y^2 \le 1\}\)</span>.</p></li>
-<li><p><span class="alert">Event space</span> — a collection of events (subsets of the sample space) that we are allowed to assign probabilities to.</p></li>
+<li><p><span class="alert">Outcome</span> — a single possible result of a random process, e.g., <code>yes</code>, <span class="math inline">\(0.5\)</span>, <span class="math inline">\((1,-2)\)</span></p></li>
+<li><p><span class="alert">Sample space</span> — the set of all possible outcomes, e.g., <span class="math inline">\(\{\text{yes},\text{no}\}\)</span>, <span class="math inline">\(\reals\)</span></p></li>
+<li><p><span class="alert">Event</span> — a measurable subset of the sample space, e.g., <span class="math inline">\([0,\infty)\)</span> or <span class="math inline">\(\{(x,y) : x^2 + y^2 \le 1\}\)</span></p></li>
+<li><p><span class="alert">Event space</span> — a collection of events containing the sample space and closed under complements and countable unions</p></li>
 <li><p><span class="alert">Probability</span> — a function <span class="math inline">\(\Prob:\text{event space}\to[0,1]\)</span> satisfying:</p>
 <ul>
 <li><span class="math inline">\(0 \le \Prob(A) \le 1\)</span> for every event <span class="math inline">\(A\)</span></li>
 <li><span class="math inline">\(\Prob(\text{sample space}) = 1\)</span></li>
-<li>If <span class="math inline">\(A \cap B = \varnothing\)</span>, then <span class="math inline">\(\Prob(A \cup B) = \Prob(A) + \Prob(B)\)</span></li>
+<li>For pairwise disjoint events <span class="math inline">\(A_i\)</span>, <span class="math inline">\(\Prob(\bigcup_i A_i) = \sum_i \Prob(A_i)\)</span></li>
 </ul></li>
 </ul>
 </section>
@@ -991,7 +1011,7 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 </ul></li>
 <li><p><span class="alert">Probability density function (PDF)</span> <span class="math inline">\(\varrho\)</span> of an absolutely continuous random variable <span class="math inline">\(X\)</span></p>
 <ul>
-<li><span class="math inline">\(\varrho(x) := F'(x)\)</span></li>
+<li><span class="math inline">\(\varrho(x) = F'(x)\)</span> almost everywhere</li>
 </ul></li>
 </ul>
 </section>
@@ -1004,7 +1024,7 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 <li><span class="math inline">\(\displaystyle \Ex[f(X)] : =  \int f(x) \varrho(x) \, \dif x\)</span> for continuous random variables</li>
 <li><span class="math inline">\(\displaystyle \Ex[f(X)] : =  \int f(x)  \, \dif F(x)\)</span> in general (see <a href="https://en.wikipedia.org/wiki/Lebesgue-Stieltjes_integration">Lebesgue–Stieltjes integral</a>)</li>
 </ul></li>
-<li><span class="alert">Mean</span> of <span class="math inline">\(X\)</span> is <span class="math inline">\(\mu : = \Ex(X) \exeq \Argmin{m\in\reals} \Ex[(X-m)^2]\)</span>
+<li><span class="alert">Mean</span> of <span class="math inline">\(X\)</span> with finite second moment is <span class="math inline">\(\mu := \Ex(X) \exeq \Argmin{m\in\reals} \Ex[(X-m)^2]\)</span>
 <ul>
 <li><span class="math inline">\(\Ex(a X + Y) \exeq a \Ex(X) + \Ex(Y)\)</span></li>
 </ul></li>
@@ -1012,22 +1032,22 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 <ul>
 <li><span class="alert">Standard deviation</span> of <span class="math inline">\(X\)</span> is <span class="math inline">\(\std(X) := \sigma = \sqrt{\var(X)}\)</span></li>
 </ul></li>
-<li><span class="alert">Median</span> of <span class="math inline">\(X\)</span> is <span class="math inline">\(\med(X) : = Q(1/2) \in
+<li>A <span class="alert">median</span> of <span class="math inline">\(X\)</span> with finite first moment is <span class="math inline">\(\med(X) := Q(1/2) \in
 \Argmin{m\in\reals} \Ex (\lvert X-m \rvert)\)</span></li>
 </ul>
 </section>
 <section class="slide level2">
 
 <ul>
-<li><p><span class="math inline">\((X,Y)\)</span> are <span class="alert">independent</span> iff <span class="math inline">\(F_{X,Y}(x,y) = F_X(x) F_Y(y)\)</span> for all <span class="math inline">\(x,y\)</span></p>
+<li><p><span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> are <span class="alert">independent</span> iff <span class="math inline">\(F_{X,Y}(x,y) = F_X(x) F_Y(y)\)</span> for all <span class="math inline">\(x,y\)</span></p>
 <ul>
-<li>or equivalently <span class="math inline">\(\varrho_{X,Y}(x,y) = \varrho_X(x) \varrho_Y(y)\)</span> for all <span class="math inline">\(x,y\)</span></li>
+<li>For a joint PMF or PDF, <span class="math inline">\(\varrho_{X,Y}(x,y)=\varrho_X(x)\varrho_Y(y)\)</span> almost everywhere for densities</li>
 </ul></li>
-<li><p><span class="alert">Covariance</span> <span class="math inline">\(\cov(X,Y) : = \Ex[(X- \mu_X)(Y - \mu_Y)]\)</span></p>
+<li><p><span class="alert">Covariance</span> <span class="math inline">\(\cov(X,Y) := \Ex[(X- \mu_X)(Y - \mu_Y)]\)</span> for finite second moments</p>
 <ul>
 <li><span class="math inline">\(\var(aX + Y) \exeq a^2 \var(X) + \var(Y)\)</span> if <span class="math inline">\(\cov(X,Y) = 0\)</span></li>
 </ul></li>
-<li><p><span class="alert">Correlation</span> <span class="math inline">\(\displaystyle \corr(X,Y) : = \frac{\cov(X,Y)}{\std(X) \std(Y)}\)</span></p></li>
+<li><p><span class="alert">Correlation</span> <span class="math inline">\(\displaystyle \corr(X,Y) := \frac{\cov(X,Y)}{\std(X) \std(Y)}\)</span> for positive standard deviations</p></li>
 <li><p>Independence <span class="math inline">\(\implies\)</span> zero correlation, but zero correlation <span class="math inline">\(\notimplies\)</span> independence</p>
 <div class="fragment" data-fragment-index="1" style="width:100%; margin:0;" data-markdown="1">
 <ul>
@@ -1051,10 +1071,10 @@ T &amp;:= Y_1 + \cdots + Y_n \sim \Bin(n,\mu), \quad \Prob(T = t) = \binom{n}{t}
 <li><p><span class="alert">Binomial</span> (free-throw shooting, discrete) <span class="math inline">\(\Bin(n,p)\)</span> <span class="math display">\[
 \varrho(x) : = \Prob(X=x) = \binom{n}{x} p^x (1-p)^{n-x}, \ x =0, \ldots, n; \quad \Ex(X) = np, \; \var(X) = np(1-p)
 \]</span></p></li>
-<li><p><span class="alert">Exponential</span> (taxi waiting, continuous) <span class="math inline">\(\Exp(\lambda)\)</span> <span class="math display">\[
+<li><p><span class="alert">Exponential</span> (taxi waiting, continuous) <span class="math inline">\(\Exp(\lambda)\)</span> with rate <span class="math inline">\(\lambda&gt;0\)</span> <span class="math display">\[
 F(x): = 1 - \exp(-\lambda x),\ \varrho(x) : = \lambda \exp(-\lambda x), \ x \ge 0; \quad \Ex(X) = 1/\lambda, \quad \var(X) = 1/\lambda^2
 \]</span></p></li>
-<li><p><span class="alert">Uniform</span> (random number generation, continuous) <span class="math inline">\(\Unif(a,b)\)</span> <span class="math display">\[\begin{gather*}
+<li><p><span class="alert">Uniform</span> (random number generation, continuous) <span class="math inline">\(\Unif(a,b)\)</span> with <span class="math inline">\(a&lt;b\)</span> <span class="math display">\[\begin{gather*}
 F(x) : = \begin{cases} 0, &amp; -\infty &lt; x &lt; a, \\
 \displaystyle \frac{x - a}{b - a}, &amp; a \le x &lt; b, \\
 1, &amp; b \le x &lt; \infty,
@@ -1108,11 +1128,11 @@ F(x) : = \begin{cases} 0, &amp; -\infty &lt; x &lt; a, \\
 \end{align*}\]</span></p></li>
 </ul>
 </section>
-<section id="a-mixed-partially-discrete-partially-continuous-random-variable" class="slide level2">
-<h2>A mixed (partially discrete, partially continuous) random variable</h2>
+<section id="mixed-distribution" class="slide level2">
+<h2>Mixed random variables</h2>
 <ul>
 <li>Discrete random variables have a PMF</li>
-<li>Continuous random variables have a PDF</li>
+<li>Absolutely continuous random variables have a PDF</li>
 <li>Some random variables are <span class="alert">mixed</span></li>
 </ul>
 <p><span class="alert">Zero-inflated exponential distribution</span> — <span class="math inline">\(X\)</span> is the waiting time for a taxi</p>
@@ -1142,7 +1162,7 @@ F(x) &amp;= \begin{cases}
 <ul>
 <li>Be a nondecreasing, right-continuous function on <span class="math inline">\(\mathbb{R}\)</span></li>
 <li>Have (possible) discontinuities at <span class="math inline">\(-\infty &lt;  x_1 &lt; \ldots &lt; x_N &lt; \infty\)</span></li>
-<li>Be differentiable between its jump points, with <span class="math inline">\(\varrho(x)=F'(x)\)</span> there</li>
+<li>Be absolutely continuous between jumps, with density <span class="math inline">\(\varrho(x)=F'(x)\)</span> almost everywhere</li>
 </ul>
 <p>and let <span class="math inline">\(f\)</span> be a suitable function</p>
 <p>The Lebesgue–Stieltjes integral of <span class="math inline">\(f\)</span> with respect to <span class="math inline">\(F\)</span> can be written as <span class="math display">\[\begin{align*}
@@ -1153,34 +1173,29 @@ F(x) &amp;= \begin{cases}
 </section>
 <section id="conditional-prob" class="slide level2">
 <h2>Conditional probability</h2>
-<p><span class="small">(CB §1.3, §4.2; WMS 2.7)</span></p>
-<p>The <span class="alert">conditional probability</span> means restricting attention to outcomes where <span class="math inline">\(B\)</span> occurs, then measure how often <span class="math inline">\(A\)</span> occurs within that restricted universe of <span class="math inline">\(A\)</span> given <span class="math inline">\(B\)</span> (with <span class="math inline">\(\Prob(B)&gt;0\)</span>): <span class="math display">\[
-\Prob(A \mid B)
-=
-\frac{\Prob(A \cap B)}{\Prob(B)},
-\]</span> which means restricting attention to outcomes where <span class="math inline">\(B\)</span> occurs, then measuring how often <span class="math inline">\(A\)</span> occurs within that restricted universe.</p>
+<p><span class="small">(CB §1.3, §4.2; WMS §2.7)</span></p>
+<p>Given that <span class="math inline">\(B\)</span> occurs, what is the probability of <span class="math inline">\(A\)</span>? For <span class="math inline">\(\Prob(B)&gt;0\)</span>, the <span class="alert">conditional probability</span> is <span class="math display">\[
+\Prob(A \mid B) = \frac{\Prob(A \cap B)}{\Prob(B)}
+\]</span></p>
 <ul>
 <li><p><span class="alert">Multiplication rule</span>: <span class="math inline">\(\Prob(A \cap B)
 =
 \Prob(A \mid B) \Prob(B)\)</span></p></li>
 <li><p><span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> are <span class="alert">independent</span> if <span class="math inline">\(\Prob(A \mid B) = \Prob(A)\)</span> or equivalently <span class="math inline">\(\Prob(A \cap B)=\Prob(A)\Prob(B)\)</span></p></li>
 </ul>
-<h3 id="bayes-rule">Bayes’ Rule</h3>
+<h3 id="bayes-rule">Bayes’ rule</h3>
 <p><span class="math display">\[
 \Prob(A \mid B)
 =
 \frac{\Prob(B \mid A) \, \Prob(A)}{\Prob(B)},
-\qquad \Prob(B)&gt;0
+\qquad \Prob(A)&gt;0,\ \Prob(B)&gt;0
 \]</span></p>
 </section>
 <section class="slide level2">
 
-<p>Let <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> have <span class="alert">joint density</span> <span class="math inline">\(\varrho_{X,Y}(x,y)\)</span>. The <span class="alert">conditional density</span> of <span class="math inline">\(X\)</span> given <span class="math inline">\(Y=y\)</span> is <span class="math display">\[
-\varrho_{X\mid Y}(x \mid y)
-=
-\frac{\varrho_{X,Y}(x,y)}{\varrho_Y(y)},
-\qquad
-\varrho_Y(y)=\int \varrho_{X,Y}(x,y) \, \dif x \text{ is the }\class{alert}{\text{marginal density}} \text{ of } Y
+<p>For a <span class="alert">joint density</span> <span class="math inline">\(\varrho_{X,Y}\)</span>, the marginal density of <span class="math inline">\(Y\)</span> is <span class="math inline">\(\varrho_Y(y)=\int \varrho_{X,Y}(x,y)\,\dif x\)</span></p>
+<p>For <span class="math inline">\(\varrho_Y(y)&gt;0\)</span>, the <span class="alert">conditional density</span> of <span class="math inline">\(X\)</span> given <span class="math inline">\(Y=y\)</span> is <span class="math display">\[
+\varrho_{X\mid Y}(x \mid y) = \frac{\varrho_{X,Y}(x,y)}{\varrho_Y(y)}
 \]</span></p>
 <h3 id="bayes-rule-for-densities">Bayes’ rule for densities</h3>
 <p><span class="math display">\[
@@ -1188,61 +1203,44 @@ F(x) &amp;= \begin{cases}
 =
 \frac{\varrho_{Y\mid X}(y\mid x)\,\varrho_X(x)}{\varrho_Y(y)}
 \]</span></p>
-<p><span class="math inline">\(\exstar\)</span> If you meet an introvert, is she more likely to be a librarian or a salesman?</p>
-<p><span class="math inline">\(\exstar\)</span> What probability distributions defined on <span class="math inline">\([0,\infty)\)</span> satisfy the <span class="alert">memoryless</span> property, i.e.&nbsp;<span class="math inline">\(\Prob[X &gt; t + x | X &gt; t] = \Prob[X &gt; x]\)</span>?</p>
+<p><span class="math inline">\(\exstar\)</span> A survey reaches ten times as many people by phone as online. Online respondents are twice as likely to approve as phone respondents. Given approval, which method is more likely?</p>
+<p><span class="math inline">\(\exstar\)</span> Show that an exponential waiting time <span class="math inline">\(X\)</span> has the <span class="alert">memoryless</span> property <span class="math inline">\(\Prob(X &gt; t+x \mid X &gt; t) = \Prob(X &gt; x)\)</span> for <span class="math inline">\(t,x \ge 0\)</span></p>
 </section>
 <section id="bayesian-statistics-to-approximate-and-integrate-functions" class="slide level2">
 <h2>Bayesian statistics to approximate and integrate functions</h2>
-<p>We assume that <span class="math inline">\(f\)</span>, the function to approximate or integrate, is an instance of a Gaussian process, <span class="math inline">\(\GP(0,K)\)</span>. This means that</p>
-<p><span class="math display">\[\begin{gather*}
-\vf := \bigl(f(x_1), \ldots, f(x_n) \bigr)^\top \sim \Norm(\vzero, \mK), \quad \text{where }\mK : = \bigl(K(x_i,x_j)\bigr)_{i,j=1}^n \\
-\tvf := \bigl(f(x_1), \ldots, f(x_n), f(x) \bigr)^\top \sim \Norm(\vzero, \tmK) \\
-\text{where }
-\tmK : = \left(\begin{array}{c|c}
+<p>Recall the <span class="alert">Gaussian process</span> model <span class="math inline">\(f\sim\GP(0,K)\)</span> with observed values <span class="math inline">\(\vf=\vy\)</span> at <span class="math inline">\(x_1,\ldots,x_n\)</span></p>
+<p>At a new point <span class="math inline">\(x\)</span>, the joint covariance matrix <span class="math inline">\(\tmK\)</span> of <span class="math inline">\(\vf\)</span> and <span class="math inline">\(f(x)\)</span> is <span class="math display">\[
+\tmK = \begin{pmatrix}
 \mK &amp; \vk(x) \\
-\hline
 \vk^\top(x) &amp; K(x,x)
-\end{array}
-\right)
-, \quad \vk(x) = \bigl( K(x,x_i) \bigr)_{i=1}^n
-\end{gather*}\]</span> and so the conditional density of <span class="math inline">\(f(x)\)</span> given <span class="math inline">\(\vf = \vy\)</span>, where <span class="math inline">\(\vy\)</span> is the observed data, is<br>
-<span class="math display">\[\begin{align*}
-\varrho_{f(x) | \vf}(z | \vy) = \frac{\varrho_{\tvf}(\tvy)}{\varrho_{\vf}(\vy)} = \frac{\frac{\exp(-\tvy^\top \tmK^{-1} \tvy/2)}{\sqrt{(2 \pi)^{n+1} \det(\tmK)}}}{\frac{\exp(-\vy^\top \mK^{-1} \vy/2)}{\sqrt{(2 \pi)^{n} \det(\mK)}}}
-= \frac{\exp([-\tvy^\top \tmK^{-1} \tvy + \vy^\top \mK^{-1} \vy]/2)}{\sqrt{(2 \pi) \det(\tmK)/\det(\mK)}}
-\end{align*}\]</span> where <span class="math inline">\(\tvy = (\vy^\top, z)^\top\)</span></p>
+\end{pmatrix},
+\qquad \mK = \bigl(K(x_i,x_j)\bigr)_{i,j=1}^n,\qquad
+\vk(x) = \bigl(K(x,x_i)\bigr)_{i=1}^n
+\]</span></p>
+<p>Assume <span class="math inline">\(\tmK\)</span> is positive definite. With <span class="math inline">\(\tvy=(\vy^\top,z)^\top\)</span>, the <span class="alert">conditional density</span> is <span class="math display">\[
+\varrho_{f(x)\mid\vf}(z\mid\vy)
+= \frac{\varrho_{\tvf}(\tvy)}{\varrho_{\vf}(\vy)}
+= \frac{\exp\bigl[(-\tvy^\top\tmK^{-1}\tvy+\vy^\top\mK^{-1}\vy)/2\bigr]}
+{\sqrt{2\pi\det(\tmK)/\det(\mK)}}
+\]</span> where <span class="math inline">\(\tvf=(\vf^\top,f(x))^\top\)</span></p>
 </section>
 <section class="slide level2">
 
-<p>One can show that the inverse of the covariance matrix is</p>
-<p><span class="math display">\[\begin{gather*}
-\tmK^{-1}
-=
-\left(\begin{array}{c|c}
-\mK^{-1}+\mK^{-1}\vk(x)\sigma^{-2}(x)\vk^\top(x)\mK^{-1}
-&amp;
--\mK^{-1}\vk(x)\sigma^{-2}(x)
-\\
-\hline
-- \sigma^{-2}(x)\vk^\top(x)\mK^{-1}
-&amp;
-\sigma^{-2}(x)
-\end{array}
-\right)\\
-\text{where }
-\sigma^2(x)=K(x,x)-\vk^\top(x)\mK^{-1}\vk(x), \qquad
-\sigma^{-2}(x) := \big(\sigma^2(x)\big)^{-1}
-\end{gather*}\]</span></p>
-<p>So</p>
-<p><span class="math display">\[\begin{align*}
-\MoveEqLeft{-\tvy^\top \tmK^{-1} \tvy + \vy^\top \mK^{-1} \vy}\\
-&amp; = -\vy^\top[\mK^{-1}+\mK^{-1}\vk(x)\sigma^{-2}(x)\vk^\top(x)\mK^{-1}]\vy + 2 \vy^\top\mK^{-1}\vk(x)\sigma^{-2}(x) z - z^2 \sigma^{-2}(x) \\
-&amp; \qquad \qquad + \vy^\top \mK^{-1} \vy \\
-&amp; = \sigma^{-2}(x) [ z - \vy^\top \mK^{-1} \vk(x)]^2
-\end{align*}\]</span></p>
-<p>and <span class="math inline">\(f(x) \mid \vf = \vy \sim \Norm\bigl(\vy^\top \mK^{-1} \vk(x), \sigma^2(x) \bigr)\)</span></p>
-<div class="vspace">
-<p>By a similar argument <span class="math inline">\(\int_0 ^1 f(x)\, \dif x \mid \vf = \vy \sim \Norm\Bigl(\vy^\top \mK^{-1} \int_0^1 \vk(x) \, \dif x, \int_0^1 \int_0^1 K(t,x) \, \dif t \dif x - \int_0^1 \vk^\top(x) \, \dif x \, \mK^{-1} \, \int_0^1 \vk(x) \, \dif x  \Bigr)\)</span></p>
-</div>
+<h3 id="completing-the-square">Completing the square</h3>
+<p>Define the posterior mean <span class="math inline">\(m(x)\)</span> and variance <span class="math inline">\(\sigma^2(x)\)</span> <span class="math display">\[
+m(x)=\vy^\top\mK^{-1}\vk(x),\qquad
+\sigma^2(x)=K(x,x)-\vk^\top(x)\mK^{-1}\vk(x)
+\]</span></p>
+<p>Block elimination gives <span class="math display">\[
+\frac{\det(\tmK)}{\det(\mK)}=\sigma^2(x),\qquad
+-\tvy^\top\tmK^{-1}\tvy+\vy^\top\mK^{-1}\vy
+=-\frac{[z-m(x)]^2}{\sigma^2(x)}
+\]</span> Hence <span class="math inline">\(f(x)\mid\vf=\vy\sim\Norm(m(x),\sigma^2(x))\)</span></p>
+<h3 id="posterior-distribution-of-the-integral">Posterior distribution of the integral</h3>
+<p>With <span class="math inline">\(I=\int_0^1 f(x)\,\dif x\)</span> and <span class="math inline">\(\vb=\int_0^1\vk(x)\,\dif x\)</span>, <span class="math display">\[
+I\mid\vf=\vy \sim \Norm\biggl(\vy^\top\mK^{-1}\vb,\;
+\int_0^1\int_0^1 K(t,x)\,\dif t\,\dif x-\vb^\top\mK^{-1}\vb\biggr)
+\]</span></p>
 </section>
 <section id="bayesian-inference" class="slide level2">
 <h2>Bayesian inference</h2>
@@ -1253,8 +1251,8 @@ F(x) &amp;= \begin{cases}
 &amp;=
 \frac{\varrho_{Y\mid X}(y\mid x)\,\varrho_X(x)}{\varrho_Y(y)} \\
 \text{Let} &amp;&amp; X &amp; = \text{random unknown parameter} \\
-&amp;&amp; Y &amp; = \text{random observed data} \\
-&amp;&amp; \varrho_X &amp; = \text{prior density or belief about the parameter} \\
+&amp;&amp; Y &amp; = \text{observed data} \\
+&amp;&amp; \varrho_X &amp; = \text{prior density of the parameter} \\
 &amp;&amp;\varrho_{Y\mid X} &amp; = \text{likelihood} \\
 &amp;&amp; \varrho_{X\mid Y} &amp; = \text{posterior density} \\
 \text{Then} &amp;&amp; \varrho_{X\mid Y}( \text{parameter} \mid \text{data})
@@ -1271,12 +1269,12 @@ F(x) &amp;= \begin{cases}
 <p>Conditional expectation of <span class="alert"><span class="math inline">\(X\)</span> given event <span class="math inline">\(A\)</span></span> (with <span class="math inline">\(\Prob(A)&gt;0\)</span>) is <span class="math display">\[
 \Ex[X \mid A]
 =
-\frac{\Ex[X \, \indic(X \in A)]}{\Prob(A)} \qquad \text{and so} \qquad \Ex[X \, \indic(X \in A)]
+\frac{\Ex[X \, \indic(A)]}{\Prob(A)} \qquad \text{and so} \qquad \Ex[X \, \indic(A)]
 =
 \Prob(A)\,\Ex[X \mid A]
-\]</span> The <span class="alert">indicator function</span>, <span class="math inline">\(\indic(\cdot)\)</span>, equals <span class="math inline">\(1\)</span> if the statement inside the parentheses is true, and <span class="math inline">\(0\)</span> otherwise.</p>
+\]</span> The <span class="alert">indicator function</span>, <span class="math inline">\(\indic(\cdot)\)</span>, equals <span class="math inline">\(1\)</span> if the statement inside the parentheses is true, and <span class="math inline">\(0\)</span> otherwise</p>
 <div class="vspace-lg">
-<p>Conditional expectation of <span class="alert"><span class="math inline">\(X\)</span> given <span class="math inline">\(Y=y\)</span></span> is <span class="math display">\[
+<p>For a joint density and <span class="math inline">\(\varrho_Y(y)&gt;0\)</span>, the conditional expectation of <span class="alert"><span class="math inline">\(X\)</span> given <span class="math inline">\(Y=y\)</span></span> is <span class="math display">\[
 \Ex[X \mid Y=y]
 =
 \int x \, \varrho_{X\mid Y}(x \mid y)\,\dif x
@@ -1300,7 +1298,7 @@ F(x) &amp;= \begin{cases}
 \Ex[X]
 =
 \sum_{i=1}^n
-\Prob(A_i)\,\Ex[X \mid A_i].
+\Prob(A_i)\,\Ex[X \mid A_i]
 \]</span></p>
 <h3 id="law-of-total-expectation">Law of total expectation</h3>
 <p><span class="math display">\[
@@ -1319,22 +1317,22 @@ F(x) &amp;= \begin{cases}
 </section>
 <section id="type-conv" class="slide level2">
 <h2>Types of convergence</h2>
-<p><span class="small">(CB §§5.5)</span> &nbsp; &nbsp; Let <span class="math inline">\(X_1, X_2, \ldots\)</span> be random variables and <span class="math inline">\(X\)</span> another random variable</p>
-<h3 id="almost-sure-convergence">Almost Sure Convergence</h3>
+<p><span class="small">(CB §5.5)</span> &nbsp; &nbsp; Let <span class="math inline">\(X_1, X_2, \ldots\)</span> be random variables and <span class="math inline">\(X\)</span> another random variable</p>
+<h3 id="almost-sure-convergence">Almost sure convergence</h3>
 <p><span class="math display">\[
 X_n \convas X \iff \Prob \left( \lim_{n \to \infty} X_n = X \right) = 1
-\]</span> For almost every outcome the sequence <span class="math inline">\(X_n\)</span> converges to <span class="math inline">\(X\)</span></p>
-<h3 id="convergence-in-probability">Convergence in Probability</h3>
+\]</span> Almost every sample path converges</p>
+<h3 id="convergence-in-probability">Convergence in probability</h3>
 <p><span class="math display">\[
 X_n \convp X \iff \forall \varepsilon &gt; 0, \;
-\Prob\big( |X_n - X| &gt; \varepsilon \big) \;\longrightarrow\; 0.
-\]</span> The probability that <span class="math inline">\(X_n\)</span> differs significantly from <span class="math inline">\(X\)</span> goes to zero</p>
-<h3 id="convergence-in-distribution">Convergence in Distribution</h3>
+\Prob\big( |X_n - X| &gt; \varepsilon \big) \;\longrightarrow\; 0
+\]</span> The chance of an error larger than any fixed tolerance goes to zero</p>
+<h3 id="convergence-in-distribution">Convergence in distribution</h3>
 <p><span class="math display">\[
 X_n \convd X \iff
 \lim_{n \to \infty} F_{X_n}(x) = F_X(x)
 \quad \text{for all continuity points of } F_X
-\]</span> The distributions of <span class="math inline">\(X_n\)</span> approach the distribution of <span class="math inline">\(X\)</span></p>
+\]</span></p>
 </section>
 <section class="slide level2">
 
@@ -1349,20 +1347,23 @@ X_n \convd X,
 <ul>
 <li><p><span class="math inline">\(X, X_1, X_2, \ldots \IIDsim \Norm(0,1)\)</span> satisfies <span class="math inline">\(X_n \convd X\)</span>, but <span class="math inline">\(X_n \nconvp X\)</span></p></li>
 <li><p><span class="math inline">\(X=0\)</span> and <span class="math inline">\(\Prob(X_n =x ) = \begin{cases} 1/n, &amp; x=1 \\ 1-1/n, &amp; x=0 \end{cases} \;\)</span> satisfies <span class="math display">\[
-\Prob(\lvert X_n - X \rvert &gt; \varepsilon ) = \Prob(X_n =1) = 1/n \to 0 \text{ as } n \to \infty \text{ so } X_n \convp X
-\]</span> Assuming the <span class="math inline">\(X_n\)</span> are independent, <span class="math inline">\(\Prob (X_n =1 \text{ infinitely often}) = 1\)</span> since <span class="math display">\[
-\sum_{n=1}^{\infty} \Prob(X_n=1) = \sum_{n=1}^{\infty} \frac 1n = \infty
-\]</span> so <span class="math inline">\(X_n \ \, \nconvas X\)</span></p></li>
+0&lt;\varepsilon&lt;1\ \implies\ \Prob(\lvert X_n-X\rvert&gt;\varepsilon)=1/n\to 0,\qquad \text{so } X_n\convp X
+\]</span> For independent <span class="math inline">\(X_n\)</span>, the <span class="alert">second Borel–Cantelli lemma</span> gives <span class="math display">\[
+\sum_{n=1}^\infty \Prob(X_n=1)=\sum_{n=1}^\infty \frac1n=\infty
+\ \implies\ \Prob(X_n=1 \text{ infinitely often})=1
+\]</span> Thus <span class="math inline">\(X_n \nconvas X\)</span></p></li>
 </ul>
 </section>
 <section id="clt" class="slide level2" data-state="goldborder">
 <h2>Central Limit Theorem</h2>
 <p><span class="small">(CB §5.5; WMS §§7.3–7.5)</span></p>
-<p>If <span class="math inline">\(X_1, X_2, \ldots \IIDsim\)</span> some distribution with finite moment generating function, <span class="math inline">\(M(t) := \Ex\bigl(\exp(tX_1)\bigr)\)</span>, that exists for <span class="math inline">\(t\)</span> near <span class="math inline">\(0\)</span>, and <span class="math inline">\(\mu = \Ex(X_1)\)</span> and <span class="math inline">\(\sigma^2 = \var(X_1)\)</span>, and <span class="math display">\[
-\barX_n := \frac 1n \left(X_1 + \cdots + X_n \right),
-\]</span> then <span class="math display">\[
+<p>Let <span class="math inline">\(X_1,X_2,\ldots\)</span> be <span class="alert">independent and identically distributed (IID)</span> with mean <span class="math inline">\(\mu\)</span> and variance <span class="math inline">\(0&lt;\sigma^2&lt;\infty\)</span></p>
+<p>For the sample mean <span class="math inline">\(\barX_n:=\frac1n\sum_{i=1}^n X_i\)</span>, <span class="math display">\[
 \frac{\barX_n - \mu}{\sigma /\sqrt{n}} \convd \Norm(0,1)
-\]</span> <span class="alert">Note that IID means independent and identically distributed</span></p>
+\]</span></p>
+<div class="key-point">
+<p>For the proof that follows, assume the moment generating function <span class="math inline">\(M(t)=\Ex[\exp(tX_1)]\)</span> exists in a neighborhood of zero</p>
+</div>
 </section>
 <section id="proof-of-the-central-limit-theorem" class="slide level2">
 <h2>Proof of the Central Limit Theorem</h2>
@@ -1370,32 +1371,30 @@ X_n \convd X,
 <li>Define a standardized (mean <span class="math inline">\(0\)</span>, variance <span class="math inline">\(1\)</span>) random variable, <span class="math inline">\(Y_i := (X_i - \mu)/\sigma\)</span> and note that <span class="math inline">\(Y_1, Y_2, \dots\)</span> are IID with mean <span class="math inline">\(0\)</span> and variance <span class="math inline">\(1\)</span>:</li>
 </ol>
 <p><span class="math display">\[\begin{align*}
-Z_n: &amp;= \frac{\barX_n - \mu}{\sigma /\sqrt{n}} = \frac{Y_1 + \cdots + Y_n}{\sqrt{n}} \\
+Z_n &amp;:= \frac{\barX_n - \mu}{\sigma /\sqrt{n}} = \frac{Y_1 + \cdots + Y_n}{\sqrt{n}} \\
 M_{Z_n}(t) &amp;= \Ex[\exp(tZ_n)] = \Ex[\exp(tY_1/\sqrt{n} + \cdots + tY_n/\sqrt{n})]\\
 &amp; = \Ex[\exp(tY_1/\sqrt{n}) \cdots \exp(tY_n/\sqrt{n})] \\
 &amp; =  \{\Ex[\exp(tY_1/\sqrt{n})]\}^n \qquad \text{by independence} \\
 &amp; = [M_Y(t/\sqrt{n})]^n \\
-\lim_{n \to \infty}M_{Z_n}(t) &amp;= [M_Y(0)]^\infty = 1^\infty \quad \class{alert}{\text{(undetermined)}}
+M_Y(t/\sqrt n)&amp;\to 1,\qquad \text{so the limit has indeterminate form }1^\infty
 \end{align*}\]</span></p>
 </section>
 <section class="slide level2">
 
 <ol start="2" type="1">
-<li>Take the limit of <span class="math inline">\(M_{Z_n}(t)\)</span> as <span class="math inline">\(n \to \infty\)</span> using <span class="alert">L’Hôpital’s rule</span> <span class="math display">\[\begin{align*}
-\text{Note that } M_Y(0) &amp; = 1 \\
-M'_Y(0) &amp; = \Ex(Y_1) = 0 \\
-M''_Y(0) &amp; = \Ex(Y_1^2) = 1 \\
-\text{Then }\lim_{n \to \infty} \log\bigl(M_{Z_n}(t)  \bigr) &amp; = \lim_{n \to \infty} n  \log \bigl(M_Y(t/\sqrt{n}) \bigr)
-=  \lim_{n \to \infty} \frac{\log \bigl(M_Y(t/\sqrt{n}) \bigr) }{n^{-1}} = \frac{0}{0} \quad \class{alert}{\text{(undetermined)}}\\
-&amp; = \lim_{n \to \infty}
-\frac{ \dfrac{-t}{2n^{3/2}} \dfrac{M'_Y(t/\sqrt{n})}{M_Y(t/\sqrt{n})} }
-  { -n^{-2} }
-=   \frac t2  \lim_{n \to \infty}  \frac{\dfrac{M'_Y(t/\sqrt{n})}{M_Y(t/\sqrt{n})}}{ n^{-1/2} }
-= \frac{0}{0} \quad \class{alert}{\text{(undetermined)}} \\
-&amp; =  \frac t2  \lim_{n \to \infty} \frac{ \dfrac{-t}{2 n^{3/2}} \dfrac{M_Y(t/\sqrt{n}) M''_Y(t/\sqrt{n}) - [M'_Y(t/\sqrt{n})]^2 }{ [M_Y(t/\sqrt{n})]^2}} { -n^{-3/2}/2 } = \frac{t^2}{2} \\
-\lim_{n \to \infty} M_{Z_n}(t)  &amp; = \exp(t^2/2)
-\end{align*}\]</span></li>
+<li>For fixed <span class="math inline">\(t\ne 0\)</span>, write <span class="math inline">\(u=t/\sqrt n\)</span> and apply <span class="alert">L’Hôpital’s rule</span> twice</li>
 </ol>
+<p>For the standardized variable <span class="math inline">\(Y_1\)</span>, the moment generating function <span class="math inline">\(M_Y\)</span> satisfies <span class="math display">\[
+M_Y(0)=1,\qquad M'_Y(0)=\Ex(Y_1)=0,\qquad M''_Y(0)=\Ex(Y_1^2)=1
+\]</span> <span class="math display">\[\begin{align*}
+\lim_{n\to\infty}\log M_{Z_n}(t)
+&amp;= t^2\lim_{u\to0}\frac{\log M_Y(u)}{u^2}\\
+&amp;= \frac{t^2}{2}\lim_{u\to0}\frac{M'_Y(u)/M_Y(u)}{u}\\
+&amp;= \frac{t^2}{2}\lim_{u\to0}
+\frac{M''_Y(u)M_Y(u)-[M'_Y(u)]^2}{[M_Y(u)]^2}
+= \frac{t^2}{2}
+\end{align*}\]</span></p>
+<p>Thus <span class="math inline">\(M_{Z_n}(t)\to\exp(t^2/2)\)</span>, also true at <span class="math inline">\(t=0\)</span></p>
 </section>
 <section class="slide level2">
 
@@ -1406,92 +1405,84 @@ M_Z(t) &amp; = \Ex[\exp(tZ)] = \int_{-\infty}^{\infty} \frac 1{\sqrt{2 \pi}} \ex
 &amp;= \lim_{n \to \infty} M_{Z_n}(t)
 \end{align*}\]</span></li>
 </ol>
-<p>By uniqueness of moment generating functions, <span class="math display">\[
+<p>By the continuity theorem for moment generating functions, <span class="math display">\[
 Z_n \convd \Norm(0,1)
 \]</span> <span class="math inline">\(\square\)</span></p>
 </section>
-<section id="chebyshev-markov-inequality" class="slide level2">
-<h2>Chebyshev (Markov) Inequality</h2>
+<section id="markov-chebyshev" class="slide level2">
+<h2>Markov’s and Chebyshev’s inequalities</h2>
 <p><span class="small">(CB §3.6, §3.8)</span> <span class="math display">\[
 \Prob\bigl( f(X) \ge r \bigr) \le \frac{\Ex[f(X)]}{r} \qquad \text{for } f \class{alert}{\text{ non-negative}}, \ r &gt; 0
 \]</span></p>
-<h3 id="proof">Proof</h3>
-<p><span class="math display">\[\begin{align*}
-\Prob(f(X)\ge r)
-&amp;= \Ex\bigl[\indic\bigl(f(X)\ge r\bigr)\bigr] \\
-&amp;= \Ex\Bigl[\Ex\bigl[\indic\bigl(f(X)\ge r\bigr)\mid X\bigr]\Bigr]
-\qquad \text{(total expectation)} \\
-&amp;\le \Ex\Bigl[\Ex\bigl[f(X)/r \mid X\bigr]\Bigr]
-\qquad \text{since } \indic\bigl(f(X)\ge r\bigr)\le f(X)/r \text{ a.s.} \\
-&amp;= \Ex\bigl[f(X)/r\bigr] = \Ex[f(X)]/r
-\end{align*}\]</span></p>
-<h3 id="important-special-cases">Important special cases</h3>
-<p><span class="math display">\[\begin{gather*}
-\Prob\bigl( \lvert X - \mu \rvert^2 \ge r^2 \bigr) \le \frac{\sigma^2}{r^2} \quad \text{where } \mu = \Ex(X), \ \sigma^2 = \var(X) \\
-\Prob\bigl( \lvert X - \med(X) \rvert \ge r \bigr) \le \frac{\Ex (\lvert X - \med(X)\rvert)}{r}
-\end{gather*}\]</span></p>
+<h3 id="proof-of-markovs-inequality">Proof of Markov’s inequality</h3>
+<p>Since <span class="math inline">\(f(X)\ge 0\)</span>, the indicator of the event satisfies <span class="math inline">\(\indic(f(X)\ge r)\le f(X)/r\)</span></p>
+<p>Taking expectations gives the bound</p>
+<h3 id="chebyshevs-inequality">Chebyshev’s inequality</h3>
+<p>Take <span class="math inline">\(f(X)=(X-\mu)^2\)</span> and threshold <span class="math inline">\(r^2\)</span>, where <span class="math inline">\(\mu=\Ex(X)\)</span> and <span class="math inline">\(\sigma^2=\var(X)\)</span> <span class="math display">\[
+\Prob(\lvert X-\mu\rvert\ge r)\le\frac{\sigma^2}{r^2}
+\]</span></p>
+<p><span class="math inline">\(\exstar\)</span> What bound do we get by taking <span class="math inline">\(f(X)=\lvert X-\med(X)\rvert\)</span>?</p>
 </section>
 <section id="normal-tails-vs-chebyshev-bounds" class="slide level2">
 <h2>Normal tails vs Chebyshev bounds</h2>
 <p>Let <span class="math inline">\(X\sim \Norm(0,1)\)</span> and compare <span class="math inline">\(\Prob(|X|&gt;r)\)</span> with two bounds</p>
 <p>Here <span class="math inline">\(\Ex\lvert X \rvert \exeq \sqrt{2/\pi} \approx 0.798\)</span> and <span class="math inline">\(\Ex(X^2)=1\)</span></p>
-<table class="caption-top">
+<table class="caption-top" style="width:100%;">
 <colgroup>
-<col style="width: 11%">
-<col style="width: 22%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 14%">
+<col style="width: 28%">
+<col style="width: 28%">
+<col style="width: 28%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: right;"><span class="math inline">\(r\)</span></th>
 <th style="text-align: right;"><span class="math inline">\(\Prob(|X|&gt;r)\)</span> (exact)</th>
-<th style="text-align: right;"><span class="math inline">\(\le \sqrt{2/\pi}\,/r\)</span> (Markov)</th>
-<th style="text-align: right;"><span class="math inline">\(\le 1/r^2\)</span> (Chebyshev)</th>
+<th style="text-align: right;"><span class="math inline">\(\sqrt{2/\pi}/r\)</span> (Markov)</th>
+<th style="text-align: right;"><span class="math inline">\(1/r^2\)</span> (Chebyshev)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">0.317311</td>
-<td style="text-align: right;">0.797885 (2.5×)</td>
-<td style="text-align: right;">1 (3.2×)</td>
+<td style="text-align: right;">0.31731</td>
+<td style="text-align: right;">0.79788</td>
+<td style="text-align: right;">1</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2</td>
-<td style="text-align: right;">0.0455003</td>
-<td style="text-align: right;">0.398942 (8.8×)</td>
-<td style="text-align: right;">0.25 (5.5×)</td>
+<td style="text-align: right;">0.0455</td>
+<td style="text-align: right;">0.39894</td>
+<td style="text-align: right;">0.25</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">6</td>
-<td style="text-align: right;">1.97318e-09</td>
-<td style="text-align: right;">0.132981 (6.7e+07×)</td>
-<td style="text-align: right;">0.0277778 (1.4e+07×)</td>
+<td style="text-align: right;">1.9732e-9</td>
+<td style="text-align: right;">0.13298</td>
+<td style="text-align: right;">0.027778</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">10</td>
-<td style="text-align: right;">1.52397e-23</td>
-<td style="text-align: right;">0.0797885 (5.2e+21×)</td>
-<td style="text-align: right;">0.01 (6.6e+20×)</td>
+<td style="text-align: right;">1.524e-23</td>
+<td style="text-align: right;">0.079788</td>
+<td style="text-align: right;">0.01</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">100</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0.00797885 (∞)</td>
-<td style="text-align: right;">0.0001 (∞)</td>
+<td style="text-align: right;">2.6884e-2174</td>
+<td style="text-align: right;">0.0079788</td>
+<td style="text-align: right;">0.0001</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li>The Markov and Chebyshev bounds are much looser, but more general</li>
-<li>CLT bounds for means will resemble the exact; we are willing to live with approximate bounds that are tighter than absolute bounds</li>
-<li>These guaranteed Markov and Chebyshev bounds still depend on knowing or approximating <span class="math inline">\(\sigma^2\)</span> or <span class="math inline">\(\Ex \lvert X - \med(X)\rvert\)</span></li>
+<li>The bounds apply beyond the normal model when the corresponding moments exist</li>
+<li>The CLT approximates probabilities for sample means. Markov and Chebyshev give upper bounds</li>
 </ul>
 </section>
 <section id="student-t-tails-vs-markovchebyshev-bounds" class="slide level2">
 <h2>Student <span class="math inline">\(t\)</span> tails vs Markov/Chebyshev bounds</h2>
-<p>Let <span class="math inline">\(T_\nu \sim t_\nu\)</span> and compare <span class="math inline">\(\Prob(|T_\nu|&gt;r)\)</span> with two bounds</p>
+<p>For <span class="math inline">\(T_\nu\sim t_\nu\)</span>, compare the exact tail probability with two bounds. At <span class="math inline">\(\nu=2\)</span> the variance is infinite</p>
 <table class="caption-top">
 <colgroup>
 <col style="width: 11%">
@@ -1515,21 +1506,21 @@ Z_n \convd \Norm(0,1)
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">0.423</td>
 <td style="text-align: right;">1.41 (3×)</td>
-<td style="text-align: right;">inf (∞)</td>
+<td style="text-align: right;">—</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">0.184</td>
 <td style="text-align: right;">0.707 (4×)</td>
-<td style="text-align: right;">inf (∞)</td>
+<td style="text-align: right;">—</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">6</td>
 <td style="text-align: right;">0.0267</td>
 <td style="text-align: right;">0.236 (9×)</td>
-<td style="text-align: right;">inf (∞)</td>
+<td style="text-align: right;">—</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">3</td>
@@ -1576,14 +1567,12 @@ Z_n \convd \Norm(0,1)
 </tbody>
 </table>
 </section>
-<section id="weak-law-of-large-numbers-via-chebyshev" class="slide level2">
+<section id="wlln" class="slide level2">
 <h2>Weak Law of Large Numbers (via Chebyshev)</h2>
 <h3 id="theorem-wlln">Theorem (WLLN)</h3>
-<p>Let <span class="math inline">\(X_1,X_2,\dots\)</span> be IID with <span class="math inline">\(\Ex[X_1]=\mu\)</span> and <span class="math inline">\(\var(X_1)=\sigma^2&lt;\infty\)</span>. Define the sample mean as <span class="math inline">\(\displaystyle\barX_n := \frac1n\sum_{i=1}^n X_i\)</span>. Then <span class="math inline">\(\barX_n \convp \mu\)</span>.</p>
-<h3 id="proof-1">Proof</h3>
-<p>By Chebyshev’s inequality, <span class="math inline">\(\displaystyle \Prob\bigl(|\barX_n-\mu|\ge \varepsilon\bigr)
-\le \frac{\var(\barX_n)}{\varepsilon^2}\)</span></p>
-<p>Using independence, <span class="math display">\[
+<p>For IID observations with mean <span class="math inline">\(\mu\)</span> and finite variance <span class="math inline">\(\sigma^2\)</span>, the sample mean satisfies <span class="math inline">\(\barX_n\convp\mu\)</span></p>
+<h3 id="proof">Proof</h3>
+<p>By independence, <span class="math display">\[
 \var(\barX_n)
 =
 \var\!\left(\frac1n\sum_{i=1}^n X_i\right)
@@ -1593,15 +1582,15 @@ Z_n \convd \Norm(0,1)
 \frac{1}{n^2}\cdot n\sigma^2
 =
 \frac{\sigma^2}{n}
-\]</span> Therefore, <span class="math display">\[
+\]</span> By Chebyshev’s inequality, for every <span class="math inline">\(\varepsilon&gt;0\)</span>, <span class="math display">\[
 \Prob\bigl(|\barX_n-\mu|\ge \varepsilon\bigr)
 \le
-\frac{\sigma^2}{n\varepsilon^2}
+\frac{\var(\barX_n)}{\varepsilon^2}=\frac{\sigma^2}{n\varepsilon^2}
 \to 0 \quad \text{as } n \to \infty \qquad \square
 \]</span></p>
 </section>
-<section id="slutskys-theorem" class="slide level2">
-<h2>Slutsky’s Theorem</h2>
+<section id="slutsky" class="slide level2">
+<h2>Slutsky’s theorem</h2>
 <p>If <span class="math display">\[\begin{align*}
 X_n &amp;\convd X  \quad \text{and} \\
 Y_n &amp;\convp c \quad \text{for some constant } c
@@ -1610,15 +1599,17 @@ X_n + Y_n &amp;\convd X + c \\
 X_n Y_n &amp;\convd cX \\
 \frac{X_n}{Y_n} &amp;\convd \frac{X}{c} \quad \text{if } c \neq 0
 \end{align*}\]</span></p>
-<blockquote>
-<p>Random quantities converging to constants behave like constants asymptotically</p>
-</blockquote>
+<div class="key-point">
+<p>Random quantities converging in probability to constants behave like constants asymptotically</p>
+</div>
 
 </section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>© 2027 Fred J. Hickernell · MATH 563 · Intro &amp; Prob Review</p>
+<div class="fh-footer">
+<p><span class="fh-footer-main"> © 2027 Fred J. Hickernell · Illinois Tech · assisted by ChatGPT and Codex <span class="fh-footer-sep">·</span> <span class="fh-footer-deck"> Intro &amp; Prob Review </span> <span class="fh-footer-sep">·</span> <a id="fh-course-website" href="https://fjhickernell.github.io/MATH563Spring2027/" target="_blank" rel="noopener">MATH 563 — Mathematical Statistics · Spring 2027 Website</a> <span class="fh-footer-sep">·</span> <span class="fh-footer-ex"> <span class="math inline">\(\exstar\)</span> = exercise </span> </span></p>
+</div>
 </div>
 </div></div>
 
