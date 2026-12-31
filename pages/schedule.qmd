@@ -18,7 +18,7 @@ I may join you online briefly during Week 1 to say hello and answer questions. I
 
 | Week | Date | Topic | Slides / Materials |
 |---:|:---|:---|:---|
-| 1 | Tue Jan 12 | **Lecture 1**<br>Recorded | [1A. Approval ratings, slide 10](../slides/01-intro.html#/approval-ratings)<br>[1B. Course logistics, slide 1](../slides/01-intro.html#/title-slide)<br>[1C. Life expectancy and GDP, slide 13](../slides/01-intro.html#/life-gdp)<br>[1D. Numerical integration, slide 17](../slides/01-intro.html#/trapezoidal) |
+| 1 | Tue Jan 12 | **Lecture 1**<br>Recorded | **1A.** [Statistics Is …, slide 7](../slides/01-intro.html#/statistics) · [Approval ratings, slide 10](../slides/01-intro.html#/approval-ratings)<br>**1B.** [Course logistics, slide 1](../slides/01-intro.html#/title-slide) · [Using AI Well, slide 3](../slides/01-intro.html#/using-ai-well)<br>**1C.** [Life expectancy and GDP, slide 13](../slides/01-intro.html#/life-gdp) · [Numerical integration, slide 17](../slides/01-intro.html#/trapezoidal) |
 | 1 | Thu Jan 14 | **Recorded lecture**<br>Probability basics, distributions, exponential families, mixed random variables, Lebesgue–Stieltjes integration | [Probability Review, slide 19](../slides/01-intro.html#/probability-review) |
 | 1 | Fri Jan 15 | **Homework 1 due** | [Diagnostic quiz](homework.qmd#diagnostic-quiz) |
 | 2 | Tue Jan 19 | **Online lecture**<br>Conditional probability, Bayes’ rule, Bayesian inference, conditional expectation, total variance | [Conditional probability, slide 31](../slides/01-intro.html#/conditional-prob) |

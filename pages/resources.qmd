@@ -6,6 +6,8 @@ title: "Resources"
 
 The [introductory slides](../slides/01-intro.html) refer to [{{< meta texts.cb.full >}}]({{< meta texts.cb.url >}}), especially parts of Chapters 1–4 and Sections 5.5 and 7.2.3.
 
+[{{< meta references.eh.full >}}]({{< meta references.eh.url >}}) traces the development of statistical inference from classical methods to computational techniques such as the bootstrap.
+
 ## Shared Resources
 
 - [Statistical questions](../classlib/classlib/quarto/pages/stats-qs.qmd)

@@ -12,14 +12,13 @@ The Canvas Welcome page and the local course site link to the same 30-minute off
 
 ## Immediate Next Task
 
-The first Lecture 1 recording finished processing in Panopto’s My Folder. Playback needs review before release. For the January 12 recording, start with the statistical question and return to logistics in 1B. Keep each notebook with its application.
+The January 12 lecture has three parts. Keep each notebook with its application.
 
-- **1A — Approval ratings, slides 10–12.** Open with the simulated poll of 1,500 adults. How much confidence should we have in the estimate of 35.6%? Use the whiteboard and notebook to explain the uncertainty.
-- **1B — Course logistics, slides 1–9.** Show students where to find materials and complete Homework 1. Use the poll to discuss AI-assisted work and verification on slides 3–4, then connect the four statistical questions to the examples on slides 7–9.
-- **1C — Life expectancy and GDP, slides 13–16.** Include the Gapminder notebook.
-- **1D — Numerical integration, slides 17–18.** Introduce Bayesian quadrature.
+- **1A — Statistics and approval ratings.** Starts on the title slide and covers slides 7–12, including the whiteboard and the notebook. The instructor verified playback of “Lecture 1A - synchronized” in My Folder. Use that copy for release after approval.
+- **1B — Course logistics and using AI well.** The instructor checked playback. The recording covers the title, Course Map, AI guidance, and website.
+- **1C — Life expectancy and GDP, then numerical integration.** Record slides 13–18 together. Use the Gapminder notebook on slide 14 and the Bayesian quadrature notebook on slide 17. Stop before Probability Review on slide 19.
 
-Check the microphone, camera, and teaching display in a short test that switches from the slides to a notebook and back. Play each part through its transitions. Once the instructor approves release, copy the selected recordings to the Spring 2027 MATH 563-02 Panopto folder and verify student access. Add a highlighted “Start here for the first lecture (recorded)” link in Canvas, Welcome, and Schedule.
+Check each recording in the Panopto viewer through its transitions. Once the instructor approves release, copy the selected recordings to the Spring 2027 MATH 563-02 Panopto folder and verify student access. Add a highlighted “Start here for the first lecture (recorded)” link in Canvas, Welcome, and Schedule.
 
 Rehearse and record the January 14 lecture starting at slide 19. Prepare the January 19 and 21 online lectures starting at slides 31 and 38. Update the [Schedule](../pages/schedule.qmd) after recording, using the actual coverage and links for each part. Review the carried-forward slides with the instructor. Confirm textbooks, assignment policies, room, and final examination slot.
 

@@ -19,7 +19,7 @@ These instructions accompanied the Spring 2026 tests in the archive below.
 
 {{< include ../classlib/classlib/quarto/snippets/search-test-archives.qmd >}}
 
-## Released MATH 563 Archive
+## MATH 563 Test Archive {#released-math-563-archive}
 
 ```{python}
 #| echo: false
@@ -38,7 +38,7 @@ else:
     )))
 ```
 
-## Released MATH 476 Archive (Related Material)
+## MATH 476 Test Archive (Related Material) {#released-math-476-archive}
 
 ```{python}
 #| echo: false
@@ -57,4 +57,4 @@ else:
     )))
 ```
 
-Only released answer versions appear in the archive. Spring 2027 assessments will not be published until grading is complete.
+The archives contain past tests with answers. I’ll post the answers to each Spring 2027 test and exam after grading is complete.

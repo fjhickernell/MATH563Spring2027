@@ -41,6 +41,7 @@ Teaching-assistant details will be announced.
 <summary><strong>Recommended resources</strong></summary>
 
 - [{{< meta texts.cb.full >}}]({{< meta texts.cb.url >}}) accompanies the introductory slides.
+- [{{< meta references.eh.full >}}]({{< meta references.eh.url >}}) connects classical inference with computational methods.
 - [Big Statistics Questions](classlib/classlib/quarto/pages/stats-qs.qmd) connects the poll, regression, and numerical integration examples.
 - [Resources](pages/resources.qmd) lists the course references and software.
 - [Course repository]({{< meta course_repo >}}) contains the website, slides, and notebooks.

@@ -2,7 +2,7 @@
 title: "Lecture Slides"
 ---
 
-The [Schedule](schedule.qmd) links directly to the starting slide for each part of Lecture 1 and for Lectures 2–4.
+The [Schedule](schedule.qmd) links directly to the main topics in each part of Lecture 1 and to the starting slides for Lectures 2–4.
 
 | Deck | Version |
 |:---|:---|
