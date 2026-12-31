@@ -4,7 +4,7 @@
     "href": "pages/tests.html",
     "title": "Tests and Examinations",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\nSpring 2027 test dates and the final-examination slot will appear on the Schedule once confirmed. See Assessment for grading weights. Allowed materials and coverage are pending instructor review."
+    "text": "Check back for updates.\nSpring 2027 test dates and the final-examination slot will appear on the Schedule once confirmed. See Assessment for grading weights. Allowed materials and coverage are pending instructor review."
   },
   {
     "objectID": "pages/tests.html#carried-forward-test-instructions",
@@ -32,7 +32,7 @@
     "href": "pages/schedule.html",
     "title": "Schedule",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\nDates follow the Illinois Tech academic calendar. Week numbers count semester calendar weeks, including Spring Break."
+    "text": "Check back for updates.\nDates follow the Illinois Tech academic calendar. Week numbers count semester calendar weeks, including Spring Break."
   },
   {
     "objectID": "pages/schedule.html#january",
@@ -74,7 +74,7 @@
     "href": "pages/project.html",
     "title": "Project",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\nYou are required to complete a course project. The goal is to practice communicating statistical ideas clearly and critically—like you are reporting to colleagues whether a line of work is worth pursuing."
+    "text": "Check back for updates.\nYou are required to complete a course project. The goal is to practice communicating statistical ideas clearly and critically—like you are reporting to colleagues whether a line of work is worth pursuing."
   },
   {
     "objectID": "pages/project.html#types",
@@ -116,14 +116,14 @@
     "href": "pages/policies.html",
     "title": "Course Policies",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nSee Assessment for the course grade weights and Assignments for submission instructions.\nI’ll post the rules for homework and test scores, collaboration, and use of AI here."
+    "text": "Check back for updates.\n\n\n\n\nSee Assessment for the course grade weights and Assignments for submission instructions.\nI’ll post the rules for homework and test scores, collaboration, and use of AI here."
   },
   {
     "objectID": "pages/homework.html",
     "href": "pages/homework.html",
     "title": "Assignments",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional."
+    "text": "Check back for updates."
   },
   {
     "objectID": "pages/homework.html#diagnostic-quiz",
@@ -137,7 +137,7 @@
     "href": "index.html",
     "title": "MATH 563: Mathematical Statistics",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional."
+    "text": "Check back for updates."
   },
   {
     "objectID": "index.html#course-overview",
@@ -172,7 +172,7 @@
     "href": "index.html#course-information",
     "title": "MATH 563: Mathematical Statistics",
     "section": "Course Information",
-    "text": "Course Information\n\n\n\nResource\nContents\n\n\n\n\nSchedule\nDeadlines, project presentations, and class meetings\n\n\nSlides\nOutline decks under construction\n\n\nNotebooks\nComputational materials as they become available\n\n\nAssignments\nReleased assignments and submission instructions\n\n\nTests\nAssessment information when confirmed\n\n\nProject\nProject requirements and peer assessment\n\n\nResources\nSoftware, statistical questions, and access instructions\n\n\nCanvas\nGrades and submissions when the course opens"
+    "text": "Course Information\n\n\n\nResource\nContents\n\n\n\n\nSchedule\nDeadlines, project presentations, and class meetings\n\n\nSlides\nLecture slides and revision status\n\n\nNotebooks\nComputational materials as they become available\n\n\nAssignments\nReleased assignments and submission instructions\n\n\nTests\nAssessment information when confirmed\n\n\nProject\nProject requirements and peer assessment\n\n\nResources\nSoftware, statistical questions, and access instructions\n\n\nCanvas\nGrades and submissions when the course opens"
   },
   {
     "objectID": "index.html#assessment",
@@ -186,7 +186,7 @@
     "href": "classlib/classlib/quarto/pages/git-clone-update-with-submodules.html",
     "title": "Git setup: clone the course repository and keep it updated",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\nThis course uses a Git repository that includes submodules (shared libraries pulled in as separate Git repositories). To get everything working, you must clone the course repository and initialize the submodules."
+    "text": "Check back for updates.\nThis course uses a Git repository that includes submodules (shared libraries pulled in as separate Git repositories). To get everything working, you must clone the course repository and initialize the submodules."
   },
   {
     "objectID": "classlib/classlib/quarto/pages/git-clone-update-with-submodules.html#important-do-not-push-to-the-course-repository",
@@ -249,21 +249,21 @@
     "href": "classlib/classlib/quarto/pages/stats-qs.html",
     "title": "Big Statistics Questions We Ask",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\n\nFilter by course\n\n  \n     MATH 476 Statistics\n     MATH 563 Mathematical Statistics\n     MATH 565 Monte Carlo Methods\n  \n  \n\n\n\nModeling\n\n  Course(s)\n  Big question\n\n\n\n  476, 563, 565\n  \n    What is the population?\n    All US adults? All future units from a production line? All students with bachelor's degree? All continuous functions on a given domain?\n  \n\n\n\n  476, 563, 565\n  \n    What features are we interested in?\n    Mean? Variance? Quantiles? Regression function? Entire distribution?\n  \n\n\n\n  476, 563\n  \n    What does the model fail to capture?\n    Explanatory variables? Interactions? Nonlinearities?\n  \n\n\n\n  476, 563\n  \n    Are the distributional assumptions correct?\n    Normality? Skewness? Heavy tails? Independence?\n  \n\n\n\nSampling\n\n  Course(s)\n  Big question\n\n\n\n  476, 563, 565\n  \n    How do we sample from the population?\n    Independent and identically distributed (IID)? Low discrepancy (LD)? Stratified sampling? Designed experiment?\n  \n\n\n\n  476, 563\n  \n    What can go wrong between intended and actual sampling?\n    Nonresponse and missingness? Measurement error? Coverage error?\n  \n\n\n\nPoint Estimation\n\n  Course(s)\n  Big question\n\n\n\n  476, 563\n  \n    What is the estimand?\n    \n      Parameter vs functional of a distribution\n      What does it mean in context?\n      What is random, what is fixed?\n    \n  \n\n\n\n  563\n  \n    What makes an estimator “optimal”?\n    \n      Loss functions and risk\n      Invariance/equivariance (as appropriate)\n      Benchmarks and lower bounds (when assumptions hold)"
+    "text": "Check back for updates.\n\n\n\n\n\nFilter by course\n\n  \n     MATH 476 Statistics\n     MATH 563 Mathematical Statistics\n     MATH 565 Monte Carlo Methods\n  \n  \n\n\n\nModeling\n\n  Course(s)\n  Big question\n\n\n\n  476, 563, 565\n  \n    What is the population?\n    All US adults? All future units from a production line? All students with bachelor's degree? All continuous functions on a given domain?\n  \n\n\n\n  476, 563, 565\n  \n    What features are we interested in?\n    Mean? Variance? Quantiles? Regression function? Entire distribution?\n  \n\n\n\n  476, 563\n  \n    What does the model fail to capture?\n    Explanatory variables? Interactions? Nonlinearities?\n  \n\n\n\n  476, 563\n  \n    Are the distributional assumptions correct?\n    Normality? Skewness? Heavy tails? Independence?\n  \n\n\n\nSampling\n\n  Course(s)\n  Big question\n\n\n\n  476, 563, 565\n  \n    How do we sample from the population?\n    Independent and identically distributed (IID)? Low discrepancy (LD)? Stratified sampling? Designed experiment?\n  \n\n\n\n  476, 563\n  \n    What can go wrong between intended and actual sampling?\n    Nonresponse and missingness? Measurement error? Coverage error?\n  \n\n\n\nPoint Estimation\n\n  Course(s)\n  Big question\n\n\n\n  476, 563\n  \n    What is the estimand?\n    \n      Parameter vs functional of a distribution\n      What does it mean in context?\n      What is random, what is fixed?\n    \n  \n\n\n\n  563\n  \n    What makes an estimator “optimal”?\n    \n      Loss functions and risk\n      Invariance/equivariance (as appropriate)\n      Benchmarks and lower bounds (when assumptions hold)"
   },
   {
     "objectID": "pages/canvas.html",
     "href": "pages/canvas.html",
     "title": "Canvas",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nUse MATH 563-02 in Canvas for announcements, assignments, submissions, and grades. Enrolled students will have access when the course opens.\nThe Canvas syllabus lists assignment due dates. Look in Panopto Video for Week 1 recordings and check Announcements for details about the Week 2 online lectures."
+    "text": "Check back for updates.\n\n\n\n\nUse MATH 563-02 in Canvas for announcements, assignments, submissions, and grades. Enrolled students will have access when the course opens.\nThe Canvas syllabus lists assignment due dates. Look in Panopto Video for Week 1 recordings and check Announcements for details about the Week 2 online lectures."
   },
   {
     "objectID": "pages/notebooks.html",
     "href": "pages/notebooks.html",
     "title": "Jupyter Notebooks",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional."
+    "text": "Check back for updates."
   },
   {
     "objectID": "pages/notebooks.html#introduction-and-probability-review",
@@ -284,7 +284,7 @@
     "href": "pages/project-assessment.html",
     "title": "Project Assessment",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\nPlease provide thoughtful, constructive feedback to help your peers improve their communication skills\nPresenter’s name:\nProject title:\nObserver’s name:"
+    "text": "Check back for updates.\nPlease provide thoughtful, constructive feedback to help your peers improve their communication skills\nPresenter’s name:\nProject title:\nObserver’s name:"
   },
   {
     "objectID": "pages/project-assessment.html#what-are-the-main-points-of-the-presentation",
@@ -319,7 +319,7 @@
     "href": "pages/resources.html",
     "title": "Resources",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional."
+    "text": "Check back for updates."
   },
   {
     "objectID": "pages/resources.html#course-references",
@@ -340,6 +340,6 @@
     "href": "pages/slides.html",
     "title": "Lecture Slides",
     "section": "",
-    "text": "UNDER CONSTRUCTIONSpring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.\n\n\n\n\nThe opening deck has been adapted for Spring 2027. See the Schedule for meeting dates and deadlines. The later decks still contain historical Spring 2026 material, including presentation comments.\n\n\n\nDeck\nStatus\n\n\n\n\nIntroduction and Probability Review\nSpring 2027 draft\n\n\nEstimators and Confidence Intervals\nCarried forward; revision pending\n\n\nHypothesis Testing\nCarried forward; revision pending\n\n\nLinear Models\nCarried forward; revision pending\n\n\nConcluding Remarks\nCarried forward; revision pending"
+    "text": "Check back for updates.\n\n\n\n\nThe opening deck has been adapted for Spring 2027. See the Schedule for meeting dates and deadlines. The later decks still contain historical Spring 2026 material, including presentation comments.\n\n\n\nDeck\nStatus\n\n\n\n\nIntroduction and Probability Review\nSpring 2027\n\n\nEstimators and Confidence Intervals\nCarried forward; revision pending\n\n\nHypothesis Testing\nCarried forward; revision pending\n\n\nLinear Models\nCarried forward; revision pending\n\n\nConcluding Remarks\nCarried forward; revision pending"
   }
 ]
