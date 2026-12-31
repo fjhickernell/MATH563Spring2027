@@ -1,8 +1,8 @@
 # MATH 563 — Mathematical Statistics (Spring 2027)
 
-> Check back for updates. Some schedules, materials, and course policies are provisional.
+> Check back for updates.
 
-Quarto course website and teaching-material skeleton for Illinois Tech, taught by Fred J. Hickernell.
+Quarto course website and teaching materials for MATH 563 at Illinois Tech, taught by Fred J. Hickernell.
 
 MATH 563 meets Tuesdays and Thursdays, 10:00–11:15 AM Central. The Schedule lists class meetings, the diagnostic and project dates. Welcome gives the course grade weights. Confirm the room, remaining policies, and staffing before launch.
 

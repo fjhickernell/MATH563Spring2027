@@ -4,11 +4,13 @@ execute:
   echo: false
 ---
 
-Spring 2027 test dates and the final-examination slot will appear on the [Schedule](schedule.qmd) once confirmed. See [Assessment](../index.qmd#assessment) for grading weights. Allowed materials and coverage are pending instructor review.
+All tests and exams, including the final exam, are in class. **AI is prohibited on all tests and exams.** See [Course Policies](policies.qmd#academic-integrity-technology-and-ai-usage) for the AI rules.
 
-## Carried-Forward Test Instructions
+I’ll post test dates on the [Schedule](schedule.qmd). For each test, I’ll list the topics it covers and the materials you may use on this page. See [Assessment](../index.qmd#assessment) for grading weights.
 
-The Spring 2026 instructions below are retained for revision and are not yet Spring 2027 policy:
+## Spring 2026 Test Instructions
+
+These instructions accompanied the Spring 2026 tests in the archive below.
 
 - Tests were closed book, with a limited number of letter-sized note sheets.
 - Calculators, phones, and other electronic devices were not allowed.

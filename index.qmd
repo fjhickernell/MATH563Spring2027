@@ -17,7 +17,10 @@ We’ll meet online for lectures on January 19 and 21.
 
 Theory of sampling distributions; principles of data reduction; point and interval estimation; sufficient statistics; order statistics; hypothesis testing; correlation and linear regression; introduction to linear models.
 
-## Instructor
+## Course Information
+
+<details class="clearfix">
+<summary><strong>Instructor and office hours</strong> — Fred J. Hickernell</summary>
 
 [![]({{< meta instructor_photo >}}){.instructor-photo alt="Fred J. Hickernell"}]({{< meta instructor_photo >}})
 
@@ -32,20 +35,29 @@ Email: <hickernell@illinoistech.edu>
 
 Teaching-assistant details will be announced.
 
-## Planned Topics
+</details>
 
-The outline follows the Spring 2026 course. Textbook selection and assessment policies will be confirmed for Spring 2027.
+<details>
+<summary><strong>Recommended resources</strong></summary>
 
-- **Introduction and Probability Review:** Statistical inference; populations, samples, distributions, and convergence.
-- **Estimation and Confidence Intervals:** Point estimation, sampling distributions, confidence intervals, sufficiency, and optimality.
-- **Hypothesis Testing:** Likelihood ratio tests, error probabilities, power, and asymptotic inference.
-- **Linear Models:** Least squares, inference, diagnostics, ANOVA, and extensions.
+- [{{< meta texts.cb.full >}}]({{< meta texts.cb.url >}}) accompanies the introductory slides.
+- [Big Statistics Questions](classlib/classlib/quarto/pages/stats-qs.qmd) connects the poll, regression, and numerical integration examples.
+- [Resources](pages/resources.qmd) lists the course references and software.
+- [Course repository]({{< meta course_repo >}}) contains the website, slides, and notebooks.
 
-## Provisional Prerequisites and Objectives
+</details>
 
-The Spring 2026 course expected multivariate calculus, linear algebra, calculus-based probability, comfort with proofs, and comfort with code. These prerequisites await confirmation for Spring 2027.
+<details>
+<summary><strong>Prerequisites</strong></summary>
 
-Planned objectives carried forward for review are to:
+You should know multivariate calculus, linear algebra, and calculus-based probability. You should also be comfortable with proofs and programming.
+
+</details>
+
+<details>
+<summary><strong>Objectives</strong></summary>
+
+By the end of the course, you should be able to
 
 - distinguish population characteristics from sample estimates;
 - use probability as the basis for statistical inference;
@@ -55,18 +67,67 @@ Planned objectives carried forward for review are to:
 - use Python or R for statistical computation; and
 - communicate statistical analyses through explanatory text, tables, and graphs.
 
-## Course Information
+</details>
+
+<details>
+<summary><strong>Where to find it</strong></summary>
 
 | Resource | Contents |
 |:---|:---|
 | [Schedule](pages/schedule.qmd) | Deadlines, project presentations, and class meetings |
-| [Slides](pages/slides.qmd) | Lecture slides and revision status |
-| [Notebooks](pages/notebooks.qmd) | Computational materials as they become available |
+| [Slides](pages/slides.qmd) | Lecture slides |
+| [Notebooks](pages/notebooks.qmd) | Computational examples |
 | [Assignments](pages/homework.qmd) | Released assignments and submission instructions |
-| [Tests](pages/tests.qmd) | Assessment information when confirmed |
+| [Tests](pages/tests.qmd) | Test instructions and past tests |
+| [Course Policies](pages/policies.qmd) | Academic integrity, technology, and AI use |
 | [Project](pages/project.qmd) | Project requirements and peer assessment |
 | [Resources](pages/resources.qmd) | Software, statistical questions, and access instructions |
 | [Canvas](pages/canvas.qmd) | Grades and submissions when the course opens |
+
+</details>
+
+## Course Topics
+
+<details>
+<summary><strong>Introduction and Probability Review</strong></summary>
+
+[Introduction and Probability Review slides](slides/01-intro.html)
+
+- Statistical inference from the approval poll, life expectancy and GDP, and numerical integration
+- Populations, samples, and probability distributions
+- Conditional probability, convergence, and the Central Limit Theorem
+
+</details>
+
+<details>
+<summary><strong>Estimation and Confidence Intervals</strong></summary>
+
+[Estimators and Confidence Intervals slides](slides/02-estimator.html)
+
+- Point estimation and sampling distributions
+- Confidence intervals, sufficiency, and optimality
+
+</details>
+
+<details>
+<summary><strong>Hypothesis Testing</strong></summary>
+
+[Hypothesis Testing slides](slides/03-hypothesis.html)
+
+- Likelihood ratio tests, error probabilities, and power
+- Asymptotic inference
+
+</details>
+
+<details>
+<summary><strong>Linear Models</strong></summary>
+
+[Linear Models slides](slides/04-linear_models.html)
+
+- Least squares, inference, and diagnostics
+- Analysis of variance and extensions
+
+</details>
 
 ## Assessment {#assessment}
 
@@ -77,4 +138,12 @@ Planned objectives carried forward for review are to:
 | [Project](pages/project.qmd) | 20% |
 | [Final exam](pages/tests.qmd) | 40% |
 
-See [Course Policies](pages/policies.qmd) for grading details.
+[AI use](pages/policies.qmd#academic-integrity-technology-and-ai-usage) is allowed on assignments and projects. **AI is prohibited on tests and exams.**
+
+### Extra Credit {#extra-credit}
+
+Beginning **Tuesday, January 19**, you can earn extra credit by being the first student to report an error in the textbook or in my lecture slides, Jupyter notebooks, or assignments. For my course materials, wait at least 24 hours after I present or post the material.
+
+Report each error in a [GitHub issue]({{< meta course_repo >}}/issues). Identify the page, slide, or notebook cell, explain the error, and suggest a correction.
+
+Each confirmed error earns **0.5 or 1 percentage point**, depending on its severity. I’ll add up to **10 percentage points** to your final weighted course grade.

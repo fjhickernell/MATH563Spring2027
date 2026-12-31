@@ -4,4 +4,31 @@ title: "Course Policies"
 
 See [Assessment](../index.qmd#assessment) for the course grade weights and [Assignments](homework.qmd) for submission instructions.
 
-I’ll post the rules for homework and test scores, collaboration, and use of AI here.
+## Academic integrity, technology, and AI usage {#academic-integrity-technology-and-ai-usage}
+
+::: {.key-point}
+You may use AI on assignments and projects. **AI is prohibited on all tests and exams, including the final exam.**
+:::
+
+Use AI to help you understand a problem, test an argument, or check a computation. You are responsible for the reasoning and results you present. Be ready to explain each step, including the assumptions behind your model. Follow the instructions for each assignment and project.
+
+### How I use AI in preparing this course
+
+I use ChatGPT and Codex to explore explanations, critique drafts, write and test code, and maintain the course website, slides, and notebooks. I check the mathematics, run the code, consult original sources, and review the finished materials. I choose the course objectives, assignments, and grading standards. I take responsibility for the teaching and grading decisions.
+
+### How to use AI well
+
+- **Tutor.** Ask for a question that probes your understanding. For example, “What would happen to the margin of error if we quadrupled the sample size?”
+- **Critic.** Ask which step in your argument needs justification. Check the assumptions of any theorem you use.
+- **Collaborator.** Compare two approaches to an analysis. Explain which assumptions suit your data and why.
+- **Implementation assistant.** Specify what the code should compute. Run it and compare its output with a case you can check by hand.
+
+### Check the answer against the poll
+
+Suppose an AI tool says, “There is a 95% probability that this confidence interval contains the true approval rating.” What does the 95% refer to?
+
+In the [approval ratings notebook](notebooks.qmd), we fix the true approval probability at 36% and draw repeated samples. Of the first 250 confidence intervals, 242 contain that value. The observed coverage is 96.8%. The 95% refers to the approximate long-run coverage of the procedure under the model. Once we have the data, the interval either contains the fixed probability or it misses it.
+
+### Acknowledge meaningful help
+
+Name the tool, describe what it contributed, and say how you checked its work. For example, “ChatGPT suggested checking coverage by simulation. I ran the code and verified the count of intervals that contained the true value.”

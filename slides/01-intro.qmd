@@ -13,6 +13,12 @@ include-in-header:
       <style>
         .reveal #title-slide { max-width: 58%; }
         .reveal #title-slide .deck-meta { font-size: 0.72em !important; }
+        .reveal #statistics-questions > p,
+        .reveal #statistics-questions > ul > li { margin-block: 0; }
+        .reveal #statistics-questions > ul {
+          display: block;
+          margin-block: 0 0.45em;
+        }
       </style>
 
 include-after-body:
@@ -25,6 +31,7 @@ include-after-body:
         "deck_next_title": "{{< meta decks.d02.title >}}"
       }
       </script>
+  - ../classlib/classlib/quarto/slides/preview-page-links.html
 
 subtitle: |
   <span class="deck-title">{{< meta deck_title >}}</span><br>
@@ -62,8 +69,10 @@ format:
 Use probability to quantify uncertainty in conclusions from data
 :::
 
+- [Using AI Well](#using-ai-well)
 - [How to read these slides](#how-to-read-these-slides)
-- [Statistics](#statistics)
+- [Statistics Is …](#statistics)
+- [Statistics Questions](#statistics-questions)
 - [Examples](#examples)
 - [Probability Review](#probability-review)
 :::
@@ -75,6 +84,45 @@ Use probability to quantify uncertainty in conclusions from data
 Complete [Homework 1 — Diagnostic Quiz]({{< meta canvas.assignment_1 >}}) by [Friday, January 15 at 11:59 PM Central]{.alert}
 
 After the anonymous quiz, submit the separate completion statement in Canvas for [10 points]{.alert}
+:::
+
+# Using AI Well {#using-ai-well}
+
+::: {.key-point}
+[Assignments and projects]{.alert} — You may use AI
+
+[Tests and exams]{.alert} — AI is prohibited, including on the final exam
+:::
+
+<div class="h3">How I use AI in this course</div>
+
+- ChatGPT and Codex help me explore explanations, critique drafts, and write and test code
+- I check the mathematics, run the code, and consult the original sources
+- I choose what we study, how I assess your work, and how I grade it
+
+I take responsibility for the course materials and my teaching decisions
+
+[Course policies and AI guidance]({{< meta course_website >}}pages/policies.html#academic-integrity-technology-and-ai-usage)
+
+## How would you check an AI answer? {#checking-an-ai-answer}
+
+::: {.key-point}
+“There is a 95% probability that this confidence interval contains the true approval rating”
+:::
+
+- [Tutor]{.alert} — Ask “What is fixed and what varies when we repeat the poll?”
+- [Critic]{.alert} — Ask “Which assumption or step in this interpretation should I check?”
+- [Check the computation]{.alert} — In the simulation, 242 of 250 intervals contain the true value
+- [Explain the result]{.alert} — What does 95% mean for the procedure that produces the intervals?
+
+::: {.vspace-sm}
+Explain your reasoning in your own words and acknowledge meaningful help
+:::
+
+::: {.notes}
+The quoted sentence is a claim to examine. In the frequentist model, the true approval probability is fixed. Before we sample, the interval is random. The 95% describes the approximate long-run coverage of the procedure under the model. The observed 96.8% is the fraction of the first 250 intervals that covered the true probability in this run. Ask students why it can differ from 95%.
+
+If an AI tool suggests a calculation, check that it answers the question. Here, count the intervals that contain the true probability and divide by 250. A useful acknowledgment names the tool, describes the help, and explains the check.
 :::
 
 {{< include ../classlib/classlib/quarto/slides/shared/statistics/intro/how-to-read-slides.qmd >}}

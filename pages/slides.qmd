@@ -2,12 +2,12 @@
 title: "Lecture Slides"
 ---
 
-The opening deck has been adapted for Spring 2027. See the [Schedule](schedule.qmd) for meeting dates and deadlines. The later decks still contain historical Spring 2026 material, including presentation comments.
+The [Schedule](schedule.qmd) links directly to the starting slide for each part of Lecture 1 and for Lectures 2–4.
 
-| Deck | Status |
+| Deck | Version |
 |:---|:---|
 | [Introduction and Probability Review](../slides/01-intro.html) | Spring 2027 |
-| [Estimators and Confidence Intervals](../slides/02-estimator.html) | Carried forward; revision pending |
-| [Hypothesis Testing](../slides/03-hypothesis.html) | Carried forward; revision pending |
-| [Linear Models](../slides/04-linear_models.html) | Carried forward; revision pending |
-| [Concluding Remarks](../slides/05-conclusion.html) | Carried forward; revision pending |
+| [Estimators and Confidence Intervals](../slides/02-estimator.html) | Spring 2026 |
+| [Hypothesis Testing](../slides/03-hypothesis.html) | Spring 2026 |
+| [Linear Models](../slides/04-linear_models.html) | Spring 2026 |
+| [Concluding Remarks](../slides/05-conclusion.html) | Spring 2026 |
