@@ -5,9 +5,9 @@ title-block-banner: false
 ---
 
 ::: {.key-point}
-Week 1 lectures will be recorded. I may also join you online briefly to say hello and answer questions. Check [Canvas Announcements](pages/canvas.qmd) for updates.
+**Week 1 (January 12 and 14)** — Watch the recorded lectures in Panopto Video in [Canvas](pages/canvas.qmd).
 
-We’ll meet online for lectures on January 19 and 21.
+**Week 2 (January 19 and 21)** — We’ll meet live on Zoom at our regular class time, **{{< meta meeting_time >}} Central**. Select **Zoom** in Canvas to join.
 :::
 
 - **Classes:** {{< meta meeting_days >}}, {{< meta meeting_time >}} Central.
@@ -83,7 +83,7 @@ By the end of the course, you should be able to
 | [Course Policies](pages/policies.qmd) | Academic integrity, technology, and AI use |
 | [Project](pages/project.qmd) | Project requirements and peer assessment |
 | [Resources](pages/resources.qmd) | Software, statistical questions, and access instructions |
-| [Canvas](pages/canvas.qmd) | Grades and submissions when the course opens |
+| [Canvas](pages/canvas.qmd) | Announcements, assignments, submissions, and grades |
 
 </details>
 

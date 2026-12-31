@@ -6,7 +6,7 @@ The 48-slide introduction covers the first four lectures. Its title gives the Ca
 
 The instructor confirmed the course topics, prerequisites, and objectives on [Welcome](../index.qmd). Four later decks and test instructions carry forward Spring 2026 material for review. The [Schedule](../pages/schedule.qmd) lists the confirmed meeting dates, deadlines and project dates. Banner confirms Tuesdays and Thursdays, 10:00–11:15 AM Central, with room to be announced. [Assessment](../index.qmd#assessment) gives the four grade weights.
 
-[MATH 563-02 in Canvas](https://iit.instructure.com/courses/27885) and [Homework 1](https://iit.instructure.com/courses/27885/assignments/113258) are unpublished. The grade weights and January 15 diagnostic deadline are set. Await the instructor’s publication decision and verify student access to Homework 1 after publication.
+[MATH 563-02 in Canvas](https://iit.instructure.com/courses/27885) is published. The Welcome page links to the course website and repository directly below the meeting information. The grade weights and January 15 diagnostic deadline are set. Check the publication status and student access for [Homework 1](https://iit.instructure.com/courses/27885/assignments/113258) separately.
 
 The Canvas Welcome page and the local course site link to the same 30-minute office-hour appointments. Teams appointments run January 14 and 21, then Mondays January 25–April 26. In-person Thursdays in Galvin Tower 18C3-1 run January 28–April 29. Assignments is enabled in course navigation.
 
@@ -20,7 +20,7 @@ The January 12 lecture has three parts. Keep each notebook with its application.
 
 Check each recording in the Panopto viewer through its transitions. Once the instructor approves release, copy the selected recordings to the Spring 2027 MATH 563-02 Panopto folder and verify student access. Add a highlighted “Start here for the first lecture (recorded)” link in Canvas, Welcome, and Schedule.
 
-Rehearse and record the January 14 lecture starting at slide 19. Prepare the January 19 and 21 online lectures starting at slides 31 and 38. Update the [Schedule](../pages/schedule.qmd) after recording, using the actual coverage and links for each part. Review the carried-forward slides with the instructor. Confirm textbooks, assignment policies, room, and final examination slot.
+Rehearse and record the January 14 lecture starting at slide 19. Week 2 meets live on Zoom on January 19 and 21, 10:00–11:15 AM Central. Verify the meetings in Canvas and prepare the lectures starting at slides 31 and 38. Update the [Schedule](../pages/schedule.qmd) after recording, using the actual coverage and links for each part. Review the carried-forward slides with the instructor. Confirm textbooks, assignment policies, room, and final examination slot.
 
 [Extra Credit](../index.qmd#extra-credit) starts Tuesday, January 19. The instructor permits AI on assignments and projects. All tests and exams are in class and prohibit AI.
 
