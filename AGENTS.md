@@ -65,6 +65,6 @@ genuine local exception explicitly, including its scope and reason. Flag an
 apparent accidental conflict for review instead of silently resolving it.
 <!-- classlib-consumer-contract:end -->
 
-## Construction Notice
+## Course Updates
 
-Keep the prominent UNDER CONSTRUCTION website banner and README notice until the instructor confirms that the course website is ready for students. The semester preparation banner is a consumer-local presentation exception.
+Use the compact “Check back for updates.” note on MATH 563 website pages. Identify provisional details where they appear.

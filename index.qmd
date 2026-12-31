@@ -60,7 +60,7 @@ Planned objectives carried forward for review are to:
 | Resource | Contents |
 |:---|:---|
 | [Schedule](pages/schedule.qmd) | Deadlines, project presentations, and class meetings |
-| [Slides](pages/slides.qmd) | Outline decks under construction |
+| [Slides](pages/slides.qmd) | Lecture slides and revision status |
 | [Notebooks](pages/notebooks.qmd) | Computational materials as they become available |
 | [Assignments](pages/homework.qmd) | Released assignments and submission instructions |
 | [Tests](pages/tests.qmd) | Assessment information when confirmed |

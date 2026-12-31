@@ -1,7 +1,6 @@
 # MATH 563 — Mathematical Statistics (Spring 2027)
 
-> # 🚧 UNDER CONSTRUCTION
-> Spring 2027 preparation is in progress. Schedules, materials, and course policies are provisional.
+> Check back for updates. Some schedules, materials, and course policies are provisional.
 
 Quarto course website and teaching-material skeleton for Illinois Tech, taught by Fred J. Hickernell.
 
@@ -20,7 +19,7 @@ See `AUTHOR_WORKFLOW.md` for the complete website and slide build.
 ## Repository Organization
 
 - `index.qmd`, `_quarto.yml`, and `pages/`: student-facing website
-- `slides/`: independent RevealJS project with a Spring 2027 draft introduction and four decks carried forward for later revision
+- `slides/`: independent RevealJS project with the Spring 2027 introduction and four decks carried forward for later revision
 - `notebooks/`, `assignments/`, and `assets/`: future released materials
 - `classlib/`: definite, pinned HickernellAcademicLib submodule
 - `qmcpy/`: definite, pinned QMCSoftware/QMCPy submodule
@@ -33,4 +32,4 @@ The canonical public-source checkout is `~/SoftwareRepositories/MATH563Spring202
 
 Public repository: [fjhickernell/MATH563Spring2027](https://github.com/fjhickernell/MATH563Spring2027). GitHub Pages is configured to serve the `gh-pages` branch. Course website: [MATH 563 Spring 2027](https://fjhickernell.github.io/MATH563Spring2027/).
 
-GitHub Actions renders and publishes each push to `main`. The initial source checkpoint is published, the most recent deployment succeeded, and the live website has been verified with its UNDER CONSTRUCTION notice. Local website and slide builds have passed.
+GitHub Actions renders and publishes each push to `main`. Local website and slide builds have passed.

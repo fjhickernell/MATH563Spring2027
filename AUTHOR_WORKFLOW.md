@@ -43,7 +43,7 @@ Consult the Obsidian vault notes `GitTracked/Workflows/Triannual Maintenance Che
 
 ## Carried-Forward Slides
 
-The introductory deck is a Spring 2027 draft. Four later decks retain Spring 2026 instructional material and consume the pinned library. Review inherited dates, survey results, presentation comments, mathematics, and companion links before adopting those decks for Spring 2027.
+The introductory deck covers the first four Spring 2027 lectures. Four later decks retain Spring 2026 instructional material and consume the pinned library. Review inherited dates, survey results, presentation comments, mathematics, and companion links before adopting those decks for Spring 2027.
 
 ## Definite Pinned Dependencies
 

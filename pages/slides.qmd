@@ -6,7 +6,7 @@ The opening deck has been adapted for Spring 2027. See the [Schedule](schedule.q
 
 | Deck | Status |
 |:---|:---|
-| [Introduction and Probability Review](../slides/01-intro.html) | Spring 2027 draft |
+| [Introduction and Probability Review](../slides/01-intro.html) | Spring 2027 |
 | [Estimators and Confidence Intervals](../slides/02-estimator.html) | Carried forward; revision pending |
 | [Hypothesis Testing](../slides/03-hypothesis.html) | Carried forward; revision pending |
 | [Linear Models](../slides/04-linear_models.html) | Carried forward; revision pending |
