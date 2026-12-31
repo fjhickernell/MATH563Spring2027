@@ -33,6 +33,6 @@
 - [x] Configure the intended GitHub origin URL locally.
 - [x] Create the public GitHub repository and configure GitHub Pages.
 - [x] Commit and push the reviewed skeleton.
-- [x] Verify the live website and UNDER CONSTRUCTION notice.
+- [x] Verify the live website and the brief “Check back for updates” notice.
 - [x] Register as a current active repository in SharedConfigs `settings/repositories.conf` for sync-active and repo-sweep.
 - [x] Register Spring2027 Teaching in the shared cross-machine project manifest.
