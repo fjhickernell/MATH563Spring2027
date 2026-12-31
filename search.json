@@ -17,15 +17,15 @@
     "objectID": "pages/tests.html#released-math-563-archive",
     "href": "pages/tests.html#released-math-563-archive",
     "title": "Tests and Examinations",
-    "section": "Released MATH 563 Archive",
-    "text": "Released MATH 563 Archive\n\n\n\nMATH476 563FinalS11Answers\nMATH563FinalExamSpring2026Answers\nMATH563Test1MakeUpSpring2026Answers\nMATH563Test1S11Answers\nMATH563Test1Spring2026Answers\nMATH563Test2MakeUpSpring2026Answers\nMATH563Test2Spring2026Answers"
+    "section": "MATH 563 Test Archive",
+    "text": "MATH 563 Test Archive\n\n\n\nMATH476 563FinalS11Answers\nMATH563FinalExamSpring2026Answers\nMATH563Test1MakeUpSpring2026Answers\nMATH563Test1S11Answers\nMATH563Test1Spring2026Answers\nMATH563Test2MakeUpSpring2026Answers\nMATH563Test2Spring2026Answers"
   },
   {
-    "objectID": "pages/tests.html#released-math-476-archive-related-material",
-    "href": "pages/tests.html#released-math-476-archive-related-material",
+    "objectID": "pages/tests.html#released-math-476-archive",
+    "href": "pages/tests.html#released-math-476-archive",
     "title": "Tests and Examinations",
-    "section": "Released MATH 476 Archive (Related Material)",
-    "text": "Released MATH 476 Archive (Related Material)\n\n\n\nMATH476FinalExamS10Answers\nMATH476FinalExamSpring2026Answers\nMATH476FinalS11Answers\nMATH476StatFinalS06Answers\nMATH476StatTestS06Answers\nMATH476StatTestTwoS06Answers\nMATH476Test1MakeUpSpring2026Answers\nMATH476Test1S10Answers\nMATH476Test1S11Answers\nMATH476Test1Spring2026Answers\nMATH476Test2S10Answers\nMATH476Test2S11Answers\nMATH476Test2S11MakeUpAnswers\nMATH476Test2Spring2026Answers\nMATH476Test2v2S10Answers\n\n\n\nOnly released answer versions appear in the archive. Spring 2027 assessments will not be published until grading is complete."
+    "section": "MATH 476 Test Archive (Related Material)",
+    "text": "MATH 476 Test Archive (Related Material)\n\n\n\nMATH476FinalExamS10Answers\nMATH476FinalExamSpring2026Answers\nMATH476FinalS11Answers\nMATH476StatFinalS06Answers\nMATH476StatTestS06Answers\nMATH476StatTestTwoS06Answers\nMATH476Test1MakeUpSpring2026Answers\nMATH476Test1S10Answers\nMATH476Test1S11Answers\nMATH476Test1Spring2026Answers\nMATH476Test2S10Answers\nMATH476Test2S11Answers\nMATH476Test2S11MakeUpAnswers\nMATH476Test2Spring2026Answers\nMATH476Test2v2S10Answers\n\n\n\nThe archives contain past tests with answers. I’ll post the answers to each Spring 2027 test and exam after grading is complete."
   },
   {
     "objectID": "pages/schedule.html",
@@ -39,7 +39,7 @@
     "href": "pages/schedule.html#january",
     "title": "Schedule",
     "section": "January",
-    "text": "January\nI may join you online briefly during Week 1 to say hello and answer questions. If I can, I’ll post the details in Canvas Announcements.\n\n\n\n\nWeek\nDate\nTopic\nSlides / Materials\n\n\n\n\n1\nTue Jan 12\nLecture 1Recorded\n1A. Approval ratings, slide 101B. Course logistics, slide 11C. Life expectancy and GDP, slide 131D. Numerical integration, slide 17\n\n\n1\nThu Jan 14\nRecorded lectureProbability basics, distributions, exponential families, mixed random variables, Lebesgue–Stieltjes integration\nProbability Review, slide 19\n\n\n1\nFri Jan 15\nHomework 1 due\nDiagnostic quiz\n\n\n2\nTue Jan 19\nOnline lectureConditional probability, Bayes’ rule, Bayesian inference, conditional expectation, total variance\nConditional probability, slide 31\n\n\n2\nThu Jan 21\nOnline lectureConvergence, Central Limit Theorem and proof, Chebyshev’s inequality, weak law of large numbers, Slutsky’s theorem\nTypes of convergence, slide 38\n\n\n3\nTue Jan 26\n\n\n\n\n3\nThu Jan 28"
+    "text": "January\nI may join you online briefly during Week 1 to say hello and answer questions. If I can, I’ll post the details in Canvas Announcements.\n\n\n\n\nWeek\nDate\nTopic\nSlides / Materials\n\n\n\n\n1\nTue Jan 12\nLecture 1Recorded\n1A. Statistics Is …, slide 7 · Approval ratings, slide 101B. Course logistics, slide 1 · Using AI Well, slide 31C. Life expectancy and GDP, slide 13 · Numerical integration, slide 17\n\n\n1\nThu Jan 14\nRecorded lectureProbability basics, distributions, exponential families, mixed random variables, Lebesgue–Stieltjes integration\nProbability Review, slide 19\n\n\n1\nFri Jan 15\nHomework 1 due\nDiagnostic quiz\n\n\n2\nTue Jan 19\nOnline lectureConditional probability, Bayes’ rule, Bayesian inference, conditional expectation, total variance\nConditional probability, slide 31\n\n\n2\nThu Jan 21\nOnline lectureConvergence, Central Limit Theorem and proof, Chebyshev’s inequality, weak law of large numbers, Slutsky’s theorem\nTypes of convergence, slide 38\n\n\n3\nTue Jan 26\n\n\n\n\n3\nThu Jan 28"
   },
   {
     "objectID": "pages/schedule.html#february",
@@ -158,7 +158,7 @@
     "href": "index.html#course-information",
     "title": "MATH 563: Mathematical Statistics",
     "section": "Course Information",
-    "text": "Course Information\n\n\nInstructor and office hours — Fred J. Hickernell\n\n\nFred J. Hickernell · Illinois Institute of Technology\nEmail: hickernell@illinoistech.edu\nOffice hours — Book a 30-minute appointment. All times are Central.\n\nThursday, January 14 or 21 on Teams, 2:30–5:30 PM\nMondays on Teams, January 25–April 26, 9 AM–noon\nThursdays in Galvin Tower 18C3-1, January 28–April 29, 2:30–5:30 PM\n\nTeaching-assistant details will be announced.\n\n\n\nRecommended resources\n\n\nG. Casella & R. L. Berger, Statistical Inference, 2nd ed. (2002) accompanies the introductory slides.\nBig Statistics Questions connects the poll, regression, and numerical integration examples.\nResources lists the course references and software.\nCourse repository contains the website, slides, and notebooks.\n\n\n\n\nPrerequisites\n\nYou should know multivariate calculus, linear algebra, and calculus-based probability. You should also be comfortable with proofs and programming.\n\n\n\nObjectives\n\nBy the end of the course, you should be able to\n\ndistinguish population characteristics from sample estimates;\nuse probability as the basis for statistical inference;\nevaluate estimators and hypothesis tests;\nconstruct and interpret confidence intervals;\nunderstand when asymptotic approximations are appropriate;\nuse Python or R for statistical computation; and\ncommunicate statistical analyses through explanatory text, tables, and graphs.\n\n\n\n\nWhere to find it\n\n\n\n\nResource\nContents\n\n\n\n\nSchedule\nDeadlines, project presentations, and class meetings\n\n\nSlides\nLecture slides\n\n\nNotebooks\nComputational examples\n\n\nAssignments\nReleased assignments and submission instructions\n\n\nTests\nTest instructions and past tests\n\n\nCourse Policies\nAcademic integrity, technology, and AI use\n\n\nProject\nProject requirements and peer assessment\n\n\nResources\nSoftware, statistical questions, and access instructions\n\n\nCanvas\nGrades and submissions when the course opens"
+    "text": "Course Information\n\n\nInstructor and office hours — Fred J. Hickernell\n\n\nFred J. Hickernell · Illinois Institute of Technology\nEmail: hickernell@illinoistech.edu\nOffice hours — Book a 30-minute appointment. All times are Central.\n\nThursday, January 14 or 21 on Teams, 2:30–5:30 PM\nMondays on Teams, January 25–April 26, 9 AM–noon\nThursdays in Galvin Tower 18C3-1, January 28–April 29, 2:30–5:30 PM\n\nTeaching-assistant details will be announced.\n\n\n\nRecommended resources\n\n\nG. Casella & R. L. Berger, Statistical Inference, 2nd ed. (2002) accompanies the introductory slides.\nB. Efron & T. Hastie, Computer Age Statistical Inference (2016) connects classical inference with computational methods.\nBig Statistics Questions connects the poll, regression, and numerical integration examples.\nResources lists the course references and software.\nCourse repository contains the website, slides, and notebooks.\n\n\n\n\nPrerequisites\n\nYou should know multivariate calculus, linear algebra, and calculus-based probability. You should also be comfortable with proofs and programming.\n\n\n\nObjectives\n\nBy the end of the course, you should be able to\n\ndistinguish population characteristics from sample estimates;\nuse probability as the basis for statistical inference;\nevaluate estimators and hypothesis tests;\nconstruct and interpret confidence intervals;\nunderstand when asymptotic approximations are appropriate;\nuse Python or R for statistical computation; and\ncommunicate statistical analyses through explanatory text, tables, and graphs.\n\n\n\n\nWhere to find it\n\n\n\n\nResource\nContents\n\n\n\n\nSchedule\nDeadlines, project presentations, and class meetings\n\n\nSlides\nLecture slides\n\n\nNotebooks\nComputational examples\n\n\nAssignments\nReleased assignments and submission instructions\n\n\nTests\nTest instructions and past tests\n\n\nCourse Policies\nAcademic integrity, technology, and AI use\n\n\nProject\nProject requirements and peer assessment\n\n\nResources\nSoftware, statistical questions, and access instructions\n\n\nCanvas\nGrades and submissions when the course opens"
   },
   {
     "objectID": "index.html#course-topics",
@@ -375,7 +375,7 @@
     "href": "pages/resources.html#course-references",
     "title": "Resources",
     "section": "Course References",
-    "text": "Course References\nThe introductory slides refer to G. Casella & R. L. Berger, Statistical Inference, 2nd ed. (2002), especially parts of Chapters 1–4 and Sections 5.5 and 7.2.3."
+    "text": "Course References\nThe introductory slides refer to G. Casella & R. L. Berger, Statistical Inference, 2nd ed. (2002), especially parts of Chapters 1–4 and Sections 5.5 and 7.2.3.\nB. Efron & T. Hastie, Computer Age Statistical Inference (2016) traces the development of statistical inference from classical methods to computational techniques such as the bootstrap."
   },
   {
     "objectID": "pages/resources.html#shared-resources",
@@ -389,6 +389,6 @@
     "href": "pages/slides.html",
     "title": "Lecture Slides",
     "section": "",
-    "text": "Check back for updates.\n\n\n\n\nThe Schedule links directly to the starting slide for each part of Lecture 1 and for Lectures 2–4.\n\n\n\nDeck\nVersion\n\n\n\n\nIntroduction and Probability Review\nSpring 2027\n\n\nEstimators and Confidence Intervals\nSpring 2026\n\n\nHypothesis Testing\nSpring 2026\n\n\nLinear Models\nSpring 2026\n\n\nConcluding Remarks\nSpring 2026"
+    "text": "Check back for updates.\n\n\n\n\nThe Schedule links directly to the main topics in each part of Lecture 1 and to the starting slides for Lectures 2–4.\n\n\n\nDeck\nVersion\n\n\n\n\nIntroduction and Probability Review\nSpring 2027\n\n\nEstimators and Confidence Intervals\nSpring 2026\n\n\nHypothesis Testing\nSpring 2026\n\n\nLinear Models\nSpring 2026\n\n\nConcluding Remarks\nSpring 2026"
   }
 ]
