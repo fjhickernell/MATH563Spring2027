@@ -4,14 +4,14 @@
     "href": "pages/tests.html",
     "title": "Tests and Examinations",
     "section": "",
-    "text": "Check back for updates.\nSpring 2027 test dates and the final-examination slot will appear on the Schedule once confirmed. See Assessment for grading weights. Allowed materials and coverage are pending instructor review."
+    "text": "Check back for updates.\nAll tests and exams, including the final exam, are in class. AI is prohibited on all tests and exams. See Course Policies for the AI rules.\nI’ll post test dates on the Schedule. For each test, I’ll list the topics it covers and the materials you may use on this page. See Assessment for grading weights."
   },
   {
-    "objectID": "pages/tests.html#carried-forward-test-instructions",
-    "href": "pages/tests.html#carried-forward-test-instructions",
+    "objectID": "pages/tests.html#spring-2026-test-instructions",
+    "href": "pages/tests.html#spring-2026-test-instructions",
     "title": "Tests and Examinations",
-    "section": "Carried-Forward Test Instructions",
-    "text": "Carried-Forward Test Instructions\nThe Spring 2026 instructions below are retained for revision and are not yet Spring 2027 policy:\n\nTests were closed book, with a limited number of letter-sized note sheets.\nCalculators, phones, and other electronic devices were not allowed.\nRequired critical values were provided.\nStudents showed their work and signed an integrity statement.\n\n\n\n\n\n\n\nTip🔎 How to search the archives (PDFs) for keywords\n\n\n\n\n\nGoal: find which past exams mention a term (e.g., Brownian, Sobol, CLT) inside PDF test and exam files.\nThe folder assets/tests/archive in the course repository contains subfolders for archived tests from past semesters for MATH 476, MATH 563, and MATH 565. The subfolders are the course numbers, e.g., archive/563 for MATH 563 tests.\n\nMac (Homebrew) / Linux\nOne-time setup (install pdfgrep):\nbrew install pdfgrep\nEach time you want to search the archive:\n\nNavigate to the root of your local course repository root, then run:\n\ncd assets/tests\n\nUse one of the following commands to search the archives:\n\nSearch all archives in this repo:\npdfgrep -rniH -C2 'your term here' archive\nSearch one specific archive folder:\npdfgrep -rniH -C2 'your term here' archive/563\nSearch multiple archives at once:\npdfgrep -rniH -C2 'your term here' archive/476 archive/563\nExamples:\npdfgrep -rniH -C2 'brownian' archive\npdfgrep -rniH -C2 'sobol' archive\npdfgrep -rniH -C2 'central limit|CLT' archive\n\n\nWindows (recommended: WSL)\nOn Windows, the recommended approach is to use Windows Subsystem for Linux (WSL), which lets you run the same commands as Mac/Linux users.\nAfter installing WSL (e.g., Ubuntu):\ncd /mnt/c/Users/YourName/path/to/course-repo/assets/tests\nsudo apt update\nsudo apt install pdfgrep\npdfgrep -rniH -C2 'your term here' archive\nIf you prefer not to use WSL, note that Windows does not include a native equivalent of pdfgrep; setup and commands vary by third-party tools."
+    "section": "Spring 2026 Test Instructions",
+    "text": "Spring 2026 Test Instructions\nThese instructions accompanied the Spring 2026 tests in the archive below.\n\nTests were closed book, with a limited number of letter-sized note sheets.\nCalculators, phones, and other electronic devices were not allowed.\nRequired critical values were provided.\nStudents showed their work and signed an integrity statement.\n\n\n\n\n\n\n\nTip🔎 How to search the archives (PDFs) for keywords\n\n\n\n\n\nGoal: find which past exams mention a term (e.g., Brownian, Sobol, CLT) inside PDF test and exam files.\nThe folder assets/tests/archive in the course repository contains subfolders for archived tests from past semesters for MATH 476, MATH 563, and MATH 565. The subfolders are the course numbers, e.g., archive/563 for MATH 563 tests.\n\nMac (Homebrew) / Linux\nOne-time setup (install pdfgrep):\nbrew install pdfgrep\nEach time you want to search the archive:\n\nNavigate to the root of your local course repository root, then run:\n\ncd assets/tests\n\nUse one of the following commands to search the archives:\n\nSearch all archives in this repo:\npdfgrep -rniH -C2 'your term here' archive\nSearch one specific archive folder:\npdfgrep -rniH -C2 'your term here' archive/563\nSearch multiple archives at once:\npdfgrep -rniH -C2 'your term here' archive/476 archive/563\nExamples:\npdfgrep -rniH -C2 'brownian' archive\npdfgrep -rniH -C2 'sobol' archive\npdfgrep -rniH -C2 'central limit|CLT' archive\n\n\nWindows (recommended: WSL)\nOn Windows, the recommended approach is to use Windows Subsystem for Linux (WSL), which lets you run the same commands as Mac/Linux users.\nAfter installing WSL (e.g., Ubuntu):\ncd /mnt/c/Users/YourName/path/to/course-repo/assets/tests\nsudo apt update\nsudo apt install pdfgrep\npdfgrep -rniH -C2 'your term here' archive\nIf you prefer not to use WSL, note that Windows does not include a native equivalent of pdfgrep; setup and commands vary by third-party tools."
   },
   {
     "objectID": "pages/tests.html#released-math-563-archive",
@@ -39,7 +39,7 @@
     "href": "pages/schedule.html#january",
     "title": "Schedule",
     "section": "January",
-    "text": "January\nI may join you online briefly during Week 1 to say hello and answer questions. If I can, I’ll post the details in Canvas Announcements.\n\n\n\n\nWeek\nDate\nTopic\nSlides / Materials\n\n\n\n\n1\nTue Jan 12\nRecorded lectureApproval ratings, life expectancy and GDP, numerical integration\nIntroduction and Probability Review, slide 1\n\n\n1\nThu Jan 14\nRecorded lectureProbability basics, distributions, exponential families, mixed random variables, Lebesgue–Stieltjes integration\nProbability Review, slide 16\n\n\n1\nFri Jan 15\nHomework 1 due\nDiagnostic quiz\n\n\n2\nTue Jan 19\nOnline lectureConditional probability, Bayes’ rule, Bayesian inference, conditional expectation, total variance\nConditional probability, slide 28\n\n\n2\nThu Jan 21\nOnline lectureConvergence, Central Limit Theorem and proof, Chebyshev’s inequality, weak law of large numbers, Slutsky’s theorem\nTypes of convergence, slide 35\n\n\n3\nTue Jan 26\n\n\n\n\n3\nThu Jan 28"
+    "text": "January\nI may join you online briefly during Week 1 to say hello and answer questions. If I can, I’ll post the details in Canvas Announcements.\n\n\n\n\nWeek\nDate\nTopic\nSlides / Materials\n\n\n\n\n1\nTue Jan 12\nLecture 1Recorded\n1A. Approval ratings, slide 101B. Course logistics, slide 11C. Life expectancy and GDP, slide 131D. Numerical integration, slide 17\n\n\n1\nThu Jan 14\nRecorded lectureProbability basics, distributions, exponential families, mixed random variables, Lebesgue–Stieltjes integration\nProbability Review, slide 19\n\n\n1\nFri Jan 15\nHomework 1 due\nDiagnostic quiz\n\n\n2\nTue Jan 19\nOnline lectureConditional probability, Bayes’ rule, Bayesian inference, conditional expectation, total variance\nConditional probability, slide 31\n\n\n2\nThu Jan 21\nOnline lectureConvergence, Central Limit Theorem and proof, Chebyshev’s inequality, weak law of large numbers, Slutsky’s theorem\nTypes of convergence, slide 38\n\n\n3\nTue Jan 26\n\n\n\n\n3\nThu Jan 28"
   },
   {
     "objectID": "pages/schedule.html#february",
@@ -63,11 +63,11 @@
     "text": "April\n\n\n\n\nWeek\nDate\nTopic\nSlides / Materials\n\n\n\n\n12\nThu Apr 1\n\n\n\n\n13\nTue Apr 6\n\n\n\n\n13\nThu Apr 8\n\n\n\n\n14\nTue Apr 13\n\n\n\n\n14\nThu Apr 15\n\n\n\n\n15\nMon–Wed Apr 19–21\nProject presentations\nSeparate sessions\n\n\n15\nTue Apr 20\n\n\n\n\n15\nThu Apr 22\n\n\n\n\n16\nTue Apr 27\n\n\n\n\n16\nThu Apr 29\n\n\n\n\n\n\nThe university’s last day of courses is Saturday, May 1. With Tuesday/Thursday meetings, Thursday, April 29 is the last regular meeting. There are 30 regular meetings, excluding March 16 and March 18 during Spring Break."
   },
   {
-    "objectID": "pages/schedule.html#final-examinations",
-    "href": "pages/schedule.html#final-examinations",
+    "objectID": "pages/schedule.html#final-exam",
+    "href": "pages/schedule.html#final-exam",
     "title": "Schedule",
-    "section": "Final Examinations",
-    "text": "Final Examinations\nThe university examination period is May 3–8. MATH 563’s exact examination slot is pending.\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nTopic\nSlides / Materials\n\n\n\n\n17\nTBD, May 3–8\nFinal examination — date, time, and room TBD"
+    "section": "Final Exam",
+    "text": "Final Exam\nThe university examination period is May 3–8. I’ll post the date, time, and room for the MATH 563 final exam here."
   },
   {
     "objectID": "pages/project.html",
@@ -102,7 +102,7 @@
     "href": "pages/project.html#important-to-keep-in-mind",
     "title": "Project",
     "section": "Important to keep in mind",
-    "text": "Important to keep in mind\nYour presentation should be from the perspective that you are reporting to your colleagues why this article/method/result is or is not worth pursuing further.\n\nYour audience is smart, but not specialized in your exact topic. Provide background, definitions, and motivation.\nBe critical: clearly state strengths and weaknesses, and what assumptions matter.\nYou have access to tools (including AI) that were not commonly available a few years ago—so I will expect more polish and deeper checking.\nI may not be an expert in what you present, but I expect you to be, and I will ask probing questions.\nYour grade will depend on both:\n\nhow clearly you present, and\nhow well you answer questions."
+    "text": "Important to keep in mind\nYour presentation should be from the perspective that you are reporting to your colleagues why this article/method/result is or is not worth pursuing further.\n\nYour audience is smart, but not specialized in your exact topic. Provide background, definitions, and motivation.\nBe critical: clearly state strengths and weaknesses, and what assumptions matter.\nYou may use AI tools on your project. Check the results carefully, explain your reasoning, and acknowledge meaningful assistance.\nI may not be an expert in what you present, but I expect you to be, and I will ask probing questions.\nYour grade will depend on both:\n\nhow clearly you present, and\nhow well you answer questions."
   },
   {
     "objectID": "pages/project.html#guidelines",
@@ -116,14 +116,21 @@
     "href": "pages/policies.html",
     "title": "Course Policies",
     "section": "",
-    "text": "Check back for updates.\n\n\n\n\nSee Assessment for the course grade weights and Assignments for submission instructions.\nI’ll post the rules for homework and test scores, collaboration, and use of AI here."
+    "text": "Check back for updates.\nSee Assessment for the course grade weights and Assignments for submission instructions."
+  },
+  {
+    "objectID": "pages/policies.html#academic-integrity-technology-and-ai-usage",
+    "href": "pages/policies.html#academic-integrity-technology-and-ai-usage",
+    "title": "Course Policies",
+    "section": "Academic integrity, technology, and AI usage",
+    "text": "Academic integrity, technology, and AI usage\n\nYou may use AI on assignments and projects. AI is prohibited on all tests and exams, including the final exam.\n\nUse AI to help you understand a problem, test an argument, or check a computation. You are responsible for the reasoning and results you present. Be ready to explain each step, including the assumptions behind your model. Follow the instructions for each assignment and project.\n\nHow I use AI in preparing this course\nI use ChatGPT and Codex to explore explanations, critique drafts, write and test code, and maintain the course website, slides, and notebooks. I check the mathematics, run the code, consult original sources, and review the finished materials. I choose the course objectives, assignments, and grading standards. I take responsibility for the teaching and grading decisions.\n\n\nHow to use AI well\n\nTutor. Ask for a question that probes your understanding. For example, “What would happen to the margin of error if we quadrupled the sample size?”\nCritic. Ask which step in your argument needs justification. Check the assumptions of any theorem you use.\nCollaborator. Compare two approaches to an analysis. Explain which assumptions suit your data and why.\nImplementation assistant. Specify what the code should compute. Run it and compare its output with a case you can check by hand.\n\n\n\nCheck the answer against the poll\nSuppose an AI tool says, “There is a 95% probability that this confidence interval contains the true approval rating.” What does the 95% refer to?\nIn the approval ratings notebook, we fix the true approval probability at 36% and draw repeated samples. Of the first 250 confidence intervals, 242 contain that value. The observed coverage is 96.8%. The 95% refers to the approximate long-run coverage of the procedure under the model. Once we have the data, the interval either contains the fixed probability or it misses it.\n\n\nAcknowledge meaningful help\nName the tool, describe what it contributed, and say how you checked its work. For example, “ChatGPT suggested checking coverage by simulation. I ran the code and verified the count of intervals that contained the true value.”"
   },
   {
     "objectID": "pages/homework.html",
     "href": "pages/homework.html",
     "title": "Assignments",
     "section": "",
-    "text": "Check back for updates."
+    "text": "Check back for updates.\nYou may use AI tools on assignments. Check the results, explain your reasoning, and acknowledge meaningful assistance."
   },
   {
     "objectID": "pages/homework.html#diagnostic-quiz",
@@ -147,39 +154,25 @@
     "text": "Course Overview\nTheory of sampling distributions; principles of data reduction; point and interval estimation; sufficient statistics; order statistics; hypothesis testing; correlation and linear regression; introduction to linear models."
   },
   {
-    "objectID": "index.html#instructor",
-    "href": "index.html#instructor",
-    "title": "MATH 563: Mathematical Statistics",
-    "section": "Instructor",
-    "text": "Instructor\n\nFred J. Hickernell · Illinois Institute of Technology\nEmail: hickernell@illinoistech.edu\nOffice hours — Book a 30-minute appointment. All times are Central.\n\nThursday, January 14 or 21 on Teams, 2:30–5:30 PM\nMondays on Teams, January 25–April 26, 9 AM–noon\nThursdays in Galvin Tower 18C3-1, January 28–April 29, 2:30–5:30 PM\n\nTeaching-assistant details will be announced."
-  },
-  {
-    "objectID": "index.html#planned-topics",
-    "href": "index.html#planned-topics",
-    "title": "MATH 563: Mathematical Statistics",
-    "section": "Planned Topics",
-    "text": "Planned Topics\nThe outline follows the Spring 2026 course. Textbook selection and assessment policies will be confirmed for Spring 2027.\n\nIntroduction and Probability Review: Statistical inference; populations, samples, distributions, and convergence.\nEstimation and Confidence Intervals: Point estimation, sampling distributions, confidence intervals, sufficiency, and optimality.\nHypothesis Testing: Likelihood ratio tests, error probabilities, power, and asymptotic inference.\nLinear Models: Least squares, inference, diagnostics, ANOVA, and extensions."
-  },
-  {
-    "objectID": "index.html#provisional-prerequisites-and-objectives",
-    "href": "index.html#provisional-prerequisites-and-objectives",
-    "title": "MATH 563: Mathematical Statistics",
-    "section": "Provisional Prerequisites and Objectives",
-    "text": "Provisional Prerequisites and Objectives\nThe Spring 2026 course expected multivariate calculus, linear algebra, calculus-based probability, comfort with proofs, and comfort with code. These prerequisites await confirmation for Spring 2027.\nPlanned objectives carried forward for review are to:\n\ndistinguish population characteristics from sample estimates;\nuse probability as the basis for statistical inference;\nevaluate estimators and hypothesis tests;\nconstruct and interpret confidence intervals;\nunderstand when asymptotic approximations are appropriate;\nuse Python or R for statistical computation; and\ncommunicate statistical analyses through explanatory text, tables, and graphs."
-  },
-  {
     "objectID": "index.html#course-information",
     "href": "index.html#course-information",
     "title": "MATH 563: Mathematical Statistics",
     "section": "Course Information",
-    "text": "Course Information\n\n\n\nResource\nContents\n\n\n\n\nSchedule\nDeadlines, project presentations, and class meetings\n\n\nSlides\nLecture slides and revision status\n\n\nNotebooks\nComputational materials as they become available\n\n\nAssignments\nReleased assignments and submission instructions\n\n\nTests\nAssessment information when confirmed\n\n\nProject\nProject requirements and peer assessment\n\n\nResources\nSoftware, statistical questions, and access instructions\n\n\nCanvas\nGrades and submissions when the course opens"
+    "text": "Course Information\n\n\nInstructor and office hours — Fred J. Hickernell\n\n\nFred J. Hickernell · Illinois Institute of Technology\nEmail: hickernell@illinoistech.edu\nOffice hours — Book a 30-minute appointment. All times are Central.\n\nThursday, January 14 or 21 on Teams, 2:30–5:30 PM\nMondays on Teams, January 25–April 26, 9 AM–noon\nThursdays in Galvin Tower 18C3-1, January 28–April 29, 2:30–5:30 PM\n\nTeaching-assistant details will be announced.\n\n\n\nRecommended resources\n\n\nG. Casella & R. L. Berger, Statistical Inference, 2nd ed. (2002) accompanies the introductory slides.\nBig Statistics Questions connects the poll, regression, and numerical integration examples.\nResources lists the course references and software.\nCourse repository contains the website, slides, and notebooks.\n\n\n\n\nPrerequisites\n\nYou should know multivariate calculus, linear algebra, and calculus-based probability. You should also be comfortable with proofs and programming.\n\n\n\nObjectives\n\nBy the end of the course, you should be able to\n\ndistinguish population characteristics from sample estimates;\nuse probability as the basis for statistical inference;\nevaluate estimators and hypothesis tests;\nconstruct and interpret confidence intervals;\nunderstand when asymptotic approximations are appropriate;\nuse Python or R for statistical computation; and\ncommunicate statistical analyses through explanatory text, tables, and graphs.\n\n\n\n\nWhere to find it\n\n\n\n\nResource\nContents\n\n\n\n\nSchedule\nDeadlines, project presentations, and class meetings\n\n\nSlides\nLecture slides\n\n\nNotebooks\nComputational examples\n\n\nAssignments\nReleased assignments and submission instructions\n\n\nTests\nTest instructions and past tests\n\n\nCourse Policies\nAcademic integrity, technology, and AI use\n\n\nProject\nProject requirements and peer assessment\n\n\nResources\nSoftware, statistical questions, and access instructions\n\n\nCanvas\nGrades and submissions when the course opens"
+  },
+  {
+    "objectID": "index.html#course-topics",
+    "href": "index.html#course-topics",
+    "title": "MATH 563: Mathematical Statistics",
+    "section": "Course Topics",
+    "text": "Course Topics\n\n\nIntroduction and Probability Review\n\nIntroduction and Probability Review slides\n\nStatistical inference from the approval poll, life expectancy and GDP, and numerical integration\nPopulations, samples, and probability distributions\nConditional probability, convergence, and the Central Limit Theorem\n\n\n\n\nEstimation and Confidence Intervals\n\nEstimators and Confidence Intervals slides\n\nPoint estimation and sampling distributions\nConfidence intervals, sufficiency, and optimality\n\n\n\n\nHypothesis Testing\n\nHypothesis Testing slides\n\nLikelihood ratio tests, error probabilities, and power\nAsymptotic inference\n\n\n\n\nLinear Models\n\nLinear Models slides\n\nLeast squares, inference, and diagnostics\nAnalysis of variance and extensions"
   },
   {
     "objectID": "index.html#assessment",
     "href": "index.html#assessment",
     "title": "MATH 563: Mathematical Statistics",
     "section": "Assessment",
-    "text": "Assessment\n\n\n\nComponent\nCourse grade\n\n\n\n\nHomework\n15%\n\n\nMidterm tests\n25%\n\n\nProject\n20%\n\n\nFinal exam\n40%\n\n\n\nSee Course Policies for grading details."
+    "text": "Assessment\n\n\n\nComponent\nCourse grade\n\n\n\n\nHomework\n15%\n\n\nMidterm tests\n25%\n\n\nProject\n20%\n\n\nFinal exam\n40%\n\n\n\nAI use is allowed on assignments and projects. AI is prohibited on tests and exams.\n\nExtra Credit\nBeginning Tuesday, January 19, you can earn extra credit by being the first student to report an error in the textbook or in my lecture slides, Jupyter notebooks, or assignments. For my course materials, wait at least 24 hours after I present or post the material.\nReport each error in a GitHub issue. Identify the page, slide, or notebook cell, explain the error, and suggest a correction.\nEach confirmed error earns 0.5 or 1 percentage point, depending on its severity. I’ll add up to 10 percentage points to your final weighted course grade."
   },
   {
     "objectID": "classlib/classlib/quarto/pages/git-clone-update-with-submodules.html",
@@ -247,9 +240,65 @@
   {
     "objectID": "classlib/classlib/quarto/pages/stats-qs.html",
     "href": "classlib/classlib/quarto/pages/stats-qs.html",
-    "title": "Big Statistics Questions We Ask",
+    "title": "Big Statistics Questions",
     "section": "",
-    "text": "Check back for updates.\n\n\n\n\n\nFilter by course\n\n  \n     MATH 476 Statistics\n     MATH 563 Mathematical Statistics\n     MATH 565 Monte Carlo Methods\n  \n  \n\n\n\nModeling\n\n  Course(s)\n  Big question\n\n\n\n  476, 563, 565\n  \n    What is the population?\n    All US adults? All future units from a production line? All students with bachelor's degree? All continuous functions on a given domain?\n  \n\n\n\n  476, 563, 565\n  \n    What features are we interested in?\n    Mean? Variance? Quantiles? Regression function? Entire distribution?\n  \n\n\n\n  476, 563\n  \n    What does the model fail to capture?\n    Explanatory variables? Interactions? Nonlinearities?\n  \n\n\n\n  476, 563\n  \n    Are the distributional assumptions correct?\n    Normality? Skewness? Heavy tails? Independence?\n  \n\n\n\nSampling\n\n  Course(s)\n  Big question\n\n\n\n  476, 563, 565\n  \n    How do we sample from the population?\n    Independent and identically distributed (IID)? Low discrepancy (LD)? Stratified sampling? Designed experiment?\n  \n\n\n\n  476, 563\n  \n    What can go wrong between intended and actual sampling?\n    Nonresponse and missingness? Measurement error? Coverage error?\n  \n\n\n\nPoint Estimation\n\n  Course(s)\n  Big question\n\n\n\n  476, 563\n  \n    What is the estimand?\n    \n      Parameter vs functional of a distribution\n      What does it mean in context?\n      What is random, what is fixed?\n    \n  \n\n\n\n  563\n  \n    What makes an estimator “optimal”?\n    \n      Loss functions and risk\n      Invariance/equivariance (as appropriate)\n      Benchmarks and lower bounds (when assumptions hold)"
+    "text": "Check back for updates.\nIn a simulated poll, 534 of 1,500 adults approve. In a hypothetical clinical trial, 8 of 10 patients respond. What can we learn from each sample, and how uncertain are we?"
+  },
+  {
+    "objectID": "classlib/classlib/quarto/pages/stats-qs.html#filter",
+    "href": "classlib/classlib/quarto/pages/stats-qs.html#filter",
+    "title": "Big Statistics Questions",
+    "section": "Filter by course",
+    "text": "Filter by course\n\n   MATH 476 Statistics\n   MATH 563 Mathematical Statistics\n   MATH 565 Monte Carlo Methods\n   MATH 574 Bayesian Computational Statistics"
+  },
+  {
+    "objectID": "classlib/classlib/quarto/pages/stats-qs.html#modeling",
+    "href": "classlib/classlib/quarto/pages/stats-qs.html#modeling",
+    "title": "Big Statistics Questions",
+    "section": "Modeling",
+    "text": "Modeling\n\nWho or what is the population?\nIn the poll, do we mean all US adults or only those who answered? In the trial, which patients are comparable to the ten we observed?\n\n\nWhat feature of the population matters?\nDo we want a mean, a quantile, or the entire distribution? For life expectancy, how does the mean vary with GDP per capita?\n\n\nWhat assumptions connect the model to the data?\nIn the trial, can we treat patients’ responses as independent given a common response probability? What if patients at the same clinic tend to respond alike?\n\n\nWhat might the model miss?\nIf the relationship between life expectancy and GDP is curved, would taking the logarithm of GDP help? Does the spread in life expectancy also change with GDP?"
+  },
+  {
+    "objectID": "classlib/classlib/quarto/pages/stats-qs.html#sampling",
+    "href": "classlib/classlib/quarto/pages/stats-qs.html#sampling",
+    "title": "Big Statistics Questions",
+    "section": "Sampling",
+    "text": "Sampling\n\nHow should we collect the data?\nWould a simple random sample or a stratified sample better represent the adults we want to survey? What would random assignment add to a study comparing two treatments?\n\n\nWho might be missing from the sample?\nIf adults who disapprove are less likely to answer, how would that affect the estimate? Would interviewing more people the same way solve the problem?\n\n\nHow should we choose points for numerical integration?\nHow does a low discrepancy sequence cover the domain compared with independent uniform points? What changes when we randomize the sequence?"
+  },
+  {
+    "objectID": "classlib/classlib/quarto/pages/stats-qs.html#point-estimation",
+    "href": "classlib/classlib/quarto/pages/stats-qs.html#point-estimation",
+    "title": "Big Statistics Questions",
+    "section": "Point estimation",
+    "text": "Point estimation\n\nWhat are we trying to estimate?\nThe estimand is the quantity we want to learn about. In the poll, it is the population approval probability \\(\\mu\\). The sample proportion \\(\\bar{Y} = 534/1500 = 35.6\\%\\) estimates \\(\\mu\\). Which quantity would change if we drew another sample?\n\n\nWhat makes one estimator better than another?\nHow would we compare two estimators if large errors were especially costly? Would our choice change if overestimating the response rate were more costly than underestimating it?\n\n\nHow much does the prior matter?\nAfter eight responses in ten patients, how does the posterior probability that the response rate exceeds 60% change when we use a \\(\\mathrm{Beta}(3,2)\\) prior instead of a uniform prior?"
+  },
+  {
+    "objectID": "classlib/classlib/quarto/pages/stats-qs.html#uncertainty",
+    "href": "classlib/classlib/quarto/pages/stats-qs.html#uncertainty",
+    "title": "Big Statistics Questions",
+    "section": "Uncertainty",
+    "text": "Uncertainty\n\nHow much would the estimate vary across samples?\nIf we polled another 1,500 adults, how different might the approval estimate be? How much would the margin of error shrink if we quadrupled the sample size?\n\n\nWhat does 95% mean for an interval?\nIf we repeated the poll and built a confidence interval each time, how often would the intervals contain the true approval probability? In the simulation, 242 of the first 250 intervals did. How does that 96.8% compare with the nominal 95%?\n\n\nWhat can we say about the interval we have in hand?\nFor the clinical trial, what does a 95% Bayesian credible interval tell us about the response probability given the data, model, and prior? What does a 95% confidence interval tell us about the procedure that produced it?\n\n\nHow accurately have we estimated an integral?\nWhat can we infer from a bound on the curvature of the integrand? What would a probability model for the function tell us about the chance of meeting an error tolerance?"
+  },
+  {
+    "objectID": "classlib/classlib/quarto/pages/stats-qs.html#testing",
+    "href": "classlib/classlib/quarto/pages/stats-qs.html#testing",
+    "title": "Big Statistics Questions",
+    "section": "Testing and decisions",
+    "text": "Testing and decisions\n\nHow surprising are the data under a hypothesis?\nIf the response probability were 60%, how often would at least eight of ten patients respond? How does that question differ from asking how likely it is that the response probability exceeds 60% given eight responses?\n\n\nWhen should we fund a larger trial?\nWhat would it cost to fund an unpromising treatment or to pass up a promising one? How would checking the results twice affect the chance of a false positive?"
+  },
+  {
+    "objectID": "classlib/classlib/quarto/pages/stats-qs.html#prediction",
+    "href": "classlib/classlib/quarto/pages/stats-qs.html#prediction",
+    "title": "Big Statistics Questions",
+    "section": "Prediction and model checks",
+    "text": "Prediction and model checks\n\nWhat are we predicting?\nAt a given GDP per capita, how does estimating mean life expectancy across countries differ from predicting life expectancy for one country? Which interval should be wider, and why?\n\n\nHow do we predict the next patient’s response?\nWith a uniform prior, the posterior mean response probability is 75%. Why does averaging over the posterior give a higher chance that neither of the next two patients responds than treating 75% as a fixed rate?\n\n\nHow can we check the model?\nIn the GDP data, do residuals show a pattern as GDP changes? If we simulate new trial outcomes from the fitted model, do we see as much variation across clinics as in the data?"
+  },
+  {
+    "objectID": "classlib/classlib/quarto/pages/stats-qs.html#computation",
+    "href": "classlib/classlib/quarto/pages/stats-qs.html#computation",
+    "title": "Big Statistics Questions",
+    "section": "Computation",
+    "text": "Computation\n\nHow much uncertainty comes from the simulation itself?\nSuppose we estimate a probability by counting how often a simulated value exceeds a threshold. How precisely does that fraction estimate the probability? How does dependence among draws affect the answer?"
   },
   {
     "objectID": "pages/canvas.html",
@@ -273,11 +322,11 @@
     "text": "Introduction and Probability Review\nThese notebooks accompany the three examples in the introductory slides.\n\nApproval Ratings: Bernoulli, Binomial, CLT, and Confidence Intervals\nHealth, Wealth, and Life Expectancy (Gapminder)\nBayesian Quadrature"
   },
   {
-    "objectID": "pages/notebooks.html#further-examples-under-review",
-    "href": "pages/notebooks.html#further-examples-under-review",
+    "objectID": "pages/notebooks.html#further-examples",
+    "href": "pages/notebooks.html#further-examples",
     "title": "Jupyter Notebooks",
-    "section": "Further examples under review",
-    "text": "Further examples under review\n\nExact vs CLT vs Bootstrap Confidence Interval Coverage\nMatched Pairs Sleep Study"
+    "section": "Further examples",
+    "text": "Further examples\n\nExact vs CLT vs Bootstrap Confidence Interval Coverage\nMatched Pairs Sleep Study"
   },
   {
     "objectID": "pages/project-assessment.html",
@@ -326,20 +375,20 @@
     "href": "pages/resources.html#course-references",
     "title": "Resources",
     "section": "Course References",
-    "text": "Course References\nG. Casella & R. L. Berger, Statistical Inference, 2nd ed. (2002) was used in the Spring 2026 model; the Spring 2027 selection remains to be confirmed."
+    "text": "Course References\nThe introductory slides refer to G. Casella & R. L. Berger, Statistical Inference, 2nd ed. (2002), especially parts of Chapters 1–4 and Sections 5.5 and 7.2.3."
   },
   {
     "objectID": "pages/resources.html#shared-resources",
     "href": "pages/resources.html#shared-resources",
     "title": "Resources",
     "section": "Shared Resources",
-    "text": "Shared Resources\n\nStatistical questions\nAccessing the repository with submodules\nCourse policies\n\nThe standard computational runtime is the qmcpy environment and Jupyter kernel. Course-specific setup instructions will grow with the notebooks."
+    "text": "Shared Resources\n\nStatistical questions\nAccessing the repository with submodules\nCourse policies\n\nUse the qmcpy environment and Jupyter kernel to run the course notebooks."
   },
   {
     "objectID": "pages/slides.html",
     "href": "pages/slides.html",
     "title": "Lecture Slides",
     "section": "",
-    "text": "Check back for updates.\n\n\n\n\nThe opening deck has been adapted for Spring 2027. See the Schedule for meeting dates and deadlines. The later decks still contain historical Spring 2026 material, including presentation comments.\n\n\n\nDeck\nStatus\n\n\n\n\nIntroduction and Probability Review\nSpring 2027\n\n\nEstimators and Confidence Intervals\nCarried forward; revision pending\n\n\nHypothesis Testing\nCarried forward; revision pending\n\n\nLinear Models\nCarried forward; revision pending\n\n\nConcluding Remarks\nCarried forward; revision pending"
+    "text": "Check back for updates.\n\n\n\n\nThe Schedule links directly to the starting slide for each part of Lecture 1 and for Lectures 2–4.\n\n\n\nDeck\nVersion\n\n\n\n\nIntroduction and Probability Review\nSpring 2027\n\n\nEstimators and Confidence Intervals\nSpring 2026\n\n\nHypothesis Testing\nSpring 2026\n\n\nLinear Models\nSpring 2026\n\n\nConcluding Remarks\nSpring 2026"
   }
 ]

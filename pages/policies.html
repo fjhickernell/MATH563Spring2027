@@ -181,7 +181,19 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
-    
+    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#academic-integrity-technology-and-ai-usage" id="toc-academic-integrity-technology-and-ai-usage" class="nav-link active" data-scroll-target="#academic-integrity-technology-and-ai-usage">Academic integrity, technology, and AI usage</a>
+  <ul class="collapse">
+  <li><a href="#how-i-use-ai-in-preparing-this-course" id="toc-how-i-use-ai-in-preparing-this-course" class="nav-link" data-scroll-target="#how-i-use-ai-in-preparing-this-course">How I use AI in preparing this course</a></li>
+  <li><a href="#how-to-use-ai-well" id="toc-how-to-use-ai-well" class="nav-link" data-scroll-target="#how-to-use-ai-well">How to use AI well</a></li>
+  <li><a href="#check-the-answer-against-the-poll" id="toc-check-the-answer-against-the-poll" class="nav-link" data-scroll-target="#check-the-answer-against-the-poll">Check the answer against the poll</a></li>
+  <li><a href="#acknowledge-meaningful-help" id="toc-acknowledge-meaningful-help" class="nav-link" data-scroll-target="#acknowledge-meaningful-help">Acknowledge meaningful help</a></li>
+  </ul></li>
+  </ul>
+</nav>
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
@@ -211,9 +223,37 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>See <a href="../index.html#assessment">Assessment</a> for the course grade weights and <a href="../pages/homework.html">Assignments</a> for submission instructions.</p>
-<p>I’ll post the rules for homework and test scores, collaboration, and use of AI here.</p>
+<section id="academic-integrity-technology-and-ai-usage" class="level2">
+<h2 class="anchored" data-anchor-id="academic-integrity-technology-and-ai-usage">Academic integrity, technology, and AI usage</h2>
+<div class="key-point">
+<p>You may use AI on assignments and projects. <strong>AI is prohibited on all tests and exams, including the final exam.</strong></p>
+</div>
+<p>Use AI to help you understand a problem, test an argument, or check a computation. You are responsible for the reasoning and results you present. Be ready to explain each step, including the assumptions behind your model. Follow the instructions for each assignment and project.</p>
+<section id="how-i-use-ai-in-preparing-this-course" class="level3">
+<h3 class="anchored" data-anchor-id="how-i-use-ai-in-preparing-this-course">How I use AI in preparing this course</h3>
+<p>I use ChatGPT and Codex to explore explanations, critique drafts, write and test code, and maintain the course website, slides, and notebooks. I check the mathematics, run the code, consult original sources, and review the finished materials. I choose the course objectives, assignments, and grading standards. I take responsibility for the teaching and grading decisions.</p>
+</section>
+<section id="how-to-use-ai-well" class="level3">
+<h3 class="anchored" data-anchor-id="how-to-use-ai-well">How to use AI well</h3>
+<ul>
+<li><strong>Tutor.</strong> Ask for a question that probes your understanding. For example, “What would happen to the margin of error if we quadrupled the sample size?”</li>
+<li><strong>Critic.</strong> Ask which step in your argument needs justification. Check the assumptions of any theorem you use.</li>
+<li><strong>Collaborator.</strong> Compare two approaches to an analysis. Explain which assumptions suit your data and why.</li>
+<li><strong>Implementation assistant.</strong> Specify what the code should compute. Run it and compare its output with a case you can check by hand.</li>
+</ul>
+</section>
+<section id="check-the-answer-against-the-poll" class="level3">
+<h3 class="anchored" data-anchor-id="check-the-answer-against-the-poll">Check the answer against the poll</h3>
+<p>Suppose an AI tool says, “There is a 95% probability that this confidence interval contains the true approval rating.” What does the 95% refer to?</p>
+<p>In the <a href="../pages/notebooks.html">approval ratings notebook</a>, we fix the true approval probability at 36% and draw repeated samples. Of the first 250 confidence intervals, 242 contain that value. The observed coverage is 96.8%. The 95% refers to the approximate long-run coverage of the procedure under the model. Once we have the data, the interval either contains the fixed probability or it misses it.</p>
+</section>
+<section id="acknowledge-meaningful-help" class="level3">
+<h3 class="anchored" data-anchor-id="acknowledge-meaningful-help">Acknowledge meaningful help</h3>
+<p>Name the tool, describe what it contributed, and say how you checked its work. For example, “ChatGPT suggested checking coverage by simulation. I ran the code and verified the count of intervals that contained the true value.”</p>
 
 
+</section>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

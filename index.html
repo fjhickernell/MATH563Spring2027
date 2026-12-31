@@ -186,11 +186,12 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#course-overview" id="toc-course-overview" class="nav-link active" data-scroll-target="#course-overview">Course Overview</a></li>
-  <li><a href="#instructor" id="toc-instructor" class="nav-link" data-scroll-target="#instructor">Instructor</a></li>
-  <li><a href="#planned-topics" id="toc-planned-topics" class="nav-link" data-scroll-target="#planned-topics">Planned Topics</a></li>
-  <li><a href="#provisional-prerequisites-and-objectives" id="toc-provisional-prerequisites-and-objectives" class="nav-link" data-scroll-target="#provisional-prerequisites-and-objectives">Provisional Prerequisites and Objectives</a></li>
   <li><a href="#course-information" id="toc-course-information" class="nav-link" data-scroll-target="#course-information">Course Information</a></li>
-  <li><a href="#assessment" id="toc-assessment" class="nav-link" data-scroll-target="#assessment">Assessment</a></li>
+  <li><a href="#course-topics" id="toc-course-topics" class="nav-link" data-scroll-target="#course-topics">Course Topics</a></li>
+  <li><a href="#assessment" id="toc-assessment" class="nav-link" data-scroll-target="#assessment">Assessment</a>
+  <ul class="collapse">
+  <li><a href="#extra-credit" id="toc-extra-credit" class="nav-link" data-scroll-target="#extra-credit">Extra Credit</a></li>
+  </ul></li>
   </ul>
 </nav>
 </nav>
@@ -234,8 +235,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="course-overview">Course Overview</h2>
 <p>Theory of sampling distributions; principles of data reduction; point and interval estimation; sufficient statistics; order statistics; hypothesis testing; correlation and linear regression; introduction to linear models.</p>
 </section>
-<section id="instructor" class="level2">
-<h2 class="anchored" data-anchor-id="instructor">Instructor</h2>
+<section id="course-information" class="level2">
+<h2 class="anchored" data-anchor-id="course-information">Course Information</h2>
+<details class="clearfix">
+<summary>
+<strong>Instructor and office hours</strong> — Fred J. Hickernell
+</summary>
 <p><a href="classlib/classlib/quarto/assets/images/fredplaidshirtcropped.jpg"><img src="classlib/classlib/quarto/assets/images/fredplaidshirtcropped.jpg" class="instructor-photo img-fluid" alt="Fred J. Hickernell"></a></p>
 <p>Fred J. Hickernell · Illinois Institute of Technology<br>
 Email: <a href="mailto:hickernell@illinoistech.edu" class="email">hickernell@illinoistech.edu</a></p>
@@ -246,21 +251,29 @@ Email: <a href="mailto:hickernell@illinoistech.edu" class="email">hickernell@ill
 <li><a href="https://bookings.cloud.microsoft/bookwithme/user/037b70c376b1407ea8aa7e57c242da0e@illinoistech.edu/meetingtype/JdiVLo3QX0qH38r83lT6Ug2?anonymous&amp;ismsaljsauthenabled">Thursdays in Galvin Tower 18C3-1</a>, January 28–April 29, 2:30–5:30 PM</li>
 </ul>
 <p>Teaching-assistant details will be announced.</p>
-</section>
-<section id="planned-topics" class="level2">
-<h2 class="anchored" data-anchor-id="planned-topics">Planned Topics</h2>
-<p>The outline follows the Spring 2026 course. Textbook selection and assessment policies will be confirmed for Spring 2027.</p>
+</details>
+<details>
+<summary>
+<strong>Recommended resources</strong>
+</summary>
 <ul>
-<li><strong>Introduction and Probability Review:</strong> Statistical inference; populations, samples, distributions, and convergence.</li>
-<li><strong>Estimation and Confidence Intervals:</strong> Point estimation, sampling distributions, confidence intervals, sufficiency, and optimality.</li>
-<li><strong>Hypothesis Testing:</strong> Likelihood ratio tests, error probabilities, power, and asymptotic inference.</li>
-<li><strong>Linear Models:</strong> Least squares, inference, diagnostics, ANOVA, and extensions.</li>
+<li><a href="https://www.routledge.com/Statistical-Inference/Casella-Berger/p/book/9781032593036">G. Casella &amp; R. L. Berger, <em>Statistical Inference</em>, 2nd ed.&nbsp;(2002)</a> accompanies the introductory slides.</li>
+<li><a href="./classlib/classlib/quarto/pages/stats-qs.html">Big Statistics Questions</a> connects the poll, regression, and numerical integration examples.</li>
+<li><a href="./pages/resources.html">Resources</a> lists the course references and software.</li>
+<li><a href="https://github.com/fjhickernell/MATH563Spring2027">Course repository</a> contains the website, slides, and notebooks.</li>
 </ul>
-</section>
-<section id="provisional-prerequisites-and-objectives" class="level2">
-<h2 class="anchored" data-anchor-id="provisional-prerequisites-and-objectives">Provisional Prerequisites and Objectives</h2>
-<p>The Spring 2026 course expected multivariate calculus, linear algebra, calculus-based probability, comfort with proofs, and comfort with code. These prerequisites await confirmation for Spring 2027.</p>
-<p>Planned objectives carried forward for review are to:</p>
+</details>
+<details>
+<summary>
+<strong>Prerequisites</strong>
+</summary>
+<p>You should know multivariate calculus, linear algebra, and calculus-based probability. You should also be comfortable with proofs and programming.</p>
+</details>
+<details>
+<summary>
+<strong>Objectives</strong>
+</summary>
+<p>By the end of the course, you should be able to</p>
 <ul>
 <li>distinguish population characteristics from sample estimates;</li>
 <li>use probability as the basis for statistical inference;</li>
@@ -270,9 +283,11 @@ Email: <a href="mailto:hickernell@illinoistech.edu" class="email">hickernell@ill
 <li>use Python or R for statistical computation; and</li>
 <li>communicate statistical analyses through explanatory text, tables, and graphs.</li>
 </ul>
-</section>
-<section id="course-information" class="level2">
-<h2 class="anchored" data-anchor-id="course-information">Course Information</h2>
+</details>
+<details>
+<summary>
+<strong>Where to find it</strong>
+</summary>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -287,11 +302,11 @@ Email: <a href="mailto:hickernell@illinoistech.edu" class="email">hickernell@ill
 </tr>
 <tr class="even">
 <td style="text-align: left;"><a href="./pages/slides.html">Slides</a></td>
-<td style="text-align: left;">Lecture slides and revision status</td>
+<td style="text-align: left;">Lecture slides</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><a href="./pages/notebooks.html">Notebooks</a></td>
-<td style="text-align: left;">Computational materials as they become available</td>
+<td style="text-align: left;">Computational examples</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><a href="./pages/homework.html">Assignments</a></td>
@@ -299,22 +314,71 @@ Email: <a href="mailto:hickernell@illinoistech.edu" class="email">hickernell@ill
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><a href="./pages/tests.html">Tests</a></td>
-<td style="text-align: left;">Assessment information when confirmed</td>
+<td style="text-align: left;">Test instructions and past tests</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><a href="./pages/policies.html">Course Policies</a></td>
+<td style="text-align: left;">Academic integrity, technology, and AI use</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><a href="./pages/project.html">Project</a></td>
 <td style="text-align: left;">Project requirements and peer assessment</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="./pages/resources.html">Resources</a></td>
 <td style="text-align: left;">Software, statistical questions, and access instructions</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="./pages/canvas.html">Canvas</a></td>
 <td style="text-align: left;">Grades and submissions when the course opens</td>
 </tr>
 </tbody>
 </table>
+</details>
+</section>
+<section id="course-topics" class="level2">
+<h2 class="anchored" data-anchor-id="course-topics">Course Topics</h2>
+<details>
+<summary>
+<strong>Introduction and Probability Review</strong>
+</summary>
+<p><a href="slides/01-intro.html">Introduction and Probability Review slides</a></p>
+<ul>
+<li>Statistical inference from the approval poll, life expectancy and GDP, and numerical integration</li>
+<li>Populations, samples, and probability distributions</li>
+<li>Conditional probability, convergence, and the Central Limit Theorem</li>
+</ul>
+</details>
+<details>
+<summary>
+<strong>Estimation and Confidence Intervals</strong>
+</summary>
+<p><a href="slides/02-estimator.html">Estimators and Confidence Intervals slides</a></p>
+<ul>
+<li>Point estimation and sampling distributions</li>
+<li>Confidence intervals, sufficiency, and optimality</li>
+</ul>
+</details>
+<details>
+<summary>
+<strong>Hypothesis Testing</strong>
+</summary>
+<p><a href="slides/03-hypothesis.html">Hypothesis Testing slides</a></p>
+<ul>
+<li>Likelihood ratio tests, error probabilities, and power</li>
+<li>Asymptotic inference</li>
+</ul>
+</details>
+<details>
+<summary>
+<strong>Linear Models</strong>
+</summary>
+<p><a href="slides/04-linear_models.html">Linear Models slides</a></p>
+<ul>
+<li>Least squares, inference, and diagnostics</li>
+<li>Analysis of variance and extensions</li>
+</ul>
+</details>
 </section>
 <section id="assessment" class="level2">
 <h2 class="anchored" data-anchor-id="assessment">Assessment</h2>
@@ -344,9 +408,15 @@ Email: <a href="mailto:hickernell@illinoistech.edu" class="email">hickernell@ill
 </tr>
 </tbody>
 </table>
-<p>See <a href="./pages/policies.html">Course Policies</a> for grading details.</p>
+<p><a href="./pages/policies.html#academic-integrity-technology-and-ai-usage">AI use</a> is allowed on assignments and projects. <strong>AI is prohibited on tests and exams.</strong></p>
+<section id="extra-credit" class="level3">
+<h3 class="anchored" data-anchor-id="extra-credit">Extra Credit</h3>
+<p>Beginning <strong>Tuesday, January 19</strong>, you can earn extra credit by being the first student to report an error in the textbook or in my lecture slides, Jupyter notebooks, or assignments. For my course materials, wait at least 24 hours after I present or post the material.</p>
+<p>Report each error in a <a href="https://github.com/fjhickernell/MATH563Spring2027/issues">GitHub issue</a>. Identify the page, slide, or notebook cell, explain the error, and suggest a correction.</p>
+<p>Each confirmed error earns <strong>0.5 or 1 percentage point</strong>, depending on its severity. I’ll add up to <strong>10 percentage points</strong> to your final weighted course grade.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

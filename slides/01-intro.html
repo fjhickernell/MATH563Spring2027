@@ -613,6 +613,12 @@
   <style>
     .reveal #title-slide { max-width: 58%; }
     .reveal #title-slide .deck-meta { font-size: 0.72em !important; }
+    .reveal #statistics-questions > p,
+    .reveal #statistics-questions > ul > li { margin-block: 0; }
+    .reveal #statistics-questions > ul {
+      display: block;
+      margin-block: 0 0.45em;
+    }
   </style>
 </head>
 <body class="quarto-light">
@@ -656,8 +662,10 @@ In this deck
 <p>Use probability to quantify uncertainty in conclusions from data</p>
 </div>
 <ul>
+<li><a href="#/using-ai-well">Using AI Well</a></li>
 <li><a href="#/how-to-read-these-slides">How to read these slides</a></li>
-<li><a href="#/statistics">Statistics</a></li>
+<li><a href="#/statistics">Statistics Is …</a></li>
+<li><a href="#/statistics-questions">Statistics Questions</a></li>
 <li><a href="#/examples">Examples</a></li>
 <li><a href="#/probability-review">Probability Review</a></li>
 </ul>
@@ -669,6 +677,53 @@ In this deck
 </div>
 </section>
 
+<section>
+<section id="using-ai-well" class="title-slide slide level1 center">
+<h1>Using AI Well</h1>
+<div class="key-point">
+<p><span class="alert">Assignments and projects</span> — You may use AI</p>
+<p><span class="alert">Tests and exams</span> — AI is prohibited, including on the final exam</p>
+</div>
+<div class="h3">
+How I use AI in this course
+</div>
+<ul>
+<li>ChatGPT and Codex help me explore explanations, critique drafts, and write and test code</li>
+<li>I check the mathematics, run the code, and consult the original sources</li>
+<li>I choose what we study, how I assess your work, and how I grade it</li>
+</ul>
+<p>I take responsibility for the course materials and my teaching decisions</p>
+<p><a href="../pages/policies.html#academic-integrity-technology-and-ai-usage">Course policies and AI guidance</a></p>
+</section>
+<section id="checking-an-ai-answer" class="slide level2">
+<h2>How would you check an AI answer?</h2>
+<div class="key-point">
+<p>“There is a 95% probability that this confidence interval contains the true approval rating”</p>
+</div>
+<ul>
+<li><span class="alert">Tutor</span> — Ask “What is fixed and what varies when we repeat the poll?”</li>
+<li><span class="alert">Critic</span> — Ask “Which assumption or step in this interpretation should I check?”</li>
+<li><span class="alert">Check the computation</span> — In the simulation, 242 of 250 intervals contain the true value</li>
+<li><span class="alert">Explain the result</span> — What does 95% mean for the procedure that produces the intervals?</li>
+</ul>
+<div class="vspace-sm">
+<p>Explain your reasoning in your own words and acknowledge meaningful help</p>
+</div>
+<aside class="notes">
+<p>The quoted sentence is a claim to examine. In the frequentist model, the true approval probability is fixed. Before we sample, the interval is random. The 95% describes the approximate long-run coverage of the procedure under the model. The observed 96.8% is the fraction of the first 250 intervals that covered the true probability in this run. Ask students why it can differ from 95%.</p>
+<p>If an AI tool suggests a calculation, check that it answers the question. Here, count the intervals that contain the true probability and divide by 250. A useful acknowledgment names the tool, describes the help, and explains the check.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section></section>
 <section>
 <section id="how-to-read-these-slides" class="title-slide slide level1 center">
 <h1>How to read these slides</h1>
@@ -716,7 +771,7 @@ In this deck
 <p>The slides use <a href="https://quarto.org/">Quarto</a> and <a href="https://www.latex-project.org/">LaTeX</a>. Find the source in <a href="https://github.com/fjhickernell/MATH563Spring2027">MATH563Spring2027 on GitHub</a></p>
 </section></section>
 <section id="statistics" class="title-slide slide level1 center" data-state="goldborder">
-<h1>Statistics</h1>
+<h1>Statistics Is …</h1>
 <div class="h3">
 Principled
 </div>
@@ -739,9 +794,63 @@ From Data
 <li>Carefully sampled</li>
 <li>Observations, surveys, experiments, or computer simulations</li>
 </ul>
-<div class="vspace">
-<p>See <a href="../classlib/classlib/quarto/pages/stats-qs.html">Big Statistics Questions</a></p>
+</section>
+
+<section id="statistics-questions" class="title-slide slide level1 circle-bullets center">
+<h1>Statistics Questions</h1>
+<div class="key-point">
+<p>What can we learn about a population from a sample?</p>
 </div>
+<p><span class="alert">Population</span> — What is the large group that we are trying to understand?</p>
+<ul>
+<li>Whose approval are we trying to measure in an opinion survey?</li>
+</ul>
+<p><span class="alert">Model</span> — What assumptions connect the data to the population?</p>
+<ul>
+<li>Can we treat the responses as independent, each with the same probability of approval?</li>
+</ul>
+<p><span class="alert">Estimation</span> — How do we use the sample to estimate a population characteristic?</p>
+<ul>
+<li>If 534 of 1,500 adults approve, what is our estimate of the approval rate?</li>
+</ul>
+<p><span class="alert">Uncertainty</span> — How precise is our estimate?</p>
+<ul>
+<li>How far might the true approval rating be from our estimate?</li>
+</ul>
+<div class="columns vspace">
+<div class="column" style="width:47%;">
+<div class="h3">
+Why mathematics?
+</div>
+<p>To reason from our assumptions and derive a margin of error for the estimate</p>
+</div><div class="column" style="width:6%;">
+
+</div><div class="column" style="width:47%;">
+<div class="h3">
+Why computation?
+</div>
+<p>To analyze the responses and see how estimates vary across thousands of simulated polls</p>
+</div></div>
+<div class="vspace-sm">
+<p>Ask these <a href="../classlib/classlib/quarto/pages/stats-qs.html">Big Statistics Questions</a> about each example</p>
+</div>
+<aside class="notes">
+<p>In the simulated poll, 534 of 1,500 adults approved. Our estimate of 35.6% is 0.4 percentage points below the true approval rating of 36% that we chose for the simulation. In an actual poll, we would have to estimate how far off we might be.</p>
+<p>Under the independent Bernoulli model, the sample proportion varies around the true approval rating. Its spread across repeated samples helps us quantify the likely size of the estimation error. Would a larger sample help if the survey missed a group of adults?</p>
+<p>Why does quadrupling the sample size roughly halve the margin of error? The standard deviation of the sample proportion is proportional to one over the square root of the sample size.</p>
+<p>In the notebook, we simulate 5,000 polls with the same approval probability. We can see how far the estimates fall from 36% and count how often the confidence intervals contain that value.</p>
+<p>Ask the same four questions about life expectancy at a given GDP and about the integral of a function.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 
 <section>
@@ -2047,6 +2156,19 @@ X_n Y_n &amp;\convd cX \\
         el.textContent = "PyPI impact metric unavailable.";
       }
     });
+    </script>
+    <script>
+      // Course sites serve decks under slides/. Standalone previews serve the
+      // companion pages beside the deck instead.
+      if (location.pathname.split("/").at(-2) !== "slides") {
+        for (const link of document.querySelectorAll("a[href]")) {
+          const target = new URL(link.href);
+          const name = target.pathname.split("/").pop();
+          if (name === "stats-qs.html" || name === "policies.html") {
+            link.href = name + target.hash;
+          }
+        }
+      }
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
