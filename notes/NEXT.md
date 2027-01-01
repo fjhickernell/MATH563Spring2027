@@ -22,6 +22,8 @@ Hold the Week 1 announcement until both lectures are recorded. After checking th
 
 Rehearse and record the January 14 lecture starting at [Probability Review](../slides/01-intro.qmd#probability-review). Week 2 meets live on Zoom on January 19 and 21, 10:00–11:15 AM Central. Verify the meetings in Canvas and prepare the lectures starting at [Conditional probability](../slides/01-intro.qmd#conditional-prob) and [Types of convergence](../slides/01-intro.qmd#type-conv), respectively. Update the [Schedule](../pages/schedule.qmd) after recording, using the actual coverage and links for each part. Review the carried-forward slides with the instructor. Confirm textbooks, assignment policies, room, and final examination slot.
 
+[Issue #1 — Discuss the course project in Week 2](https://github.com/fjhickernell/MATH563Spring2027/issues/1). On January 19 or 21, walk students through the [project options](../pages/project.qmd#types) and remind them that [topics are due February 12](../pages/project.qmd#submission).
+
 [Extra Credit](../index.qmd#extra-credit) starts Tuesday, January 19. The instructor permits AI on assignments and projects. All tests and exams are in class and prohibit AI.
 
 ## Questions to Resolve
