@@ -219,6 +219,20 @@ $$
      \exp\biggl(-\frac{\vx^\top\mSigma^{-1}\vx}{2} + \vmu^\top\mSigma^{-1}\vx\biggr)
   \end{align*}
 
+::: {.exitem}
+<span class="exbullet">$\exstar$</span>
+<span>
+For $X \sim \Norm(\mu,1)$, find $h(x)$, $c(\mu)$, $w(\mu)$ and $t(x)$ in the exponential family form
+</span>
+:::
+
+::: {.fragment}
+$$
+h(x) = \frac{\exp(-x^2/2)}{\sqrt{2\pi}},\qquad c(\mu) = \exp(-\mu^2/2),
+\qquad w(\mu) = \mu,\qquad t(x) = x
+$$
+:::
+
 {{< include ../classlib/classlib/quarto/slides/shared/probability/probability-review-distrib-part-2.qmd >}}
 
 {{< include ../classlib/classlib/quarto/slides/shared/probability/conditional-prob.qmd >}}

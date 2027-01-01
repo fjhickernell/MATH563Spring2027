@@ -2,13 +2,20 @@
 title: Jupyter Notebooks
 ---
 
-## Introduction and Probability Review
+## Introduction
 
 These notebooks accompany the three examples in the [introductory slides](../slides/01-intro.html#/examples).
 
 - [Approval Ratings: Bernoulli, Binomial, CLT, and Confidence Intervals](../classlib/classlib/notebooks/approval_rating_bernoulli_binomial_clt_ci.ipynb)
 - [Health, Wealth, and Life Expectancy (Gapminder)](../classlib/classlib/notebooks/health_wealth_gapminder_regression.ipynb)
 - [Bayesian Quadrature](../classlib/classlib/notebooks/Bayesian_quadrature.ipynb)
+
+## Probability Review
+
+Use [Generating Samples](https://github.com/fjhickernell/MATH565Fall2026/blob/main/notebooks/sampling/GeneratingSamples.ipynb) from MATH 565 Fall 2026 to check two exercises in [Probability Review](../slides/01-intro.html#/probability-review).
+
+- [Three free throws](../slides/01-intro.html#/three-free-throws) — In *IID binomial samples*, compare the CDF and quantile plots for three attempts with success probability 0.6.
+- [How long is the wait for a taxi?](../slides/01-intro.html#/taxi-wait) — In *Zero-inflated exponential distribution*, compare the empirical CDF with the model. Look for the jump at zero and read off the probability of waiting at most 10 minutes.
 
 ## Further examples
 

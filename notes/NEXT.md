@@ -20,7 +20,14 @@ The January 12 lecture is available in [Panopto Video in Canvas](https://iit.ins
 
 Hold the Week 1 announcement until both lectures are recorded. After checking the January 14 recording and its student access, prepare the announcement for instructor approval.
 
-Rehearse and record the January 14 lecture starting at [Probability Review](../slides/01-intro.qmd#probability-review). Week 2 meets live on Zoom on January 19 and 21, 10:00–11:15 AM Central. Verify the meetings in Canvas and prepare the lectures starting at [Conditional probability](../slides/01-intro.qmd#conditional-prob) and [Types of convergence](../slides/01-intro.qmd#type-conv), respectively. Update the [Schedule](../pages/schedule.qmd) after recording, using the actual coverage and links for each part. Review the carried-forward slides with the instructor. Confirm textbooks, assignment policies, room, and final examination slot.
+Rehearse the January 14 lecture in two parts. Pause at each gold-star question before revealing the answer.
+
+- **2A** — Start at [Probability Review](../slides/01-intro.qmd#probability-review) and finish with [Three free throws](../slides/01-intro.qmd#three-free-throws). Check that narration and slide changes line up at the start and end of 2A before recording 2B.
+- **2B** — Start at [Exponential families](../slides/01-intro.qmd#exp-families) and finish with [How long is the wait for a taxi?](../slides/01-intro.qmd#taxi-wait).
+
+For rehearsal, open `classlib/classlib/notebooks/probability_distributions.ipynb` in the `qmcpy` kernel. It shows the PMF or PDF, CDF and quantile function for ten distributions. The free-throw and taxi examples match the slides. Review the notebook with the instructor before linking it on the [Notebooks page](../pages/notebooks.qmd), which already points to the corresponding MATH 565 examples.
+
+Update the [Schedule](../pages/schedule.qmd) after recording, using the actual coverage and links for each part. Week 2 meets live on Zoom on January 19 and 21, 10:00–11:15 AM Central. Verify the meetings in Canvas and prepare the lectures starting at [Conditional probability](../slides/01-intro.qmd#conditional-prob) and [Types of convergence](../slides/01-intro.qmd#type-conv), respectively. Review the carried-forward slides with the instructor. Confirm textbooks, assignment policies, room, and final examination slot.
 
 [Issue #1 — Discuss the course project in Week 2](https://github.com/fjhickernell/MATH563Spring2027/issues/1). On January 19 or 21, walk students through the [project options](../pages/project.qmd#types) and remind them that [topics are due February 12](../pages/project.qmd#submission).
 

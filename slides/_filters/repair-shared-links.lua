@@ -2,7 +2,7 @@
 local destinations = {
   ["#/"] = "#title-slide",
   ["#confidence-intervals-for-variances"] = "#confidence-interval-for-a-variance",
-  ["#exp-families"] = "01-intro.html#exp-families",
+  ["#exp-families"] = "01-intro.html#/exp-families",
   ["#likelihoodratiotests_simple"] = "#likelihoodratiotests",
 }
 
