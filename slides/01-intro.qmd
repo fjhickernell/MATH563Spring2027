@@ -69,8 +69,8 @@ format:
 Use probability to quantify uncertainty in conclusions from data
 :::
 
-- [Using AI Well](#using-ai-well)
 - [How to read these slides](#how-to-read-these-slides)
+- [Course Logistics](#course-logistics)
 - [Statistics Is …](#statistics)
 - [Statistics Questions](#statistics-questions)
 - [Examples](#examples)
@@ -83,10 +83,60 @@ Use probability to quantify uncertainty in conclusions from data
 
 Complete [Homework 1 — Diagnostic Quiz]({{< meta canvas.assignment_1 >}}) by [Friday, January 15 at 11:59 PM Central]{.alert}
 
-After the anonymous quiz, submit the separate completion statement in Canvas for [10 points]{.alert}
+Answer individually in Poll Everywhere, then submit the Canvas completion statement for [10 points]{.alert}
 :::
 
-# Using AI Well {#using-ai-well}
+{{< include ../classlib/classlib/quarto/slides/shared/statistics/intro/how-to-read-slides.qmd >}}
+
+# Course Logistics
+
+::: {.key-point}
+The website and slides are [works in progress]{.alert}. Check the [Schedule]({{< meta course_website >}}pages/schedule.html) and refresh slides before class
+:::
+
+::: {.columns}
+::: {.column width="47%"}
+<h3>First two weeks</h3>
+
+- [January 12 and 14]{.alert} — Watch the recordings in Panopto Video in Canvas
+- [January 19 and 21]{.alert} — Join us live via Zoom in Canvas at {{< meta meeting_time >}} Central
+
+<h3>Participation and AI</h3>
+
+- [Why participate?](#why-participate)
+- [AI in this course](#ai-in-this-course) · [Checking an AI answer](#checking-an-ai-answer)
+- [From calculation aids to AI](#from-calculation-aids-to-ai)
+- [Using AI well](#using-ai-well)
+:::
+::: {.column width="6%"}
+:::
+::: {.column width="47%"}
+<h3>Course materials</h3>
+
+- [Welcome]({{< meta course_website >}}) · [Course topics]({{< meta course_website >}}#course-topics)
+- [Schedule]({{< meta course_website >}}pages/schedule.html) · [Slides]({{< meta course_website >}}pages/slides.html) · [Notebooks]({{< meta course_website >}}pages/notebooks.html)
+- [Assignments]({{< meta course_website >}}pages/homework.html) · [Project]({{< meta course_website >}}pages/project.html) · [Tests]({{< meta course_website >}}pages/tests.html)
+- [Resources]({{< meta course_website >}}pages/resources.html) · [Course policies]({{< meta course_website >}}pages/policies.html)
+- [Canvas]({{< meta canvas.course >}}) · [Access instructions]({{< meta course_website >}}pages/canvas.html)
+- [Course repository]({{< meta course_repo >}})
+:::
+:::
+
+::: {.notes}
+The slides in a recording may differ from the current slides. Use the section title or the link in the Schedule to find the topic as you watch.
+:::
+
+## Why participate? {data-state="goldborder"}
+
+- Ask about an assumption in a model or a missing step in a proof
+- Explain your reasoning and compare it with a classmate’s approach
+- Let me know which step you would like to work through together
+
+::: {.key-point}
+While watching a recording, write down a question to bring to our next Zoom meeting
+:::
+
+## AI in this course {#ai-in-this-course}
 
 ::: {.key-point}
 [Assignments and projects]{.alert} — You may use AI
@@ -102,7 +152,7 @@ After the anonymous quiz, submit the separate completion statement in Canvas for
 
 I take responsibility for the course materials and my teaching decisions
 
-[Course policies and AI guidance]({{< meta course_website >}}pages/policies.html#academic-integrity-technology-and-ai-usage)
+[Course policies and AI guidance](../pages/policies.html#academic-integrity-technology-and-ai-usage)
 
 ## How would you check an AI answer? {#checking-an-ai-answer}
 
@@ -125,7 +175,9 @@ The quoted sentence is a claim to examine. In the frequentist model, the true ap
 If an AI tool suggests a calculation, check that it answers the question. Here, count the intervals that contain the true probability and divide by 250. A useful acknowledgment names the tool, describes the help, and explains the check.
 :::
 
-{{< include ../classlib/classlib/quarto/slides/shared/statistics/intro/how-to-read-slides.qmd >}}
+{{< include ../classlib/classlib/quarto/slides/shared/general/computing-technology-timeline.qmd >}}
+
+{{< include ../classlib/classlib/quarto/slides/shared/general/using-ai-well.qmd >}}
 
 {{< include ../classlib/classlib/quarto/slides/shared/statistics/intro/intro-stats-examples.qmd >}}
 
