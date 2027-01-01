@@ -1490,13 +1490,16 @@ Pointwise 95% intervals
 <ul>
 <li><a href="#/prob-concepts">Key probability concepts</a></li>
 <li><a href="#/prob-distrib">Important distributions</a></li>
+<li><a href="#/three-free-throws">Three free throws</a></li>
+<li><a href="01-intro.html#/exp-families">Exponential families of distributions</a></li>
 <li><a href="#/mixed-distribution">Mixed random variables</a></li>
-<li><a href="#/conditional-prob">Conditional probability</a></li>
-<li><a href="#/bayesian-inference">Bayesian inference</a></li>
-<li><a href="#/conditional-exp">Conditional expectation</a></li>
+<li><a href="#/taxi-wait">How long is the wait for a taxi?</a></li>
 </ul>
 </div><div class="column" style="width:49%;">
 <ul>
+<li><a href="#/conditional-prob">Conditional probability</a></li>
+<li><a href="#/bayesian-inference">Bayesian inference</a></li>
+<li><a href="#/conditional-exp">Conditional expectation</a></li>
 <li><a href="#/type-conv">Types of convergence</a></li>
 <li><a href="#/clt">Central Limit Theorem</a></li>
 <li><a href="#/markov-chebyshev">Markov’s and Chebyshev’s inequalities</a></li>
@@ -1573,21 +1576,19 @@ Pointwise 95% intervals
 <li><span class="math inline">\(\var(aX + Y) \exeq a^2 \var(X) + \var(Y)\)</span> if <span class="math inline">\(\cov(X,Y) = 0\)</span></li>
 </ul></li>
 <li><p><span class="alert">Correlation</span> <span class="math inline">\(\displaystyle \corr(X,Y) := \frac{\cov(X,Y)}{\std(X) \std(Y)}\)</span> for positive standard deviations</p></li>
-<li><p>Independence <span class="math inline">\(\implies\)</span> zero correlation, but zero correlation <span class="math inline">\(\notimplies\)</span> independence</p>
-<div class="fragment" data-fragment-index="1" style="width:100%; margin:0;" data-markdown="1">
-<ul>
-<li>E.g., <span class="math inline">\(\Prob[(X,Y) = (x,y)] = 1/4\)</span> for <span class="math inline">\((x,y) \in \{(\pm 1, 0), (0, \pm 1)\}\)</span> <span class="math display">\[\begin{gather*}
-\text{PMF }\varrho_X(x) = \varrho_Y(x) = \begin{cases}
-\frac 14 &amp; x =  \pm 1 \\
-\frac 12 &amp; x = 0
-\end{cases}
-\qquad \Ex(X) = \Ex(Y) = 0 \\
-\cov(X,Y) = \Ex(XY) = 0 \quad \text{so }\class{alert}{\text{uncorrelated}} \\
-\text{BUT } \varrho_{XY}(x,y) \ne \varrho_X(x)\varrho_Y(y) \quad \text{so }\class{alert}{\text{dependent}}
-\end{gather*}\]</span></li>
+<li><p>Independence <span class="math inline">\(\implies\)</span> zero correlation, but zero correlation <span class="math inline">\(\notimplies\)</span> independence</p></li>
 </ul>
-</div></li>
-</ul>
+<div class="exitem">
+<p><span class="exbullet"><span class="math inline">\(\exstar\)</span></span> <span> Suppose <span class="math inline">\((X,Y)\)</span> takes each of the four values <span class="math inline">\((\pm 1,0)\)</span> and <span class="math inline">\((0,\pm 1)\)</span> with probability <span class="math inline">\(1/4\)</span> <span class="exsub">Are <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> uncorrelated? Are they independent?</span> </span></p>
+</div>
+<div class="fragment">
+<p><span class="math display">\[\begin{gather*}
+\Ex(X) = \Ex(Y) = 0,\qquad XY = 0 \quad\implies\quad
+\cov(X,Y) = 0 \quad \class{alert}{\text{uncorrelated}} \\
+\varrho_{X,Y}(0,0) = 0 \ne \varrho_X(0)\varrho_Y(0) = \tfrac12 \times \tfrac12
+\quad \class{alert}{\text{dependent}}
+\end{gather*}\]</span></p>
+</div>
 </section>
 <section id="prob-distrib" class="slide level2">
 <h2>Important distributions</h2>
@@ -1622,6 +1623,21 @@ F(x) : = \begin{cases} 0, &amp; -\infty &lt; x &lt; a, \\
 \end{gather*}\]</span></p></li>
 </ul>
 </section>
+<section id="three-free-throws" class="slide level2">
+<h2>Three free throws</h2>
+<p>A player makes each free throw independently with probability <span class="math inline">\(0.6\)</span></p>
+<p>Let <span class="math inline">\(X \sim \Bin(3,0.6)\)</span> count the number of successes in three attempts</p>
+<div class="exitem lettered">
+<p><span class="exbullet"><span class="math inline">\(\exstar\)</span></span> <span> Use the binomial PMF <span class="math inline">\(\varrho\)</span> to find <span class="exsub">The probability <span class="math inline">\(F(1)\)</span> of making at most one free throw</span> <span class="exsub">The median number of successes <span class="math inline">\(Q(1/2)\)</span></span> </span></p>
+</div>
+<div class="fragment vspace">
+<p><span class="math display">\[
+F(1) = \varrho(0) + \varrho(1) = 0.4^3 + 3(0.6)(0.4)^2 = 0.352
+\]</span> <span class="math display">\[
+F(1) &lt; 1/2 \le F(2) = 0.784 \quad\implies\quad Q(1/2) = 2
+\]</span></p>
+</div>
+</section>
 <section id="exp-families" class="slide level2">
 <h2>Exponential families of distributions</h2>
 <p><span class="small">(CB §3.4)</span></p>
@@ -1652,6 +1668,15 @@ F(x) : = \begin{cases} 0, &amp; -\infty &lt; x &lt; a, \\
    \exp\biggl(-\frac{\vx^\top\mSigma^{-1}\vx}{2} + \vmu^\top\mSigma^{-1}\vx\biggr)
 \end{align*}\]</span></p></li>
 </ul>
+<div class="exitem">
+<p><span class="exbullet"><span class="math inline">\(\exstar\)</span></span> <span> For <span class="math inline">\(X \sim \Norm(\mu,1)\)</span>, find <span class="math inline">\(h(x)\)</span>, <span class="math inline">\(c(\mu)\)</span>, <span class="math inline">\(w(\mu)\)</span> and <span class="math inline">\(t(x)\)</span> in the exponential family form </span></p>
+</div>
+<div class="fragment">
+<p><span class="math display">\[
+h(x) = \frac{\exp(-x^2/2)}{\sqrt{2\pi}},\qquad c(\mu) = \exp(-\mu^2/2),
+\qquad w(\mu) = \mu,\qquad t(x) = x
+\]</span></p>
+</div>
 </section>
 <section id="mixed-distribution" class="slide level2">
 <h2>Mixed random variables</h2>
@@ -1695,6 +1720,23 @@ F(x) &amp;= \begin{cases}
   &amp; \qquad \qquad + \sum_{k=1}^N f(x_k)[F(x_k) - F(x_k^{-})]
   \end{align*}\]</span></p>
 <p><span class="alert">Integrate <span class="math inline">\(f\)</span> where <span class="math inline">\(F\)</span> is smooth, and add a weighted sum of <span class="math inline">\(f\)</span> at the jump points of <span class="math inline">\(F\)</span></span></p>
+</section>
+<section id="taxi-wait" class="slide level2">
+<h2>How long is the wait for a taxi?</h2>
+<p>Let <span class="math inline">\(X\)</span> be the waiting time in minutes</p>
+<ul>
+<li>A taxi is already waiting with probability <span class="math inline">\(p = 0.2\)</span></li>
+<li>Otherwise, the wait is exponential with mean <span class="math inline">\(10\)</span> minutes</li>
+</ul>
+<div class="exitem lettered">
+<p><span class="exbullet"><span class="math inline">\(\exstar\)</span></span> <span> For the mixed distribution of <span class="math inline">\(X\)</span>, find <span class="exsub">The probability of waiting at most <span class="math inline">\(10\)</span> minutes</span> <span class="exsub">The mean waiting time <span class="math inline">\(\Ex(X)\)</span></span> </span></p>
+</div>
+<div class="fragment vspace">
+<p><span class="math display">\[\begin{align*}
+\Prob(X \le 10) &amp;= \underbrace{0.2}_{\text{no wait}} + \underbrace{0.8(1-\exp(-1))}_{\text{positive wait}} \approx 0.706 \\
+\Ex(X) &amp;= 0.2 \times 0 + 0.8 \times 10 = 8 \text{ minutes}
+\end{align*}\]</span></p>
+</div>
 </section>
 <section id="conditional-prob" class="slide level2">
 <h2>Conditional probability</h2>

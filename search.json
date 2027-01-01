@@ -315,11 +315,18 @@
     "text": "Check back for updates."
   },
   {
-    "objectID": "pages/notebooks.html#introduction-and-probability-review",
-    "href": "pages/notebooks.html#introduction-and-probability-review",
+    "objectID": "pages/notebooks.html#introduction",
+    "href": "pages/notebooks.html#introduction",
     "title": "Jupyter Notebooks",
-    "section": "Introduction and Probability Review",
-    "text": "Introduction and Probability Review\nThese notebooks accompany the three examples in the introductory slides.\n\nApproval Ratings: Bernoulli, Binomial, CLT, and Confidence Intervals\nHealth, Wealth, and Life Expectancy (Gapminder)\nBayesian Quadrature"
+    "section": "Introduction",
+    "text": "Introduction\nThese notebooks accompany the three examples in the introductory slides.\n\nApproval Ratings: Bernoulli, Binomial, CLT, and Confidence Intervals\nHealth, Wealth, and Life Expectancy (Gapminder)\nBayesian Quadrature"
+  },
+  {
+    "objectID": "pages/notebooks.html#probability-review",
+    "href": "pages/notebooks.html#probability-review",
+    "title": "Jupyter Notebooks",
+    "section": "Probability Review",
+    "text": "Probability Review\nUse Generating Samples from MATH 565 Fall 2026 to check two exercises in Probability Review.\n\nThree free throws — In IID binomial samples, compare the CDF and quantile plots for three attempts with success probability 0.6.\nHow long is the wait for a taxi? — In Zero-inflated exponential distribution, compare the empirical CDF with the model. Look for the jump at zero and read off the probability of waiting at most 10 minutes."
   },
   {
     "objectID": "pages/notebooks.html#further-examples",
