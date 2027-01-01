@@ -12,13 +12,15 @@ Dates follow the [Illinois Tech academic calendar](https://www.iit.edu/registrar
 
 ## January
 
-Watch the Week 1 recordings in **Panopto Video**. For the Week 2 lectures, select **Zoom** in [Canvas](canvas.qmd) and join at our regular class time.
+Watch the Week 1 recordings in [Panopto Video in Canvas]({{< meta canvas.panopto >}}). For the Week 2 lectures, select **Zoom** in [Canvas](canvas.qmd) and join at our regular class time.
+
+**[Start here for the first lecture (recorded)]({{< meta recordings.lecture_1a >}})**
 
 ::: {.table-responsive .dated-meetings}
 
 | Week | Date | Topic | Slides / Materials |
 |---:|:---|:---|:---|
-| 1 | Tue Jan 12 | **Lecture 1**<br>Recorded | **1A.** [Statistics Is …](../slides/01-intro.html#/statistics) · [Approval ratings](../slides/01-intro.html#/approval-ratings)<br>**1B.** [Course Logistics](../slides/01-intro.html#/course-logistics) · [AI in this course](../slides/01-intro.html#/ai-in-this-course) · [Using AI well](../slides/01-intro.html#/using-ai-well)<br>**1C.** [Life expectancy and GDP](../slides/01-intro.html#/life-gdp) · [Numerical integration](../slides/01-intro.html#/trapezoidal) |
+| 1 | Tue Jan 12 | **Lecture 1**<br>[Watch 1A]({{< meta recordings.lecture_1a >}}) · [Watch 1B]({{< meta recordings.lecture_1b >}}) · [Watch 1C]({{< meta recordings.lecture_1c >}}) | **1A.** [Statistics Is …](../slides/01-intro.html#/statistics) · [Approval ratings](../slides/01-intro.html#/approval-ratings)<br>**1B.** [Course Logistics](../slides/01-intro.html#/course-logistics) · [AI in this course](../slides/01-intro.html#/ai-in-this-course) · [Using AI well](../slides/01-intro.html#/using-ai-well)<br>**1C.** [Life expectancy and GDP](../slides/01-intro.html#/life-gdp) · [Numerical integration](../slides/01-intro.html#/trapezoidal) |
 | 1 | Thu Jan 14 | **Recorded lecture**<br>Probability basics, distributions, exponential families, mixed random variables, Lebesgue–Stieltjes integration | [Probability Review](../slides/01-intro.html#/probability-review) |
 | 1 | Fri Jan 15 | **Homework 1 due** | [Diagnostic quiz](homework.qmd#diagnostic-quiz) |
 | 2 | Tue Jan 19 | **Live on Zoom**<br>Conditional probability, Bayes’ rule, Bayesian inference, conditional expectation, total variance | [Conditional probability](../slides/01-intro.html#/conditional-prob) |

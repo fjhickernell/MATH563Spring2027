@@ -6,5 +6,6 @@ Use [MATH 563-02 in Canvas]({{< meta canvas.course >}}) to read announcements, f
 
 The [Canvas syllabus]({{< meta canvas.course >}}/assignments/syllabus) lists assignment due dates.
 
-- **Week 1 (January 12 and 14)** — Watch the recorded lectures in **Panopto Video**.
+- **Week 1 (January 12 and 14)** — Watch the recorded lectures in [Panopto Video]({{< meta canvas.panopto >}}).
+  - **January 12** — [1A. Statistics and approval ratings]({{< meta recordings.lecture_1a >}}) · [1B. Course logistics and AI]({{< meta recordings.lecture_1b >}}) · [1C. GDP and numerical integration]({{< meta recordings.lecture_1c >}})
 - **Week 2 (January 19 and 21)** — Select **Zoom** in Canvas to join the live lectures from **{{< meta meeting_time >}} Central**.

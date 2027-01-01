@@ -12,13 +12,13 @@ The Canvas Welcome page and the local course site link to the same 30-minute off
 
 ## Immediate Next Task
 
-The January 12 lecture has three parts. Keep each notebook with its application.
+The January 12 lecture is available in [Panopto Video in Canvas](https://iit.instructure.com/courses/27885/external_tools/4083). The published Welcome page links to all three course copies and starts with 1A. The course Viewer group has inherited access to each recording. Canvas Student View showed the links and course menu. Playback was checked as instructor.
 
-- **1A — Statistics and approval ratings.** Starts on the title slide and covers Statistics Is … through Approval ratings, including the whiteboard and the notebook. The instructor verified playback of “Lecture 1A - synchronized” in My Folder. Use that copy for release after approval.
+- **1A — Statistics and approval ratings.** The synchronized recording starts on the title slide and covers Statistics Is … through Approval ratings, including the whiteboard and the notebook.
 - **1B — Course logistics and using AI well.** The instructor checked playback. The recording covers the title, Course Map, AI guidance, and website. The current deck also includes the computing timeline and AI roles. Refer students to the [updated slides](../slides/01-intro.qmd#course-logistics) in the next recording.
-- **1C — Life expectancy and GDP, then numerical integration.** Record from [Life expectancy and GDP](../slides/01-intro.qmd#life-gdp) through [Numerical integration](../slides/01-intro.qmd#trapezoidal). Keep the Gapminder and Bayesian quadrature notebooks with their examples. Stop before Probability Review.
+- **1C — Life expectancy and GDP, then numerical integration.** The recording uses the Gapminder notebook and the Bayesian quadrature notebook with 11 nodes. It ends with a preview of [Probability Review](../slides/01-intro.qmd#probability-review).
 
-Check each recording in the Panopto viewer through its transitions. Once the instructor approves release, copy the selected recordings to the Spring 2027 MATH 563-02 Panopto folder and verify student access. Add a highlighted “Start here for the first lecture (recorded)” link in Canvas, Welcome, and Schedule.
+Hold the Week 1 announcement until both lectures are recorded. After checking the January 14 recording and its student access, prepare the announcement for instructor approval.
 
 Rehearse and record the January 14 lecture starting at [Probability Review](../slides/01-intro.qmd#probability-review). Week 2 meets live on Zoom on January 19 and 21, 10:00–11:15 AM Central. Verify the meetings in Canvas and prepare the lectures starting at [Conditional probability](../slides/01-intro.qmd#conditional-prob) and [Types of convergence](../slides/01-intro.qmd#type-conv), respectively. Update the [Schedule](../pages/schedule.qmd) after recording, using the actual coverage and links for each part. Review the carried-forward slides with the instructor. Confirm textbooks, assignment policies, room, and final examination slot.
 

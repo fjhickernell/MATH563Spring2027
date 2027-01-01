@@ -5,7 +5,11 @@ title-block-banner: false
 ---
 
 ::: {.key-point}
-**Week 1 (January 12 and 14)** — Watch the recorded lectures in Panopto Video in [Canvas](pages/canvas.qmd).
+**Week 1 (January 12 and 14)** — Watch the recorded lectures in [Panopto Video in Canvas]({{< meta canvas.panopto >}}).
+
+**[Start here for the first lecture (recorded)]({{< meta recordings.lecture_1a >}})** — January 12
+
+[1A. Statistics and approval ratings]({{< meta recordings.lecture_1a >}}) · [1B. Course logistics and AI]({{< meta recordings.lecture_1b >}}) · [1C. GDP and numerical integration]({{< meta recordings.lecture_1c >}})
 
 **Week 2 (January 19 and 21)** — We’ll meet live on Zoom at our regular class time, **{{< meta meeting_time >}} Central**. Select **Zoom** in Canvas to join.
 :::
