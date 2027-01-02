@@ -1628,11 +1628,13 @@ F(x) : = \begin{cases} 0, &amp; -\infty &lt; x &lt; a, \\
 <p>A player makes each free throw independently with probability <span class="math inline">\(0.6\)</span></p>
 <p>Let <span class="math inline">\(X \sim \Bin(3,0.6)\)</span> count the number of successes in three attempts</p>
 <div class="exitem lettered">
-<p><span class="exbullet"><span class="math inline">\(\exstar\)</span></span> <span> Use the binomial PMF <span class="math inline">\(\varrho\)</span> to find <span class="exsub">The probability <span class="math inline">\(F(1)\)</span> of making at most one free throw</span> <span class="exsub">The median number of successes <span class="math inline">\(Q(1/2)\)</span></span> </span></p>
+<p><span class="exbullet"><span class="math inline">\(\exstar\)</span></span> <span> Use the binomial PMF <span class="math inline">\(\varrho\)</span> to find <span class="exsub">The probability <span class="math inline">\(F(1)\)</span> of making at most one free throw</span> <span class="exsub">The probability of making at least one free throw</span> <span class="exsub">The median number of successes <span class="math inline">\(Q(1/2)\)</span></span> </span></p>
 </div>
 <div class="fragment vspace">
 <p><span class="math display">\[
 F(1) = \varrho(0) + \varrho(1) = 0.4^3 + 3(0.6)(0.4)^2 = 0.352
+\]</span> <span class="math display">\[
+\Prob(X \ge 1) = 1 - \Prob(X=0) = 1 - F(0) = 1 - 0.4^3 = 0.936
 \]</span> <span class="math display">\[
 F(1) &lt; 1/2 \le F(2) = 0.784 \quad\implies\quad Q(1/2) = 2
 \]</span></p>

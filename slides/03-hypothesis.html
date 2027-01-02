@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.11.10">
 
   <meta name="author" content="Fred J. Hickernell">
-  <meta name="dcterms.date" content="2027-01-01">
+  <meta name="dcterms.date" content="2027-01-02">
   <title>MATH 563 — Mathematical Statistics · Spring 2027</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -632,7 +632,7 @@ Fred J. Hickernell
 </div>
 </div>
 
-  <p class="date">January 1, 2027</p>
+  <p class="date">January 2, 2027</p>
 </section>
 <section>
 <section id="hypothesis-testing-framework" class="title-slide slide level1 center">
@@ -705,7 +705,7 @@ X_1,\dots,X_n \IIDsim \Exp(1/\mu),
 <p>No data has been observed yet</p>
 </div>
 </div><div class="column" style="width:60%;">
-<div id="5d329cba" class="cell" data-fig-height="2.3" data-fig-width="6" data-execution_count="8">
+<div id="c3898c81" class="cell" data-fig-height="2.3" data-fig-width="6" data-execution_count="8">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -774,7 +774,7 @@ Reject <span class="math inline">\(H_0\)</span> iff <span class="math inline">\(
 <section class="slide level2">
 
 <h3 id="power-curves">Power Curves</h3>
-<div id="75c5047b" class="cell" data-fig-height="3.2" data-fig-width="6.2" data-execution_count="14">
+<div id="7c76be3f" class="cell" data-fig-height="3.2" data-fig-width="6.2" data-execution_count="14">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1202,7 +1202,7 @@ flowchart LR
 </section>
 <section id="power-curves-for-the-two-sided-clt-test" class="slide level2">
 <h2>Power curves for the two-sided CLT test</h2>
-<div id="8622c353" class="cell" data-message="false" data-execution_count="15">
+<div id="c37fbe1c" class="cell" data-message="false" data-execution_count="15">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1237,7 +1237,7 @@ T_n(\vX) \sim t_{n-1}(\delta) \text{ for } \delta = \frac{\mu_1 - \mu_0}{\sigma/
 </section>
 <section id="power-curves-for-the-one-sided-t-test" class="slide level2">
 <h2>Power curves for the one-sided <span class="math inline">\(t\)</span>-test</h2>
-<div id="236938b1" class="cell" data-message="false" data-execution_count="16">
+<div id="cc76662a" class="cell" data-message="false" data-execution_count="16">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1274,7 +1274,7 @@ T_n(\vX) &gt; \chi^2_{n-1,\alpha}\mid \sigma = \sigma_1
 </section>
 <section id="power-curves-for-the-one-sided-chi2-test" class="slide level2">
 <h2>Power curves for the one-sided <span class="math inline">\(\chi^2\)</span> test</h2>
-<div id="07c11973" class="cell" data-message="false" data-execution_count="17">
+<div id="98542375" class="cell" data-message="false" data-execution_count="17">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1537,13 +1537,13 @@ H_A:\mu\ne\mu_0
 1 + \frac{T_n^2}{n-1}
 \right)^{-n/2}
 \end{align*}\]</span></p>
-<p>where <span class="math inline">\(\displaystyle T_n = \frac{\barX_n-\mu_0}{S/\sqrt n}\)</span> is the familiar <span class="math inline">\(t\)</span>-statistic</p>
+<p>where <span class="math inline">\(\displaystyle T_n = \frac{\barX_n-\mu_0}{S_n/\sqrt n}\)</span> is the familiar <span class="math inline">\(t\)</span>-statistic</p>
 <ul>
 <li><p>The likelihood ratio depends only on the <span class="math inline">\(t\)</span>-statistic for testing <span class="math inline">\(H_0: \mu = \mu_0\)</span> vs <span class="math inline">\(H_A: \mu \ne \mu_0\)</span></p></li>
 <li><p>The nuisance parameter <span class="math inline">\(\sigma^2\)</span> has disappeared</p></li>
 </ul>
 <div class="exitem">
-<p><span class="exbullet"><span class="math inline">\(\exstar\)</span></span> <span> Show that the LRT for testing <span class="math inline">\(H_0: \mu = \mu_0\)</span> vs <span class="math inline">\(H_A: \mu  = \mu_1\)</span> with <span class="math inline">\(\mu_1 &gt; \mu_0\)</span> and <span class="math inline">\(\sigma\)</span> unknown is the familar one-sided <span class="math inline">\(t\)</span>-test as </span></p>
+<p><span class="exbullet"><span class="math inline">\(\exstar\)</span></span> <span> Show that the LRT of <span class="math inline">\(H_0\colon \mu \le \mu_0\)</span> against <span class="math inline">\(H_A\colon \mu &gt; \mu_0\)</span> gives the one-sided <span class="math inline">\(t\)</span>-test <span class="exsub">Where does the likelihood attain its maximum under <span class="math inline">\(H_0\)</span>?</span> </span></p>
 </div>
 </section>
 <section id="largesamplelikelihoodratio" class="slide level2">
