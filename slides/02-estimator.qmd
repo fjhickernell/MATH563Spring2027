@@ -59,10 +59,15 @@ distributions, the distribution of the estimator is often explicit
 - $\Norm(\mu,\sigma^2)$: $\barX \sim \Norm(\mu,\sigma^2/n)$
 
 
-This buys us
+These distributions help us calculate bias and variance and construct confidence intervals
 
-- Exact bias and variance, e.g. for $X \sim \Exp(\lambda)$, $\hlambda_{\MLE} \exeq 1/\barX$ and $\displaystyle \Ex(\hlambda_{\MLE}) \exeq \frac{n \lambda}{n-1}$ for $n > 1$
-- Exact or near-exact confidence intervals
+::: {.exitem}
+<span class="exbullet">$\exstar$</span>
+<span>
+For IID data from $\Exp(\lambda)$, use the distribution of $\barX$ to find the bias of the MLE of $\lambda$ for $n>1$
+<span class="exsub">For which sample sizes does the MLE have finite variance?</span>
+</span>
+:::
 
 ---
 

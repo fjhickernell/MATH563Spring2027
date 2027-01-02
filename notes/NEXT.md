@@ -20,12 +20,12 @@ The January 12 lecture is available in [Panopto Video in Canvas](https://iit.ins
 
 Hold the Week 1 announcement until both lectures are recorded. After checking the January 14 recording and its student access, prepare the announcement for instructor approval.
 
-Rehearse the January 14 lecture in two parts. Pause at each gold-star question before revealing the answer.
+The January 14 lecture has two parts.
 
-- **2A** — Start at [Probability Review](../slides/01-intro.qmd#probability-review) and finish with [Three free throws](../slides/01-intro.qmd#three-free-throws). Check that narration and slide changes line up at the start and end of 2A before recording 2B.
-- **2B** — Start at [Exponential families](../slides/01-intro.qmd#exp-families) and finish with [How long is the wait for a taxi?](../slides/01-intro.qmd#taxi-wait).
+- **2A** — The 54:30 recording plays in the instructor’s Panopto folder. It begins with a course recap, then covers [Probability Review](../slides/01-intro.qmd#probability-review), the distribution notebook and the whiteboard example on dependence. It ends on [Three free throws](../slides/01-intro.qmd#three-free-throws). The audio and video stayed aligned in the sampled passages. Check the wording at 54:04 against the revised slide before release.
+- **2B** — Record from [Exponential families](../slides/01-intro.qmd#exp-families) through [How long is the wait for a taxi?](../slides/01-intro.qmd#taxi-wait). Pause at each gold-star question before revealing the answer. If needed, clarify that the probability of making at least one free throw is $1-F(0)$.
 
-For rehearsal, open `classlib/classlib/notebooks/probability_distributions.ipynb` in the `qmcpy` kernel. It shows the PMF or PDF, CDF and quantile function for ten distributions. The free-throw and taxi examples match the slides. Review the notebook with the instructor before linking it on the [Notebooks page](../pages/notebooks.qmd), which already points to the corresponding MATH 565 examples.
+For rehearsal, open `classlib/classlib/notebooks/probability_distributions.ipynb` in the `qmcpy` kernel. To match the slides, set the binomial example to three attempts with success probability 0.6 and cutoff 1, and the taxi cutoff to 10 minutes. Review the notebook with the instructor before linking it on the [Notebooks page](../pages/notebooks.qmd), which already points to the corresponding MATH 565 examples.
 
 Update the [Schedule](../pages/schedule.qmd) after recording, using the actual coverage and links for each part. Week 2 meets live on Zoom on January 19 and 21, 10:00–11:15 AM Central. Verify the meetings in Canvas and prepare the lectures starting at [Conditional probability](../slides/01-intro.qmd#conditional-prob) and [Types of convergence](../slides/01-intro.qmd#type-conv), respectively. Review the carried-forward slides with the instructor. Confirm textbooks, assignment policies, room, and final examination slot.
 

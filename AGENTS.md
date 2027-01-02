@@ -37,6 +37,8 @@ say so rather than guessing what the notes say.
 
 Read the pinned shared webpage or slide style guide before substantial presentation work. Keep local documents limited to course-specific decisions. All logistics and assessment policies remain provisional until verified. Link notebooks only after execution validation and instructor review.
 
+For MATH 563 Spring 2027, the Probability Review may reveal answers after students try the exercises. In other decks, favor questions and brief hints for independent practice. Save full solutions for discussion. Check later slides, fragments and speaker notes for answers students could see in advance. Keep worked examples that introduce a method.
+
 Validate adoption with `python3 classlib/tools/bootstrap_consumer.py check .`; render the root website and independent slides; assemble and review output. Audit for confidential assessment content before any public commit or push. Preserve private author context in the private assessment source, never in public handoff files.
 
 ## Checkpoint Scope
